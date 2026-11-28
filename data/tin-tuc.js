@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-11-28",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Phát triển vật liệu và công nghệ xây dựng thích ứng với nền đất yếu ở Đồng bằng sông Cửu Long",
+  "tomTat": "Phát triển vật liệu và công nghệ xây dựng thích ứng với nền đất yếu ở Đồng bằng sông Cửu Long. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNk1TNC1MVFE1R2lnWUpzN1hqUG9yZG94d0x0X3ZtQ0lqRklpQTFmOGVCRG43Q2ZscHEwaWV3b254b1JqcHpLUnZSVU5ScWNmbjczbkk4VXQ4a2FHdFN5cUJUQ0ZnZ2ZYUGpvNEdHLU9SVDJMWUdneXY4TGdNeUhORkhqcG5aRDVoY3lCb3ltY3QxR28zV0dmczFsNzdXWW5UX3JIT25EeWhoWktIUkVyZG0zQzdXSEE?oc=5"
+ },
+ {
+  "ngay": "2026-11-28",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 28/11: Thị trường nguyên liệu thép đón nhịp hồi phục mới",
+  "tomTat": "Giá thép hôm nay 28/11: Thị trường nguyên liệu thép đón nhịp hồi phục mới. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOemVueWN5UjQwRVBGeDJ0OEYtRVBYZGhNdkhPbWxLVWhmUlVMM0RlODJINzEyd2V5Nmtqc2dHNFZYWWFIOVY4QkV5QmpoZUtKREJQdGVSS1pIZ3pqMGpob0x3MndGWDQ1OUl4dzdoWDBxY3VtbE9ENnM1UGFFdlpPX2ZhVzZMX3VGcDRnN1VQTzRvUmhVNkxLY3pLMmxlYlJQNTdpc21ULXVPWUNQQ1hYbFpOc3VRQXdMbU1n?oc=5"
+ },
+ {
+  "ngay": "2026-11-28",
+  "chuyenMuc": "thi-truong-son",
+  "tieuDe": "\"Xe hộp diêm\" Nissan Roox được bổ sung phiên bản Rock Creek hầm hố hơn và nội thất chống thấm nước",
+  "tomTat": "\"Xe hộp diêm\" Nissan Roox được bổ sung phiên bản Rock Creek hầm hố hơn và nội thất chống thấm nước. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tinxe.vn.",
+  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
+  "nguon": "Tinxe.vn",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzZuOFEtRVZHRW00d0ptc1otNlFDcTBDN3kzRUFqMW1ndjJENjhyTFNudThySXFGNWNlUC1wMjhPVXJBeFEyYzJ6RGVCTWI3WHZ1ZGhMMWhWSUk5RUZWRWtKSzRhVEJKZWNuOXhpOEpSQWtpQllZUXVic09xMGM3NFBPSWp5eHhLTmRIOVRFaERneGJwYTJJc25wcHJZYjZIZUhnUjctbUcyNGdoRmFMYVNlZXhzbUs4WEFKLWdhMk9DNkdKeHRnRkJ1MEpOTmpORFBEVjF4UQ?oc=5"
+ },
+ {
+  "ngay": "2026-11-28",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Nóng trong tuần: TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng từ 30/11, Đồng Nai được lập quy hoạch tổng t...",
+  "tomTat": "Nóng trong tuần: TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng từ 30/11, Đồng Nai được lập quy hoạch tổng t.... Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "CafeLand",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc1NudjlPRVVZQmNKUGllMXI3UzBTU1ctVkg5Q3hsbmdibmkzMW9oektkSFNoQVI1d05jYks1Sm0xSUI1OEZUbXIwYnJIbUJQcFdtOFV2dHNtSUFWZHppX25EeEtPcUxDQy1hZFo3RWVWYlZaZEJhbEk2NVBPZmpKVU4xcExlUWJveWdLVDl5a2JfNWZfa1phUFJYajFnR1ExNVFFVkotV2hBelZlcmxhRWhfOE9DbEQxNko1V1FaaXdMb0lQcGVEVHdJek10emVHSjkwa2RGcVF5Zl9ONlJNZXYtbkZjdHRJcUw4aQ?oc=5"
+ },
+ {
   "ngay": "2026-11-27",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Đắk Lắk: Thiếu vật liệu thi công, nhiều dự án chậm tiến độ",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3ByTEJZeTVJcklOOF9Qb2t4OGhhMzVLMDlpRWpLcXBHMjhDQ2d5MWdqQzQ4Y1pxWG50OHRGYWhza3pLMlRndDRDYUFmOUZ6UHRDVkJpRm53N2lvNGdoV2lKRUFrM1R1VzNvcjZoeUtUamlYZ2JHZUIyTzNfSUVjWVc1Um5FaENZeEhNZjNKbk9oOGwzMmVFa25rOFI0Umho?oc=5"
- },
- {
-  "ngay": "2026-11-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Sắp đấu giá 7 mỏ vật liệu xây dựng tại Phú Thọ",
-  "tomTat": "Sắp đấu giá 7 mỏ vật liệu xây dựng tại Phú Thọ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoiquansat.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "nguoiquansat.vn",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT3AtQUpkcEo1dnUzcDBtQmZLcUpCdWh2M3RsQmdaZnhpdnVEZWhBNVlHdmV5WmhaaU1BN0RaTVFaaVFKY2JNS180YkVRVG9wR1g4UThZWjRMYW8xZGRTYXgwalNxOHJSME5vUHRzR3ppdkdRRDZpckNIRk9yRWxFd1lQOWdUekpWZUE?oc=5"
- },
- {
-  "ngay": "2026-11-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Từ ứng dụng công nghệ đến bài toán tự chủ sản xuất vật liệu mới",
-  "tomTat": "Từ ứng dụng công nghệ đến bài toán tự chủ sản xuất vật liệu mới. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3NYbGExUWRZRE5xUDJDV2ZnNy1Jak9QMFFvYUxBTWliWGpHZ3lFMER6RnV3aFFQV09SaDlheXBCZlZhR0thVjlrOElUb241RmhnUGgtRV82MGpqd2N5WS1XdXZFb3RNcmVSeUk5VVdzZG1SZVRSQU04aGozeGhxTC1rSmVFQ3QwX0FuOVJrSQ?oc=5"
- },
- {
-  "ngay": "2026-11-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "EU áp thuế chống bán phá giá thép cuộn cán nguội từ Ấn Độ, Nhật Bản, Đài Loan, Thổ Nhĩ Kỳ và Việt Nam",
-  "tomTat": "EU áp thuế chống bán phá giá thép cuộn cán nguội từ Ấn Độ, Nhật Bản, Đài Loan, Thổ Nhĩ Kỳ và Việt Nam. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vinanet.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Vinanet",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU09PMmpkVUtZWkpsa1dGQVJvdE5OWEMxNFVVZi1oWGh1VUFNTnhQRVZuV0hhQi1ReEdqX1NSNEpJME5HY1UzZVg4dWNGOC10VWpSVk1adEFOQVcxTnE0dTdzTTRNdWpIVmRTblBzd1lVcmpWY2J4VlhKbWx1VmJ6czdSRXJtVzVqZjh1R19BaG41MlJ3V0tXalJZVnhpd0R0ME1CTkZJSXZUZWxJR194UndiU0dzVU40RlBOSWNmTmd6aTFhSHNObklFVzJfbEw4elZTU1ptQmxuS3QyVTllTUc0WQ?oc=5"
- },
- {
-  "ngay": "2026-11-17",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Hỏi - Đáp pháp luật: Trường hợp được miễn giấy phép xây dựng khi khởi công xây dựng công trình",
-  "tomTat": "Hỏi - Đáp pháp luật: Trường hợp được miễn giấy phép xây dựng khi khởi công xây dựng công trình. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Quân đội nhân dân.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo Quân đội nhân dân",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVTJLS01UXzB4TlFVbVgtU1Fpc3FiN3NEbTA0dUlhTzR1aXprcHJTc0FlZHFta0JvMXhjUTFQZV9sWFpiYnRUeUItUVMzbS1PTWp3dFpHalVxalQxMk5zRjdWQU1xRmV0aXlhQk9ENUhUbzRqUFJXQndLUGVGOXJIUVNSdnFlV3FnLUxrRml2Qi16UkdVd3c3VWt1ekJiMEtadzFpSGFoOGRfTTFFbXVsTzY1a3ZMMWJ2NmJzOWxieVdzdENhcXBJRU9FaW5HSkpLSW1fZldB?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-11-28T11:57";
+window.TIN_CAP_NHAT = "2026-11-29T00:48";
