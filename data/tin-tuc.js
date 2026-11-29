@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-11-29",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 29/11/2026: Sắc xanh trở lại, quặng sắt đảo chiều tăng",
+  "tomTat": "Giá thép hôm nay 29/11/2026: Sắc xanh trở lại, quặng sắt đảo chiều tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLXhOZ2RGQ0dRdWl1Z1FMOGZqSmMzUzVVaF8yNnNubWdTS3lMMm5OTTl2ZlRIT2lNeTlCTHZIcjdFel85anl2QTFlRDRBR3BxNU52R2NwWDRtSDBvSVo4SEFHaHUzUUpfekt3XzRZdkhDNnZvRVAxRUZtVU1CSXVPSWJsTzhEZHM3eUpZNXlhTHp0RVNkbzVTWFZ4MHV4Q0VFb2dPci0wZ0NlakVaMlE?oc=5"
+ },
+ {
+  "ngay": "2026-11-28",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Phát hiện vật liệu xây dựng giống bê tông 5.000 năm tuổi",
+  "tomTat": "Phát hiện vật liệu xây dựng giống bê tông 5.000 năm tuổi. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Tri thức và Cuộc sống",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1I1Wk02Z25aNEJ3WFlWeE9NTWFiWV83amRXOXlGQVFna2lFVVU1LXV0aGh3ZnZEMmZXT3d6Yk9SN29XWkhkUVA5cGV4ZUpGSlY0b0dubXVLNDNjS0VXb0p1VlY3dmRVNjZ6UXFTS0ZZX01jZHhadUNCZXNneEdkM08xWTByajZIM0xiTHU0OGhUaGJxOEZPVzA0MUVHRzRFN21pRENmVXdsOWh2UmdnX29n?oc=5"
+ },
+ {
+  "ngay": "2026-11-28",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "TP HCM mở rộng diện nhà ở riêng lẻ được miễn giấy phép xây dựng",
+  "tomTat": "TP HCM mở rộng diện nhà ở riêng lẻ được miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYW50Rzg2ZHFaeTNsa1lOSlByMU8yal8xOFQ4TWN6eXpuT01yX0JuUU05UkxhazBrZWxUOERKZ25Fdmt6VkU1Zlp5dElJY0FsZEVnREZzV1dDNEloaFY3NzJZUl9LakplWk1GeF9wckhUb1VZWmtpV21BQWpEVWxyR0RuQnBycm1SYmR4UkprMzUxdU1pR0tMekp3SVpUWVhDb2dOaQ?oc=5"
+ },
+ {
   "ngay": "2026-11-28",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Phát triển vật liệu và công nghệ xây dựng thích ứng với nền đất yếu ở Đồng bằng sông Cửu Long",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTJjb0xwN0VnQ0VYaDhvY3duYnpFbmhLak0xb0ZUZTlhUUxyLWF3cEk0ZkxmN0ZsQzFsNVM5Q05zM2liTWxENU9rMTlWTk9ZYlRhaThIUDhqUkFxTGFwNGVLYVRYelRWWFpTS0pwWGtIeE52UFJRaUhHM0VlWkRVUHZMSGk3UDR1MEM3NkF1TWpNR1YxQ2hoUVdaQ2JKWHZFZ3pXSmJ0Mk5OX195eTlSUE0xdzc5Nmx5YnZQMjJESjBFOGNqeFd4LWJR?oc=5"
- },
- {
-  "ngay": "2026-11-18",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Cuối năm 2026: Thời điểm thuận lợi chuẩn bị kế hoạch xây nhà năm 2027",
-  "tomTat": "Cuối năm 2026: Thời điểm thuận lợi chuẩn bị kế hoạch xây nhà năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVG5ySjhFZzFRMTJtemMyWm5rckdrQWVSUFA1UGJLelFBa0k3VUdxRjk2VjZNYlhpdEpCY3g2WXFBYXo2RExGNWJlTFM1VkNwVWFKR2Jhdnd6dEwwcFZjS2lZbUZRLUpuVHA2VXdPYUU1VFVSZEc5Qm5SajdmTU1PNkYxbFNRNEFTeFAtT3Vua1p1YUo2cmc?oc=5"
- },
- {
-  "ngay": "2026-11-18",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Ngày 30/11/2026, đấu giá quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất tại phường Cao Xanh, thành phố Quảng Ninh",
-  "tomTat": "Ngày 30/11/2026, đấu giá quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất tại phường Cao Xanh, thành phố Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Đấu thầu.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Báo Đấu thầu",
-  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObmZKZnhybEZLY3BDeTNPVHRHWFJ3bWhobmRBWEpkbzJ6WFlJT0Y5Y3N3UlY4ZmUtTS0xcEMxQTdyQkU2VTZ3V0RkZHR2M3VFc3NwanJyVjdJQ2lLZURrSzJCaGpmNlhJZzJMWjJCV2xzV2ZLMWw1cFJpM0RsOUxjS3BiQk5LU3k0WG5CX2F2NjNXejc5ZkE1NU9qcFJOektCYU1Bc01HUjloUEg5YWVXNmc5alpzdUZRMGlBZ1NfRWtPRm1yXzRtZS1WU1d0MmZlbkNGLWFBZll6alVOdV9sZVExQXJ6bl92Qlg1ekd3ZmpQUVUyNXpsbnpsSkI5a00?oc=5"
- },
- {
-  "ngay": "2026-11-18",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tăng tốc đầu tư công, ngành thép đóng góp tích cực vào tăng trưởng hai con số",
-  "tomTat": "Tăng tốc đầu tư công, ngành thép đóng góp tích cực vào tăng trưởng hai con số. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3ByTEJZeTVJcklOOF9Qb2t4OGhhMzVLMDlpRWpLcXBHMjhDQ2d5MWdqQzQ4Y1pxWG50OHRGYWhza3pLMlRndDRDYUFmOUZ6UHRDVkJpRm53N2lvNGdoV2lKRUFrM1R1VzNvcjZoeUtUamlYZ2JHZUIyTzNfSUVjWVc1Um5FaENZeEhNZjNKbk9oOGwzMmVFa25rOFI0Umho?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-11-29T00:48";
+window.TIN_CAP_NHAT = "2026-11-29T10:55";
