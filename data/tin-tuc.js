@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Từ áp lực phát thải đến yêu cầu tái cấu trúc ngành hóa chất, vật liệu xây dựng",
+  "tomTat": "Từ áp lực phát thải đến yêu cầu tái cấu trúc ngành hóa chất, vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp & Kinh tế xanh.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNlZSUzZFR2FsSEF2eVdPSmxLbzU0Z2p2T0NyWTZQNWtDbW5ucWFFUWU4elpOUy02MUZHN3NhOFQ1aWQ2MjJaT2dXOEZpc1MxUk9BY09sNXUwV0xMRFNhMlF0RnpiM1dNOF9ManVTbThGRmlUUC01cUxBaC1sRnlQcWdvbHN5V2FSZWdTN01CcnZoVW9JMHRKQ3hzR29VVnVrV0UtNHhLaERuWWlnb3RtdFFxZVhhTkx0dU92OWhKRQ?oc=5"
+ },
+ {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Mỹ ra kết luận sơ bộ về nghi vấn thép Việt Nam \"đội lốt\" hàng Indonesia",
+  "tomTat": "Mỹ ra kết luận sơ bộ về nghi vấn thép Việt Nam \"đội lốt\" hàng Indonesia. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Dân Việt",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMF9mV0xmamhlSmtwd3BjNmYtc2lpRGtXNWEtXzVUcUtxNFJrMGxlVGpGVnd3VW5fR2huM29rNnRLLUFqSVhwSEhZZGtQQ1l4bWk1X1h2TlpHeWVXWXNhNm5zTk05RjBWQzZpdHRyTXoxbHRlWGNnZzJWRzU5MExXc2d5TFZvMWlDTXNuajZRbzMtcWNhZkUyZmZRQ0kzbUF3SFpRSQ?oc=5"
+ },
+ {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Khánh Hòa: Vì sao nhiều hộ dân có đất ở nhưng không được cấp phép xây dựng nhà?",
+  "tomTat": "Khánh Hòa: Vì sao nhiều hộ dân có đất ở nhưng không được cấp phép xây dựng nhà?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công an Thành Phố Hồ Chí Minh.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Báo Công an Thành Phố Hồ Chí Minh",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMzlROTlLN0JlNG5Lcmp0RTY2MjQzNGFlS0lZNm00RkxHWUI0ZDI5bG5SODJmaTF6ako0cmlPM1RYV0wzZjlQb29wTHRtMFdHS1hLQ0lKNHpmLXF2T0s3V1ZUT2lMbmNFTzlaZEhpXzZmRzhxMmk0Wk0zR29TRmRjbmI5Y1BiMEg5MmRUT2RkUmRqZXJGdzRKY2tsTE1DRzV3SFpfdVdHblZ1bmFTRWNqMWFLTTBUYm5NRk5J?oc=5"
+ },
+ {
+  "ngay": "2026-11-29",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Công bố giá bán nhà ở xã hội hơn 21 triệu đồng/m² ở Quảng Ninh",
+  "tomTat": "Công bố giá bán nhà ở xã hội hơn 21 triệu đồng/m² ở Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDZaUm1kMTJzUDZtcEZNaVQ0QjZOOFdsZFRmTE9VNVJxU0FocDJoUnBfcm91ZGRXVmpHRWFXZi1Pd3hMWlVzUk5OTGphRzE2eXVOM1E0ZEFRVkxPUm5NS29YaE5naWNVSlBhbjZGZ29UTHlweldJZk5BVHVZcjREYzcybWpYb0tfUDB0TDF6dGp6MXVrcVl0QXZGVC1RQ0dyUWxHUg?oc=5"
+ },
+ {
   "ngay": "2026-11-29",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Ngành vật liệu xây dựng chủ động nguồn điện sạch, giảm chi phí",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "LuatVietnam",
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcV9CQ3dyQzk2WXR2NlFSQlVuencxSTZpRWsweU03QXNvYXBWR0paY21jcDN2STdoTnVHV2NaU3lsRjZhNGNlY0pxTDV5N2pqLS0tNFRPSGdDMUFkNjBOMXhDUEFuNEY4U3E2eXhMaDZSRUpEU203V0haRWRSNElUeG5qTGxVU3lwX1JUUmxXYm9WVExXWVY4RnQwbFJXMFF1R3BjTVhjV0t0X0hDYkZOcU1XYVR0a2NCYlI0NzRHNlBDM2ZZcEo1VDVEbS1Xcmdmdk5JWlc2MWRHamFOekUxcG9oVHVwXzBI?oc=5"
- },
- {
-  "ngay": "2026-11-19",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "‘Ông cai’, nhà thầu đau đầu với giá vật liệu xây dựng, giá nhân công xây dựng",
-  "tomTat": "‘Ông cai’, nhà thầu đau đầu với giá vật liệu xây dựng, giá nhân công xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Tuổi Trẻ",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDF2Rm85QTc4M0twXzZiaE5qRGtPM3JfUHBxVnJCbjRiSDdDTGRjNUthSGlxVU16ak9jbUdydi1Ob3FFN2pYRHJuRU9BMExLSm9ib0pIU29wVXVpeE5CMDFGMVdtaU9hVTRieWp2NXJIbXh5aVRSbTgtTWVlSmFaVzhOMUVSdzJUejNHdTIzMExDSi10RDdNOXJ4SEpzSlZRZUZUVTN1S2gyeGVJWG5yNGkyek15QQ?oc=5"
- },
- {
-  "ngay": "2026-11-19",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Ngành thép trong cuộc đua giữ thị phần và bảo toàn lợi nhuận",
-  "tomTat": "Ngành thép trong cuộc đua giữ thị phần và bảo toàn lợi nhuận. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ cafeland.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "cafeland.vn",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObm5jV3VLY1NPSU1vMk1YSXlvNWlzbEVfYy1LUFY0eTgwYnF4OWdZNnVuMzA0WjVEd1R1MEJELTBuako4UzRJYWpZRVQzUGhtMEJBa1BDZUxRX1FLUjI4cTVPVDgtcWRQNmtWZ1hmTk41NWZkNFFleEs4eWluTDIzZDltbEdzdEY3Zmd5ZjZKczI1clh3Q0FtY0NsRldvSlRXR2pTNQ?oc=5"
- },
- {
-  "ngay": "2026-11-19",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Hải Phòng siết chặt quản lý xây dựng nhà ở tại các khu tái định cư",
-  "tomTat": "Hải Phòng siết chặt quản lý xây dựng nhà ở tại các khu tái định cư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Hải Phòng.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo Hải Phòng",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGMtS0VQTEpmeE9XbkVCSUR0dWhDaHhhUHZjRVNrSkRFTmg0eVp2MHFld094OTFSVGlBZGNQMHlMVE4yNURWZXZwck1GSEJyUmJmMVgtdmE1TEhhbWhZSHhUbUotNy0tWTdDWE5XSm85N0pDVmppekFCaEt4RjRzQWxLS1lIQU1hSDVLUHRoSnQ4c3VCbGdCRVN4dTk4SWpRTWpv?oc=5"
- },
- {
-  "ngay": "2026-11-19",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Khơi thông nguồn vật liệu, tạo đà tăng tốc các dự án hạ tầng giao thông",
-  "tomTat": "Khơi thông nguồn vật liệu, tạo đà tăng tốc các dự án hạ tầng giao thông. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Người xây dựng.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Người xây dựng",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjVIZ0ZMSHlqaF91NzlhWnpYRi1kMzhUck5VcmwtelJPMFFWSF9LVWVoSzhWWWViOGZ5NU9aN3g4LXExVHJ3MXZqeHc5YnRDdkZ3LVlKalBQX1J0Qk53cVh1dzhwY3Jxal9NUmF2UjUyQ2FpMFN3bzludUdlb2xqNFoxb3NMYmxHVHBoVzZWelpzWnVKUzZFNXZLLVpOVEJPWnp3V21RZmRDV3NQamc?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-11-30T01:17";
+window.TIN_CAP_NHAT = "2026-11-30T11:29";
