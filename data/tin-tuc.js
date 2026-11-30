@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-11-30",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giải bài toán năng lượng xanh từ thực tiễn của ngành vật liệu xây dựng",
+  "tomTat": "Giải bài toán năng lượng xanh từ thực tiễn của ngành vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Bnews.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Bnews.vn",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEotbGlSM1VaTDFkWmpPby1GQ3Q2VHhMNEQ2U3AzT1hpRVNqaVFNMlJRLVhleHFTTWF4N3I0WmdvOFdPaEZYN2p2Z2VPM2ZMSUlEdkJlcTFfWF95b2ZubDNUYjUyNk5ybDN0T09hN3RxNXRWT24xVllFSjVzbW5rdUNtY1Y0ZnBjd1U2SzNDSTItVE1UN2pRS3g5NXlZbzdZ?oc=5"
+ },
+ {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 30/11/2026: Thép thanh tăng nhẹ, quặng sắt chững lại",
+  "tomTat": "Giá thép hôm nay 30/11/2026: Thép thanh tăng nhẹ, quặng sắt chững lại. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFVxelg0WnVYTVQxZEJ5M1ZYai14QnUyMjdyQ1ZfX3hzRDlRdk83eXdMTTUxTEpRY0lfX2UtdWJBa1ZPeHNtczBHUnU2TFFudnR6d2llUWtpNkplZkk4cG1UVERIQi1kOHRSdDVzbnBLZ1U4c09fOTR4blkyRnBSek1tZEZJTk9HMWY4QmRxeGV3bTc3bU5WSVhjek84Mk9YczVlb25XVTk3M1U?oc=5"
+ },
+ {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Đồng Hới đổi mới quy trình, rút ngắn thời gian cấp phép xây dựng",
+  "tomTat": "Đồng Hới đổi mới quy trình, rút ngắn thời gian cấp phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ dangcongsan.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "dangcongsan.vn",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1p3cXd3UmhhWHB1aUxNVC11TGV6dUprakRyOFpfeXlYdkhBV09LODNodkxVVVE2N0RXdkNPbDE0SnNxMW9PZ2V4MmRnT1VGN3dzb20wQUthX1pjeHFEMEplUWRqQjFiTDBPcnNQNGl5N1hHa3phM2JET1ZaX0owNnBDb0gwU2tsekNvcUdqRFFtYnFfVTRLLVFQSTEtM0ktTEoxTmU0eVRhOUM4cUtsaFhLdVpXTkxRTUE?oc=5"
+ },
+ {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Ấm tình đồng đội qua ngôi nhà mới ở Quảng Ninh",
+  "tomTat": "Ấm tình đồng đội qua ngôi nhà mới ở Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ شبكة تواصل الإخبارية.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41Q0pfMnZxS21UcG5HV1pkS3hUczN2UVNnVnUtcHJCOUlDdHpycEFsbVZnR3BxZTJuV3RseUllNkpwTmFaWk9LRnNsNWtLbDlrRmJ3?oc=5"
+ },
+ {
+  "ngay": "2026-11-30",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Từ áp lực phát thải đến yêu cầu tái cấu trúc ngành hóa chất, vật liệu xây dựng",
   "tomTat": "Từ áp lực phát thải đến yêu cầu tái cấu trúc ngành hóa chất, vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp & Kinh tế xanh.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
   "nguon": "Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3ZaNm9zeGx5cWZXV3RhT0wtSnR5ZUllWFlkNkhkcHpOY2Z4OHVqMHBNRmRFaE5WRUcyZzJaQlNJUEpQblBnUW1EZ2hCZldmTUhyc1BjdDFEZHVIbEJMWFpITkM2WF9UemliaHlKdm9CNmpOaGwtTmFvaENzcEgzcmpiNFdnMmowSTY3eHFwLU5GODZudGV0NzZTX0JEQmhySGc?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "DIỄN ĐÀN DOANH NGHIỆP SỐ 93: Giải bài toán vật liệu xây dựng",
-  "tomTat": "DIỄN ĐÀN DOANH NGHIỆP SỐ 93: Giải bài toán vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Diễn đàn Doanh nghiệp.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Diễn đàn Doanh nghiệp",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGItYUwtUUxObmhRQjRUZ1BDWkp2NGk4ODJXT2ZMZTlSMDBXRGJMT0dxUnhYNmRuZG9wNTRSZ2R6LUFZYi1scGtqU2pSbWRfU2hBeHhwOFFnbnhUZndrcFZjMjJSRFU4a2txTWRlTDZ2Y2hXdldxRjlTd2M3bWdxRVFTd182b2dNQlotYWsxZWMyQXZRM1BQaU9xNWdNYlpkXzhkeFFn?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tỷ giá tăng, ngành thép biến động ra sao?",
-  "tomTat": "Tỷ giá tăng, ngành thép biến động ra sao?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Kinh tế chứng khoán Việt Nam.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tc09zWEF3X3QzMy1abFhFX1NlM1hRMEh2TmxsR09FNElqOXJGY3J1MXotVnVVZzhaZnRsclY3bEpEMEZWVGt6RGgzYlhoc2ZQSGpwcWVNay05X040ZWhSRnFLdGJtUmRjSE4wa3BZV1N2UE9iUnc?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Hải Phòng tăng cường quản lý xây dựng nhà ở tại các khu tái định cư",
-  "tomTat": "Hải Phòng tăng cường quản lý xây dựng nhà ở tại các khu tái định cư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Điện tử Luật sư Việt Nam.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmdad0V4MU15ZHQzZnE0QmVYdzNZSndfbV9iTk5yUEtxODM5bGtKclp5UXdjRUk1RUE5eDA3cE52SUI1MDUwamlnR0hnYWltWUlUTWFFNnpxWnBhZ1pfclNFUEhPV3JVdFR5SkxpYlNHa1gzdVdLRzFYQmdQWUVuSVhhUkdUX2xVMlNOamFhREE1aE9QN0dwUXp0RkY?oc=5"
- },
- {
-  "ngay": "2026-11-19",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Bộ Xây dựng: Không được loại trừ diện tích ban công khi tính mật độ xây dựng nhà ở riêng lẻ",
-  "tomTat": "Bộ Xây dựng: Không được loại trừ diện tích ban công khi tính mật độ xây dựng nhà ở riêng lẻ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ LuatVietnam.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "LuatVietnam",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcV9CQ3dyQzk2WXR2NlFSQlVuencxSTZpRWsweU03QXNvYXBWR0paY21jcDN2STdoTnVHV2NaU3lsRjZhNGNlY0pxTDV5N2pqLS0tNFRPSGdDMUFkNjBOMXhDUEFuNEY4U3E2eXhMaDZSRUpEU203V0haRWRSNElUeG5qTGxVU3lwX1JUUmxXYm9WVExXWVY4RnQwbFJXMFF1R3BjTVhjV0t0X0hDYkZOcU1XYVR0a2NCYlI0NzRHNlBDM2ZZcEo1VDVEbS1Xcmdmdk5JWlc2MWRHamFOekUxcG9oVHVwXzBI?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-11-30T11:29";
+window.TIN_CAP_NHAT = "2026-12-01T05:53";
