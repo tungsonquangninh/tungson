@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-01",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Hơn 3.000 hội viên ngành vật liệu xây dựng mở rộng kênh bán hàng trực tuyến",
+  "tomTat": "Hơn 3.000 hội viên ngành vật liệu xây dựng mở rộng kênh bán hàng trực tuyến. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSld4MTktOHJkOWFmd21fR3BHdkZubXBkdDdIQXBmTlpXQlpCdG1wcV9Yb2tfMHNzVWxpQkRrWS1DT2MwdHBrbVpzNUdwandrZjRrU2NkTW9mRHNQN3Q2bExXYmwyVGNMd1J6SVRoX1hPWTJfc0VWZGZFUE9HdzZuNGNPODZBZ2hoZl9GNVZUenl1bW9GWFItNkhPcngtazVtVkM1akdyZGRzVWdwV0xCZkdjX3JJY1FfcVNB?oc=5"
+ },
+ {
+  "ngay": "2026-12-01",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 1/12/2026: Quặng sắt bật tăng, thép thanh đi ngang",
+  "tomTat": "Giá thép hôm nay 1/12/2026: Quặng sắt bật tăng, thép thanh đi ngang. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGQ1OW5FMG55M0xSczN0VkdsaTcxdUFsYmU5d3k5RVRRanhVdnRhQXZwSnBKRWE3VlY2YU1vQnc0M0hOSm1GRXJFUy03NWd6eU9vakMzQWI4QzBVMTZzU3NWWUN5YlZ1S2xkVXhwbzNjcUNYdTFzUE5JcHFmcWYzeXh1cTkwSFdpQXVpb3V0S18yY1hING04MFhNOXBLMzQtM0hSWlIyU0I?oc=5"
+ },
+ {
+  "ngay": "2026-12-01",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Toàn cảnh 17h: Cựu chủ tịch Công ty BMC bị truy tố | Nới diện miễn phép xây nhà dưới 7 tầng",
+  "tomTat": "Toàn cảnh 17h: Cựu chủ tịch Công ty BMC bị truy tố | Nới diện miễn phép xây nhà dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thanh Niên.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Thanh Niên",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0JvbzlzY2tJdWhLd2FwQ2xaUUdQVW5ON3N3bmpuS0FWZ1FiMVpWVHJDWm9lc0lXaFNIUWhTOXBrQzZoOG5DV1F6QUJPNGFjZmNYQ3RKOWo4RHdEc1B6SDRxMGhzbFczSUtudjRHTWV0VjYxWE5SeGhNMXJ2TWgwRDVNYVVNdVZiNjMwQWs1X0FPbnVHYndUajc3MFFaUHJkZkh5T1NiRU9vWWF3QlRvRlFDNGRCSlJyYzJGdHFCeFowVWNxZm5ZUTctbw?oc=5"
+ },
+ {
   "ngay": "2026-11-30",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giải bài toán năng lượng xanh từ thực tiễn của ngành vật liệu xây dựng",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Báo Phú Thọ",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGFiUHNBVUlRZGp2WWxXNFd1MGt5NC00RGxISmh2UE9sb1czT2t6T29TdnVPUmxQVGphZmZHUmh2ZjRqM3FkdGswOVhFSkluOFI4bnpHU19nMHRWNWVIQmEtdzdsOWxSdDljVWFJWnFsRXJhNEVqaTR1djRveWJBUHNFRzhxU1puVi0tRk5BYTNaT1BLSmRsZDdza2FNZGo3cENyT0JUSGtfWU1tMHV1dG01LXdoTnRDWFBN?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Gỡ điểm nghẽn vật liệu để tăng tốc thi công hạ tầng giao thông",
-  "tomTat": "Gỡ điểm nghẽn vật liệu để tăng tốc thi công hạ tầng giao thông. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công Luận.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Công Luận",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRU51eHVLOW5TdXdVNDIzMzB2OXNEa0RpY1FiQzE4TGpKWHJDb3hWcHlwd0FjQjNLUXA1U1JoTmJibDRBdGdIV0Q1alBwYlQ4WkhpZC15Q2h0QUdDUTI3eTFHZUVBNjNQZHh2MEZhMkt4ZVpEVElKbXF1Tjlmd1ZhLUxkUTE4SURMRHpnSTloMVB1VjNhd2VBdWY3U2h4WnM?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 20/11: Diễn biến trái chiều trên thị trường nguyên liệu",
-  "tomTat": "Giá thép hôm nay 20/11: Diễn biến trái chiều trên thị trường nguyên liệu. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYm0zRU9VS1RiMDh5SThxLVA2MVA4N3BzbExWSTBvNkRyaUZZQVBoZU80N25uSnpYUnNvN3ZMTlB5S244VU1FNjE5aW1TTnBXZFZ6a1VrNVdzY3ZHZXcybThMTmI1VkdJOVRjdzN1bmZrcWpJdDg5a0E0XzhMT3ItQWkyLS1KMmR5TS1mMnhOTWZ5VVhRNERvcEN0SzJrOFlGRGw1RWo1WWhDRG9TY1BDNGtoRUd5eUI0dEE?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "3 màu tóc hot trend có thể tự nhuộm tại nhà: Nâu cacao, đen tự nhiên và mật ong",
-  "tomTat": "3 màu tóc hot trend có thể tự nhuộm tại nhà: Nâu cacao, đen tự nhiên và mật ong. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3ZaNm9zeGx5cWZXV3RhT0wtSnR5ZUllWFlkNkhkcHpOY2Z4OHVqMHBNRmRFaE5WRUcyZzJaQlNJUEpQblBnUW1EZ2hCZldmTUhyc1BjdDFEZHVIbEJMWFpITkM2WF9UemliaHlKdm9CNmpOaGwtTmFvaENzcEgzcmpiNFdnMmowSTY3eHFwLU5GODZudGV0NzZTX0JEQmhySGc?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-01T05:53";
+window.TIN_CAP_NHAT = "2026-12-01T19:09";
