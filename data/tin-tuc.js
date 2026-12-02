@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-02",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Phú Thọ tăng cường quản lý, công khai giá vật liệu xây dựng",
+  "tomTat": "Phú Thọ tăng cường quản lý, công khai giá vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nhân Dân điện tử.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Nhân Dân điện tử",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWVmMUdOT0FFZTRPeWM3c1haY3g5LUI2ZkNaekxXRGxYdy1tZU5sdWpoZ08zYlZEUU0xM0lVQjVFczgzZ0VaOFhuNlVIRWlESzhUbGtqZFJQbHAydTNKQ3NydDJMVGdtUVRpd1lBYzFtSUQwSGhnOXZNNFNuVjVZYXh0WV9YNDA3X19IQWtvVzlCRkNSX25qV1hn?oc=5"
+ },
+ {
+  "ngay": "2026-12-02",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhà máy thép ray 10.000 tỷ đồng của Hòa Phát vừa nhận 'siêu ưu đãi': Miễn tiền thuê đất liên tục gần 18 năm",
+  "tomTat": "Nhà máy thép ray 10.000 tỷ đồng của Hòa Phát vừa nhận 'siêu ưu đãi': Miễn tiền thuê đất liên tục gần 18 năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Người Quan Sát",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVFhacktJTWludHI1aVoyRWw0YXp4MFAwM3MtRzkxVVRCOEx6QlBxZm5uQlpEQ1VpajFRS3FHZ3R3eGZNUy1XUlo1VTQ5MDNlNHhBMFoyWkFjUTdHa3VnMC0zb3ZYd21hZHBTVXk2anFqaTlLU1lhOFBBRUZyU0V3WUR2SFZhYkNuczZTTjVWczUwN3hNbnZrX3oyaTlKSGxtRUV1ZktEMG9uaUY3cW0wNlBiS2E4aDBLSVFsTmVNSWFra1NYSlFxcE5LR2tqTGQ4N1RGZVNVNA?oc=5"
+ },
+ {
+  "ngay": "2026-12-02",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Triển khai miễn giấy phép xây dựng, Sở Xây dựng TP.HCM đề nghị xã, phường không đặt thêm thủ tục",
+  "tomTat": "Triển khai miễn giấy phép xây dựng, Sở Xây dựng TP.HCM đề nghị xã, phường không đặt thêm thủ tục. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Báo Tuổi Trẻ",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS3JoOTJjXzZDTGNDZ3ByS3p3MTVtZnBmUVNRVG4teDFRZWUzRmp5Z2cyemJkRkZvZGVLSGF6S1RhbmNhSnhPZG5TcXE5VGpPTWV5WlBqMi1ySVJfR2taWG13NzE2ZEt6X1o0X2JHdE5GNXJNeTJvdk93eVBvdHR3NExkY3ZYcnpzeldad1lERElMU0JPSVJyeVpKRmFOR3pMamI3eXJvdmZmSUdGWWZMTFRXeFROLXA2ajIxdEl2enc5WndOeThFbW5vdDNJWDVD?oc=5"
+ },
+ {
   "ngay": "2026-12-01",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Hơn 3.000 hội viên ngành vật liệu xây dựng mở rộng kênh bán hàng trực tuyến",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Thuonghieucongluan.com.vn",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUxOemw3bk1LeGpBMWRON093dFVsaXpJcjduSW1ncVFHdlh5eXpWNzRnV1BpekFYODVLemJCQ09sVVdpRGZBWXJiMXJlMzlXVW1CZzcwS3BOVk1fdkZWWWVaS3ctb2xJRURQc1l5WkdkTmItM3FNdXotd0drLVczWHlRRWU1VG5mZGRVbWtYSmNfaTdoQ2RUVmllcTdZN0JoaTJJNko3bw?oc=5"
- },
- {
-  "ngay": "2026-11-21",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Xuất khẩu sắt thép 10 tháng 2026 đạt gần 7 tỉ USD",
-  "tomTat": "Xuất khẩu sắt thép 10 tháng 2026 đạt gần 7 tỉ USD. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp & Kinh tế xanh.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3pPNU5rRlIzMi1qeXpDR2hGZnlTVlpRRTdxTjZPcnk1SDNudHk3MlRMM1A0eWhHako2N0ZFdTZEMHMwNFBpVTVlQUZyaU1LUXY2YmhPdzNfSEhMRDFxWHNzTGpKUFByMjVESGxYbGdIRUZBVV9iVnpUWklDWFRwMklCWG9IcWdYMFJxNzNxdmxxcmZsSHBfRnRKc1N4TnFzSE1QdmN3ZzYwLW8?oc=5"
- },
- {
-  "ngay": "2026-11-21",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Quảng Ngãi có quy định mới về xây nhà từ 30/11, người dân cần biết gì?",
-  "tomTat": "Quảng Ngãi có quy định mới về xây nhà từ 30/11, người dân cần biết gì?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRS0zbkJZRWVwcDA2NWJOMnkwTXRVT01heUhpU2pxc2VoWk1Eb0NqT09zNEdrUUliSlIydExLaXlrR3Ewa2tLWFBlX2hxQ2pNZ1ZmdXRWTmlfME5QNGxFTmUyR3JCLXBWdkdpRWtVdU15UnlETC1lVnJTRU9DOVAwbUZXMjVlZ0dQNFo4Sm5OY2dnTzctOUpBVTl4M3kwU1k1Nmp1WHBKcVNwYTA?oc=5"
- },
- {
-  "ngay": "2026-11-20",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Siết chặt quản lý khai thác khoáng sản, bảo đảm nguồn vật liệu cho các dự án đầu tư công",
-  "tomTat": "Siết chặt quản lý khai thác khoáng sản, bảo đảm nguồn vật liệu cho các dự án đầu tư công. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Phú Thọ.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Phú Thọ",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGFiUHNBVUlRZGp2WWxXNFd1MGt5NC00RGxISmh2UE9sb1czT2t6T29TdnVPUmxQVGphZmZHUmh2ZjRqM3FkdGswOVhFSkluOFI4bnpHU19nMHRWNWVIQmEtdzdsOWxSdDljVWFJWnFsRXJhNEVqaTR1djRveWJBUHNFRzhxU1puVi0tRk5BYTNaT1BLSmRsZDdza2FNZGo3cENyT0JUSGtfWU1tMHV1dG01LXdoTnRDWFBN?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-01T19:09";
+window.TIN_CAP_NHAT = "2026-12-02T14:15";
