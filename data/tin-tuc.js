@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-03",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 3/12: Thị trường quặng sắt tăng mạnh, Vale duy trì sản lượng",
+  "tomTat": "Giá thép hôm nay 3/12: Thị trường quặng sắt tăng mạnh, Vale duy trì sản lượng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Hangthat.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Hangthat.vn",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkxiUU9pampvM3N2aV9zd0JVVmpHUFZYQ0ZhZ1R0aENXbWplX0tNU1NidE1POE9obElydV9rRWs3X1Y5THF4OHhmdW9DaVhJOG5rSjJtenBIY3piS2ViVG55SGhPZE9iQWNtRUFqT3VTTmpuemFSTExlYzdGSF9Nel9UYVN4U3lRdExuRnN1VDl1OEdidjU3cUpvZ2dxZnY2aXFnZENMODRfdVZtQUZvZHQteDZIdk5hd0hmQkluMldSWlJYZXMtWTNRdw?oc=5"
+ },
+ {
+  "ngay": "2026-12-03",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "TP.HCM đề xuất nới rộng quy định miễn giấy phép xây dựng nhà ở",
+  "tomTat": "TP.HCM đề xuất nới rộng quy định miễn giấy phép xây dựng nhà ở. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjJEeGM2RTVGcEgtb3IzUXRDdnl4LUZ1TzJSV3JxTDNaRXhCTURReG5uU2tVcy0tUWs0SW1LOW5JQUEzT2h1ZHI2VHg0RDdyTF83MHJkXzFRNU5jRjRoUFU1UVFROUcxcEFyUDVObDcwa3ZlS2cxS2U0SWNNVDRMb1pVa3hSeThVemhtYQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-03",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Thông tin mới về tiến độ các dự án nhà ở xã hội tại Quảng Ninh",
+  "tomTat": "Thông tin mới về tiến độ các dự án nhà ở xã hội tại Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "CafeLand",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDgzcC1MeE1scDI3NGxkbVQwOVFsYUc0ODBzVGNaZHlaT21FMlZIVndRTTRGOEhCdFJST3BITjl5ZlBIUV85LTVwQ1otdjYtcm1xLWs5blZ1ajZ4bi1DMUJydkF3WEFKNTdwaDVuY1RGN0Y0TFFSUGpwbnpxZUFNMkpsVUtOV2JfZnpIUHAwRndLY0EtdWJKZnFDTzBRbTYtUmdlVA?oc=5"
+ },
+ {
+  "ngay": "2026-12-03",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm",
   "tomTat": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nghệ An.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Tạp chí Doanh nghiệp & Kinh tế xanh",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2NEWmdseWd5NW02NU82QkF6dTRtQmZaMXU5OC1ZZkF3UnpnLWp3UDM2Zjg0dUNGZ085Ym43VUhpZmtDMkJGZjFuTGxhZGRUemI4dC00SlNibTdFdDVEMXFhSTM1LXV2a2hFaVBuemlseFh0NU43ZkYyN0ptZmJlbDUyNUQxX0l4TTJGamRGRlJ3cHl3c19aVERhcUdkMGtndGw0OTg2NFFiN0Y0MndWWFZyREk?oc=5"
- },
- {
-  "ngay": "2026-11-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 23/11/2026: Thép thanh nhích tăng, quặng sắt chịu áp lực",
-  "tomTat": "Giá thép hôm nay 23/11/2026: Thép thanh nhích tăng, quặng sắt chịu áp lực. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3ZZUTNIUVR1enRZamMwczMxcEVUMnZwRVJnR01HTVk5TklXWlhSNDFtbHVMQ2t5LWtHLW9MeDd5QzFMZzlUMnM1dEtjRmZ6WDUyZDVRbUhTWWVSOTgyWkdmOUxTclVJam1ib1JoQ2I5VkQtX0J2RTFkbkpDSERieVROS0xCZVVkWFFud1k0TVVMeTdCZFI0M1NuWWFzbW16cklKZlR5MXhQdDFmVW9CUw?oc=5"
- },
- {
-  "ngay": "2026-11-22",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Đất trúng đấu thầu từ năm 1994, chưa xây nhà có được cấp sổ đỏ?",
-  "tomTat": "Đất trúng đấu thầu từ năm 1994, chưa xây nhà có được cấp sổ đỏ?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoiquansat.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "nguoiquansat.vn",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUtLcUVoX3hxTFZMNXBGamhwUF81OWFuTm5wNkViR084NGFjSHBSNV9LOHRyUnlzdEk1Tmk5bnUyMkx4cUVGal9yaEx2YlFnNFFLamJ6ZUZ1LWtuUHExT2F2dTZzMzRwWGlJMkNSQlVIaGZ6bjlmV2llcVVIQm1LNGE0MjE1M0RTM0NiS3VPdHZVbzZ0Z1VGSFhXNmlQUQ?oc=5"
- },
- {
-  "ngay": "2026-11-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Lào Cai thuộc nhóm địa phương tự cân đối nguồn vật liệu xây dựng thông thường",
-  "tomTat": "Lào Cai thuộc nhóm địa phương tự cân đối nguồn vật liệu xây dựng thông thường. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Lào Cai điện tử.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Lào Cai điện tử",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEE2SF8zclI4bXJMTTM0aDVMNjlTVXpCSHlialI0bjhKMzdvSC1JOW9LWEhLN3UwSVkwYW54bWwwLXJhM0F0R0VSSHdLb1FDSEFMYjdHR2ljWUFTMm42QWRKaEdQNkF0UUZBbmtndVNvcUpEM2VPeDNNWENQdmVmNkhReVhVRWNJTWxJRmRUR2xwdlIzUVNsSVpQYW9qaXp6Yld1bnRNTUQ2UnBQT2dMWEJSOTY?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-03T19:02";
+window.TIN_CAP_NHAT = "2026-12-04T05:17";
