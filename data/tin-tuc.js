@@ -1,6 +1,24 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-03",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm",
+  "tomTat": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nghệ An.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Nghệ An",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTZVSU9LVEROVnBJbExIYWtIWFQwTEpXZm9tNXR2S2pObl9YQ2JUc2JBZEZiT0VFVEpidmI4RUo5WjBLS1M1ODFrR1pqOXVHU09KRXFCV1ZrQ0ZnQnI0REhaZG8tUmwyalowNUlGMlVFSE1ybE90VzBtbzNFUWM2ejIxSTNlaWJicUFYWkNLQ0E3SXBQZlhqV2tCU3BNNGMzNmtFVzF2MDAyRmliMWVCbzJnaFk1QQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-03",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 3/12/2026: Quặng sắt lập đỉnh 3 tuần nhờ kế hoạch của Vale",
+  "tomTat": "Giá thép hôm nay 3/12/2026: Quặng sắt lập đỉnh 3 tuần nhờ kế hoạch của Vale. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeTA4eEtNQUZDSmtOa2VkMXh2dDFLRE9fbjZpNWVfLVhwT21JakNuemFmSzZmVzR1Mzl5ck1wYWo4SjM0X2xTZ2p3SFdxeE1LbW8zTnNubzBqZE1va0FPMzFsMHFhNy12R3R2WXlZX1ZOY1VFR05KMVBobkJ3V0lFRFluUWcwQkR1SFJvTUlBOVIyN3p2TmJKRWkzdkNhaHhFdHc4d1BsQm1kY1JzU2RCYnd3S1I?oc=5"
+ },
+ {
   "ngay": "2026-12-02",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Kiểm soát thị trường vật liệu xây dựng",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Báo Lào Cai điện tử",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEE2SF8zclI4bXJMTTM0aDVMNjlTVXpCSHlialI0bjhKMzdvSC1JOW9LWEhLN3UwSVkwYW54bWwwLXJhM0F0R0VSSHdLb1FDSEFMYjdHR2ljWUFTMm42QWRKaEdQNkF0UUZBbmtndVNvcUpEM2VPeDNNWENQdmVmNkhReVhVRWNJTWxJRmRUR2xwdlIzUVNsSVpQYW9qaXp6Yld1bnRNTUQ2UnBQT2dMWEJSOTY?oc=5"
- },
- {
-  "ngay": "2026-11-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Công nhân đổ bê tông, gia công cốt thép, lắp dựng ván khuôn có được nghỉ hưu sớm?",
-  "tomTat": "Công nhân đổ bê tông, gia công cốt thép, lắp dựng ván khuôn có được nghỉ hưu sớm?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Chuyển động Thị trường.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Chuyển động Thị trường",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0VYRzFBaFRVVmc3cGdKeDIwM2JtdHZ3M0Uxc2QtOTBUQVBjVVpiNXhtRDJLMkxqUEN6eTEyYXU1ams3VHN0MXMxMWxGcVVXZ1E1VDd2ai10SUVCQjdqdlVpS01McHhVbVltd1VoeEEyOEh6TjJHYVlVdzF6RnZBR0FHSkRTbEk4TXNISjZlZnlnUDAzbHlLZ2FpdE4teVZ3cXpjdVFMd2Y4UnhCTlE1dGtvMXE4dDRLUHdnb0JB?oc=5"
- },
- {
-  "ngay": "2026-11-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Không để thiếu đá vật liệu xây dựng",
-  "tomTat": "Không để thiếu đá vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Baolangson.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Baolangson.vn",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaHVfUi00X1dtWWFSaURPd0x6bURtSFFDWFNhSnRxbDAyOGdKVDUyc3NHM1JqVXQ1SFlCb2xwM3htc01TM0pOUkZMeGs3UnBudFZsSC02ekpvOFE0U05EMFJqUHRxWTZ6cklOTVBTWmU5LTNDc2NaYXZqWmdLcDAzdThZeFZVM2hrUGdPNXJOLTdaSE0?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-03T01:28";
+window.TIN_CAP_NHAT = "2026-12-03T19:02";
