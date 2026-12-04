@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm",
+  "tomTat": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG9UR0pady13Z0xVMmpRUDIwTU1jM0MtVVpKNU1NT0YyXzdWcjBqRndtSjVsZXFlVWNEbTNwWkxnMGljY2JzV2JfT1FfNUFiT1lzYlhYTkpkQkZNdnVMYUd2Y0tZSmNPTWplUW5VT1dOR0U3ZVN1OWR1MHZvaHBhcnVaamMzTVdYb05nR3BDSmJsa3ZpOVBOYzF3?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Tiêu thụ thép năm 2027 dự báo đạt 41,5 triệu tấn, Maybank đánh giá Hòa Phát (HPG) chưa chịu áp lực lớn từ VinMetal",
+  "tomTat": "Tiêu thụ thép năm 2027 dự báo đạt 41,5 triệu tấn, Maybank đánh giá Hòa Phát (HPG) chưa chịu áp lực lớn từ VinMetal. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHFFSG50RkVBYUxoRXhBTXk1ZU9Jd3U0aVpDX0N2ZkMwWjRkRkRiSW5uR2VUN1FGWlFDRU1IeGlSVWY3UUo2SWFMdXdpdVU3N1N4NzBfekxMdXJVVkphVWdzYU5VMG92UlRuR0taU0RpM0o1dDIwV0RIOHFwOUkwZk9TZ3o4TldHTFZ6VENCOEhiWEFJOFdrb0xxaDg3ajI0cFdNUEtkLXUtcTBFdFFnM1lrV0hwY1BzVHhBZnNrLU11UXhiRzNEejBNdlJuRE0?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "5 bước cần làm trước khi xây nhà diện miễn giấy phép ở TP HCM",
+  "tomTat": "5 bước cần làm trước khi xây nhà diện miễn giấy phép ở TP HCM. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnExpress.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "VnExpress",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbHRyRHlfMl9xcFhqY0lDN0k0X0ctN25STzRJQ3ZPODlubDNYMWVIU0dvOXBNTzFXRk9SMmNudlN5WkdEeVNPQUZ5Y0pWZU1DNEVhQ3Ywd0VoczZ1RndKS3Zsc0oxZFRMaWpoajZsVzVZZE5FRzZTV3ZhV3RxbE9ibHl5XzdQMGNKSThsM3FTRzc4WXc1V1RvSElxaXg?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh phát triển nhà ở phải gắn với định hướng phát triển đô thị và các chính sách an sinh xã hội",
+  "tomTat": "Quảng Ninh phát triển nhà ở phải gắn với định hướng phát triển đô thị và các chính sách an sinh xã hội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWlZlS1BBd0JlLWU3VjhLTlZTSTRMM2w0UWVySFdFOG9KYlVlQ3dBRnd0a2txNkhHd2ppSnIzSmQ0enFEMmRxWS14ZHRnTHBSak9ZVE9ITHVhdzRQRnJCdk96ZTFxdV8tSmVZRDZWdzFJdmMzOWZZZUZLQ1dwTTNtWmxIUm8tbWcxY1h6Q056YlVyTU5HSG5lTm1xNkhPbHRKb3VIZDlySXZWX2RPdjhHTTBidUFLaWtDUDRTb0JqRmRyRWZBQWNtM2FmekdROGI3VHhmemItM1VQSUh4Nlp1TkpDVQ?oc=5"
+ },
+ {
   "ngay": "2026-12-03",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 3/12: Thị trường quặng sắt tăng mạnh, Vale duy trì sản lượng",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "Tạp chí Diễn đàn Doanh nghiệp",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEMtRkwzRnVON3U4Zi1WQzNJeVlLSlVmMm5BZzVMTFVVaGhIblFFNm9ISDVwaC1qUWlyNlZmcEh0LWtWbGdnYUYzZDc0LTBDV2xfejRVaUoyZGxjWFpIR0ZvWmJkYkhpanRhd3RMNDdWR294OURkdTAtRk5rLUlsWndDcFUtSGg3MUtZcjd0dTkzSmxrZm1pNUdEeEN6dXduWkE?oc=5"
- },
- {
-  "ngay": "2026-11-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Chính phủ chỉ đạo điều phối nguồn vật liệu cho 4 dự án khoảng 100.000 tỷ đồng do Bộ Quốc phòng làm chủ đầu tư",
-  "tomTat": "Chính phủ chỉ đạo điều phối nguồn vật liệu cho 4 dự án khoảng 100.000 tỷ đồng do Bộ Quốc phòng làm chủ đầu tư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoiquansat.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "nguoiquansat.vn",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc3ZESEthV04yNnhuc18tSkFGQXJ3REN4LVY2Sl9EdktrajFUTDJYSm80NjAwdXJqX2NhVE1OV0tYa0Q0bENIUnFmaHNrbTNHM1prMHplVnAxcmFnQVBjNThCWjhQNEJDVHNFelAzY1AyOGZYWTJ1ckloOGdMb2lhTVZfVEhwSy0zTGJZZ3BGLTZ5UV9QTWM1WHJhaW5xeVhxZWNCQm44UzlNc2pTNXg1dzFGUXRtUGNXRVZXdFcydWNqQ2lYdEo1LVVoQnpOV0dzb0hETGlfYUtVQUxLM1E?oc=5"
- },
- {
-  "ngay": "2026-11-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Không để thiếu nguồn cung vật liệu xây dựng cho Dự án cao tốc Vinh - Thanh Thủy",
-  "tomTat": "Không để thiếu nguồn cung vật liệu xây dựng cho Dự án cao tốc Vinh - Thanh Thủy. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nghệ An.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Nghệ An",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN08wTmh3Zm5VNFlyOFF6ZS1jVmdBZnZSZlFyTzNGVHpVTl9hSHNGRW1sYTJWcUxtcC1SeUJOcTBKWm5wdFdjSmIydF9hcHo3enpjZ2FGLThPdWpWWFJGU09jOE04N0p3aHdoVGVtWnJBQzJJWUhZR050VDl5NFp6ZVBUQXBxQkcwZVdfeGNWb2F4NGY3WFY5cWpycHRpUVNZaWZlbjNVNzAyMjdGaFhXaTh3?oc=5"
- },
- {
-  "ngay": "2026-11-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Từ gạch vỡ, kính cũ đến những công trình xanh: Hướng đi mới của ngành xây dựng",
-  "tomTat": "Từ gạch vỡ, kính cũ đến những công trình xanh: Hướng đi mới của ngành xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ moitruong.net.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "moitruong.net.vn",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0Npcm53U2xBZmpZYjg5bnpQcld1ZjloVTNxbjhJU2JkWUNxYmJqYnBndnJWQ3Q2R3pGdVgxZE8xQ2Z6MWE2SlUwa3dGdUppQjRNN1lHSGl2T1E2Mnk4MGFLSFpaUmFWdEtsVkFWWTh1MGYxakJYN1dKUlA4SDN1c2RqbzZLckNmWmhvcm44aUpyYjRIdG85TVpyMDdGMEZIcXZ1LXRFaDFJOGRiTGtOZkVuZw?oc=5"
- },
- {
-  "ngay": "2026-11-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Bắc Ninh: Đổi mới công nghệ, mở hướng phát triển vật liệu xây dựng xanh",
-  "tomTat": "Bắc Ninh: Đổi mới công nghệ, mở hướng phát triển vật liệu xây dựng xanh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp & Kinh tế xanh.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2NEWmdseWd5NW02NU82QkF6dTRtQmZaMXU5OC1ZZkF3UnpnLWp3UDM2Zjg0dUNGZ085Ym43VUhpZmtDMkJGZjFuTGxhZGRUemI4dC00SlNibTdFdDVEMXFhSTM1LXV2a2hFaVBuemlseFh0NU43ZkYyN0ptZmJlbDUyNUQxX0l4TTJGamRGRlJ3cHl3c19aVERhcUdkMGtndGw0OTg2NFFiN0Y0MndWWFZyREk?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-04T05:17";
+window.TIN_CAP_NHAT = "2026-12-04T18:39";
