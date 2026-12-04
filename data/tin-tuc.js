@@ -3,6 +3,24 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-04",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá vật liệu tăng vượt xa dự toán, doanh nghiệp xây dựng \"gồng mình\" bù lỗ",
+  "tomTat": "Giá vật liệu tăng vượt xa dự toán, doanh nghiệp xây dựng \"gồng mình\" bù lỗ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "VOV.VN",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGQ0bzQyNjJteVhYOUZBQjNaSDJmbXoteFZfN2psSk40ZUJMY2lUODl2eUZPNUFZU25SNnBXN2lIUnFEcWVNWkEteFV6Z1RndHRUSFB1QUNZOTBGeERkWUh2c01UeG5tWno3UGNZMi1EbjNUMHJJVzZNd1B3c09LbGpPallwX011WVVtNjQ1VjdWRW1xRi1jUThQNEdOWWYwMEFvd3lmb2U2RXRrYzNZ?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Sóng đầu tư hạ tầng năm 2027, cổ phiếu thép nào hưởng lợi lớn?",
+  "tomTat": "Sóng đầu tư hạ tầng năm 2027, cổ phiếu thép nào hưởng lợi lớn?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Dân Việt",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1hZT2NVV1RNLW15ZUlPdW41V25nanRPM0ZPbF82QUo5U0RTMFlIR1RETnljS0dhdkJZRVRVTXFoVEQ5cWoxbWY1UDBodU5QZnkxdjA5cU5ncUdheWVIQmVBVTcyOExLUlJPd2RLSUZzRlhsTDFaaVB3TlZmNWZOLVNpTVR6Q2JMRG1pUjQzMjZjdlpsMk5wVA?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm",
   "tomTat": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -35,6 +53,15 @@ window.TIN_TUC = [
   "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
   "nguon": "Thuonghieucongluan.com.vn",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWlZlS1BBd0JlLWU3VjhLTlZTSTRMM2w0UWVySFdFOG9KYlVlQ3dBRnd0a2txNkhHd2ppSnIzSmQ0enFEMmRxWS14ZHRnTHBSak9ZVE9ITHVhdzRQRnJCdk96ZTFxdV8tSmVZRDZWdzFJdmMzOWZZZUZLQ1dwTTNtWmxIUm8tbWcxY1h6Q056YlVyTU5HSG5lTm1xNkhPbHRKb3VIZDlySXZWX2RPdjhHTTBidUFLaWtDUDRTb0JqRmRyRWZBQWNtM2FmekdROGI3VHhmemItM1VQSUh4Nlp1TkpDVQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-03",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "TPHCM mở rộng diện miễn giấy phép xây dựng",
+  "tomTat": "TPHCM mở rộng diện miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOH.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "VOH",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3VETkdUQVJuVWRfRHZTUGFVT1RxemhlaEpmNXdxb3hZNlRaMExQVHBLY1lVQmhhNjRUeV84b2tZZjJzMjlwbnkzSVl2Mms2MG9UbVRLOVdYOElKUllhZmtndlZ5N2xtaUs1TWo3WFVJRndMdHJTOW9ZOWlReTRNX1AzNjhqU2ZrYnhQbXcwUWp1N044VE1KY0RHT0RXSTJsNGtLT3NvRQ?oc=5"
  },
  {
   "ngay": "2026-12-03",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Thuonghieucongluan.com.vn",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWh6OHFaeERaTzdhcnFRYnBtcHBnc2c1UzhWRFFwT3d4ZGhES2w5SVFXMGczYzNuQktqUVgxMDE0VzU3WmFjWS1NYUxtRmNjVmRhMWdkUlNobXY5czRoZ3o3ZGJUczF5aThkeEFKaWNEODlOMUEtUWdPeXhTUUdEQXNOTUttMXlkdGJoaHBIaE56VkU?oc=5"
- },
- {
-  "ngay": "2026-11-24",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Chính thức thông xe cây cầu vòm thép 1.300 tỷ tại tỉnh hẹp nhất cả nước",
-  "tomTat": "Chính thức thông xe cây cầu vòm thép 1.300 tỷ tại tỉnh hẹp nhất cả nước. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoiquansat.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "nguoiquansat.vn",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU05JQWhZbmtrbHEtT0VOMDJyVFd1WFhOVE54RHkzb2JEc1FwNjVldjZKak9KSVVZY1ZxN29peXk1ek9vaUQ4eWFpb0l6a2V2UWM2ZS1oU21Gejh5VllIbWdiOUU2S3JSRFNJNS1YcFhSWmQ1ZG9XQ2tZSnJlVW9TRjVoaVZpb3dVQlZ6RkhLTWZRZi1xZlFkektNTWtuN25VZ01fOXh3V1c0OW8?oc=5"
- },
- {
-  "ngay": "2026-11-24",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Từ 30/11, áp dụng quy định mới về giấy phép xây dựng có thời hạn",
-  "tomTat": "Từ 30/11, áp dụng quy định mới về giấy phép xây dựng có thời hạn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo và Phát thanh, Truyền hình Quảng Ngãi.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo và Phát thanh, Truyền hình Quảng Ngãi",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObkIxR0NQOEhVX1k1dHpydjQ2TVFyWmxxN0FZZ0FWcTYza1hKSVZ0UVlMbXYxRURTNkluaklNd3d0NUx6MzhWblBYLVhWZXBkczJHaTk2a2d4TVVGSTl1dFMtMk9tUGpoUExZWnJ6MWxDWHVra19sVk8yYTFzOGtORW9mX0tvdzd0RXJRN2J4QThNTkp3eVd6WDdZTC1PVi1N?oc=5"
- },
- {
-  "ngay": "2026-11-24",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Hải Phòng siết quản lý xây nhà ở tại các khu tái định cư",
-  "tomTat": "Hải Phòng siết quản lý xây nhà ở tại các khu tái định cư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Diễn đàn Doanh nghiệp.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Tạp chí Diễn đàn Doanh nghiệp",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEMtRkwzRnVON3U4Zi1WQzNJeVlLSlVmMm5BZzVMTFVVaGhIblFFNm9ISDVwaC1qUWlyNlZmcEh0LWtWbGdnYUYzZDc0LTBDV2xfejRVaUoyZGxjWFpIR0ZvWmJkYkhpanRhd3RMNDdWR294OURkdTAtRk5rLUlsWndDcFUtSGg3MUtZcjd0dTkzSmxrZm1pNUdEeEN6dXduWkE?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-04T18:39";
+window.TIN_CAP_NHAT = "2026-12-05T01:21";
