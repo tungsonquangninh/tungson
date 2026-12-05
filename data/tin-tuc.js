@@ -1,6 +1,24 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-05",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 5/12: Thị trường quặng sắt ghi nhận tuần tăng trưởng ấn tượng",
+  "tomTat": "Giá thép hôm nay 5/12: Thị trường quặng sắt ghi nhận tuần tăng trưởng ấn tượng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWExSN0hEZmFNTkpmVzlGakthaWlEVlZBd1JHd09SQVQ5bDJpV3YzUVVMbzZ5aWV4NldvZnNIb0VydEgwLXBoakxaekdnRzJUM1R6RUp2NjZwV21nT3Q2QkktRFcydG15NkRKd0lwb0FvU192clVYTk4wT2ZyZmZFWHhlSEJqRjVJRFBVOWVnSFBsT3FCSUV2ck1ub21Ea0gwS2hVVEttdGViVmFocjVQekVXMVJ1WDllSnpUZzlXSGlmQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Bộ Xây dựng nêu lý do chưa cần thêm quy định kiểm tra vật liệu chống cháy",
+  "tomTat": "Bộ Xây dựng nêu lý do chưa cần thêm quy định kiểm tra vật liệu chống cháy. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUXJabDJiNGtteF9aWW5IUTBNbnZIZVJ5QWRRX0RXVFRvV2lDWjN3RzBIXy1jaUU0WHBpMEM4MDJ1WGZQUFZyS0tjaS1sdGl1STNPQVJqR1RUbFVHTnFKbnJCVXctNFFiLXVUallmMVo1dnQ3cTU4S2xic3plRVBDSEk2cndHb3lWTmo0a2otcnlqME1vOWNSbkN1VEtOeENmUTBmUEdRXzBWUEczTXRzaVJTWF9oUUc4a2c?oc=5"
+ },
+ {
   "ngay": "2026-12-04",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá vật liệu tăng vượt xa dự toán, doanh nghiệp xây dựng \"gồng mình\" bù lỗ",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
   "nguon": "Advertising Vietnam",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWllWHpvdHFzU2dXMTVHbmNmVVR0RzF6dm9OdFUyeVRhek54VFpvQXpNRHBVMHlTam9FaE5Na2pJYlViZDdsMGt4b21CUjBfNW5aY2gwRVp1eDJVUzVwUEZMOFpuNjg1OHNNbDlieW56TXlJc1ExTWZYTTg0eVgwUkRIdThGajVSdEg4R09uZUtJV3RYU19vV3dxRWVsLVhfQUV4Z1dVNTg2dC1lX25nUXVtWk0wRXFjY0p0UWtrbFVJZmlxeDJwVGM4aFBLLTVFMmQ2VA?oc=5"
- },
- {
-  "ngay": "2026-11-24",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tiếp tục rà soát các mỏ vật liệu xây dựng",
-  "tomTat": "Tiếp tục rà soát các mỏ vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VTV.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VTV.vn",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTGZ0ZGpzeFl4bm94QTdWdWZfRHdRNXc2eVFRRFhKTVFiTm56a3BwTHBxN1Qwc1hualZTWE45U0l4Nzd2NktlMUROdFVGRUEyN0hnbHhqWnJKY2Z1TUZsNkZudk5fREJpaWlHeU5tdUlZWFV4NTBUaEZFSVRiTlB5bkVHa1E3QQ?oc=5"
- },
- {
-  "ngay": "2026-11-24",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 24/11: Giá thép thanh giảm",
-  "tomTat": "Giá thép hôm nay 24/11: Giá thép thanh giảm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWh6OHFaeERaTzdhcnFRYnBtcHBnc2c1UzhWRFFwT3d4ZGhES2w5SVFXMGczYzNuQktqUVgxMDE0VzU3WmFjWS1NYUxtRmNjVmRhMWdkUlNobXY5czRoZ3o3ZGJUczF5aThkeEFKaWNEODlOMUEtUWdPeXhTUUdEQXNOTUttMXlkdGJoaHBIaE56VkU?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-05T01:21";
+window.TIN_CAP_NHAT = "2026-12-05T11:42";
