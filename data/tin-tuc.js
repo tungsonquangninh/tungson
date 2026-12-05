@@ -3,11 +3,29 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-05",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 5/12/2026: Quặng sắt tăng tuần mạnh nhất từ tháng 3",
+  "tomTat": "Giá thép hôm nay 5/12/2026: Quặng sắt tăng tuần mạnh nhất từ tháng 3. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlFobHd6NC1lTnN4aU5HbENvWlVFdUxmRWoxRVFDdGpFYTNCUGxXeUFwejVuWDMyZmlNeFNCdURpLTZtc2JLOWR2bW12NmhHMEZvTGQ0WlBYMThyVW9aODVKM0xhSEFoZEVqcmxhVldKanJEdk80ejRlVkRlcHg4bnZ0cWk2VTFUZG0xTHFxWjlfSmhUeUt3V0pNdHBYZHdKd000N0tsZTBGWVk?oc=5"
+ },
+ {
+  "ngay": "2026-12-05",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 5/12: Thị trường quặng sắt ghi nhận tuần tăng trưởng ấn tượng",
   "tomTat": "Giá thép hôm nay 5/12: Thị trường quặng sắt ghi nhận tuần tăng trưởng ấn tượng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Thuonghieucongluan.com.vn",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWExSN0hEZmFNTkpmVzlGakthaWlEVlZBd1JHd09SQVQ5bDJpV3YzUVVMbzZ5aWV4NldvZnNIb0VydEgwLXBoakxaekdnRzJUM1R6RUp2NjZwV21nT3Q2QkktRFcydG15NkRKd0lwb0FvU192clVYTk4wT2ZyZmZFWHhlSEJqRjVJRFBVOWVnSFBsT3FCSUV2ck1ub21Ea0gwS2hVVEttdGViVmFocjVQekVXMVJ1WDllSnpUZzlXSGlmQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-04",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Rà soát trữ lượng, bảo đảm nguồn cung vật liệu xây dựng",
+  "tomTat": "Rà soát trữ lượng, bảo đảm nguồn cung vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzlVSVVRQnJZWXI3bmFPSUlqMXg0cnAxaXZXbXFUeHg4RUYwOXZmc0tQV1BPd2dqX0NhQTJuWjI4amZnNlZ6bEp0Z0FULUNobkRWbXpTTlg4VFRIUkJScThVd2tCUjExRFhOa3ZDRkNCVUM3S3dDN19kZkEydEhOQ0RoLWxHek8zWXpfb0JOUHlWQWx2?oc=5"
  },
  {
   "ngay": "2026-12-04",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Mua sơn nên kiểm tra tem, mã QR và mua qua đơn vị có địa chỉ rõ ràng để tránh hàng kém chất lượng.",
   "nguon": "Phụ nữ Mới",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazZDZHRKckZGMDNScHA2empiUmVFdHpYZXlrWUdpS2NldFlkd2tEakYyalZzSzRfX256X1VoZGY2UmpWU0JBZjlkZGR3b1lYU1lla0ktcC1GOG16Y1JmSURyY3RJVkJNU3pJMU9PcF9aODgtNmdUc0txb0ZFUmptTW9nUEFyTzlHOE5fdUJvZnVBcUsxQWJvbmF1SWd5NUhlZ3ZONURxU1FCRzVrcC0wdWVzWGNCNmc?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Từ ngày 30/11, áp dụng quy định mới về giấy phép xây dựng có thời hạn",
-  "tomTat": "Từ ngày 30/11, áp dụng quy định mới về giấy phép xây dựng có thời hạn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo và Phát thanh, Truyền hình Quảng Ngãi.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo và Phát thanh, Truyền hình Quảng Ngãi",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjJZVTM1NmxiRzlfSnhWUUtWb045LWxFaEFMUmNkTGdUaEhsTW94MGxzdHkzNi1KdnIxb2Vha19fVldEVlNNZFFJQlJjaF96OHhlbTE0eXZEbXRsbld2Z2ZvRnFidHN6WXg5bGNtdnFUcTVWb2pPbTR1UkhlUHJSdTRaT2Z6TGxIOFFRZl90bzJoN2RIMXozOFg2N0UwazVrV3EwNVdpaw?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "IKEA chọn Wild Fig làm màu sắc của năm 2027: Sắc tím mận trầm mở ra xu hướng nội thất đề cao cá tính",
-  "tomTat": "IKEA chọn Wild Fig làm màu sắc của năm 2027: Sắc tím mận trầm mở ra xu hướng nội thất đề cao cá tính. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Advertising Vietnam.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "Advertising Vietnam",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWllWHpvdHFzU2dXMTVHbmNmVVR0RzF6dm9OdFUyeVRhek54VFpvQXpNRHBVMHlTam9FaE5Na2pJYlViZDdsMGt4b21CUjBfNW5aY2gwRVp1eDJVUzVwUEZMOFpuNjg1OHNNbDlieW56TXlJc1ExTWZYTTg0eVgwUkRIdThGajVSdEg4R09uZUtJV3RYU19vV3dxRWVsLVhfQUV4Z1dVNTg2dC1lX25nUXVtWk0wRXFjY0p0UWtrbFVJZmlxeDJwVGM4aFBLLTVFMmQ2VA?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-05T11:42";
+window.TIN_CAP_NHAT = "2026-12-06T01:24";
