@@ -1,6 +1,24 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-06",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm",
+  "tomTat": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VTV.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VTV.vn",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMW1MVng4bGtXV0hDRFVJeGFIcFJyQ0QtUDRVYUd4M0ZsV1BmODExWWxmVWdYR2s2MnR1cTFZVkpJVEtHMm40QmF0UVVEMkFYSDk0Mmpxc3VMOVZyQjVUaGlOdGlPWFp2MTdES3ZvSW5QblNIaHI5eTlTYWJkM045R1JUOENtT2tOcFdKX0x0VVlCakx6TFE?oc=5"
+ },
+ {
+  "ngay": "2026-12-06",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Tỷ phú Trần Đình Long hai lần \"đại tu\" dây chuyền Danieli tại Dung Quất: Lắp thêm giá cán thứ năm nâng công suất lên 3,9 triệu tấn/năm, nay thay hệ dẫn hướng thủy lực sau 16 triệu tấn thép ra lò",
+  "tomTat": "Tỷ phú Trần Đình Long hai lần \"đại tu\" dây chuyền Danieli tại Dung Quất: Lắp thêm giá cán thứ năm nâng công suất lên 3,9 triệu tấn/năm, nay thay hệ dẫn hướng thủy lực sau 16 triệu tấn thép ra lò. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Doanh nghiệp Cuộc sống.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Doanh nghiệp Cuộc sống",
+  "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOdXpGNjBBWG1DNGFESjBUbjdSRVpBdU1NTkpfZXJqZHZxb0ltZ29vR0JBMTIxa1F0dTUxS1R3cmhkdDVxcVBiN0dpdmRnQzNKTzgzR1Y5Y1FUeFFzNC1vZWlSaEQwYXFQUXRqRWpBS0VFNUwzQVRpYVZ1UnlRTnJpRmZZa0o4V1FDRUpMa29BZVgtMk5IMGpXelpXVkdEYmM4LWkwak1Kbl9NZUllRE95ODUyMXVjUWliNV8teElxUi1CeDI4WXM2SHRHVzJGZ2d3b3paQy1DUVFwRl9SaEk4VjBENU1nQVo2SFhGNWt3SDB0blB3MnVoUGltX1R2Q0dzbVdpQXlHM0hITHIzU3FWZ3BxaThWeC1ORURrTGhxelQxR3NBZlZERkJtZk1ZU2lCcXRqU2p6dnVlWElNY3hyTmZ2czJoTFFwM1JEN2VuSmlOWnZuZldB?oc=5"
+ },
+ {
   "ngay": "2026-12-05",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 5/12/2026: Quặng sắt tăng tuần mạnh nhất từ tháng 3",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Laodong.vn",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFZUSUN1YjlyeUtvdVE1cXpOWWV5ZGNhRnZFQ1pGdVloM2tPVU1FM21SZDFxeFJtbUhqYnhpdlJMMDU0WXRIenFQejFTdThESWQ5VmVfbmg4VG9HeWlPRVBHRXBnb3pxTTc5ZVg2QUd3Z2hJRkhkWEJFRUJXMld2VUFUY0FjX2pEMkJvUXBJa0JrUm9tYVpNYmxjUXFHUDZWcGNSNHdHM2otUjVURXJyYXQ0VEFHWHc?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 25/11: Quặng sắt vươn lên vùng giá cao sau nhiều phiên biến động",
-  "tomTat": "Giá thép hôm nay 25/11: Quặng sắt vươn lên vùng giá cao sau nhiều phiên biến động. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGJHc2FqNFBLYlJDVHE3bF9wM1NLbnJjVlRwQ0o4ZWlPN0FxTjM4TXg4dTk3aFluVWZnZURPQnQ3QlpzX2g4ekVrNm83bmhibDVaNHJKUkY0SXFjcGM4RGVpYnhmLVNmUVpsSzBMT3lIb1pTeVdlaXhEUDAxU2dWaDN5dTFHMlJYNUpSYVVOcjhZZWxsZktIb19zNXZxODJQWVJuelNmc1ZmZnk4cG5USE5KYU1qLVR4Q185Z2tZTF9FbFZ0bHc?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "thi-truong-son",
-  "tieuDe": "Nghiên cứu sản xuất sơn nước từ chế phẩm màu thu nhận bằng phụ phẩm nông nghiệp",
-  "tomTat": "Nghiên cứu sản xuất sơn nước từ chế phẩm màu thu nhận bằng phụ phẩm nông nghiệp. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Phụ nữ Mới.",
-  "gocNhin": "Mua sơn nên kiểm tra tem, mã QR và mua qua đơn vị có địa chỉ rõ ràng để tránh hàng kém chất lượng.",
-  "nguon": "Phụ nữ Mới",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazZDZHRKckZGMDNScHA2empiUmVFdHpYZXlrWUdpS2NldFlkd2tEakYyalZzSzRfX256X1VoZGY2UmpWU0JBZjlkZGR3b1lYU1lla0ktcC1GOG16Y1JmSURyY3RJVkJNU3pJMU9PcF9aODgtNmdUc0txb0ZFUmptTW9nUEFyTzlHOE5fdUJvZnVBcUsxQWJvbmF1SWd5NUhlZ3ZONURxU1FCRzVrcC0wdWVzWGNCNmc?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-06T01:24";
+window.TIN_CAP_NHAT = "2026-12-06T11:16";
