@@ -3,6 +3,24 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-06",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá",
+  "tomTat": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmhFY29FRzdFRFN5Nk1SdHlSSXJGbjZPdm85SHljeDFoZVp1bjJIOWVrNEYzSm95djBRR3N5TGhScVRsTmstZjg1ZVViYXF5OW5ieTY4UHhnemZkWmlRVUwtOE1iOHVDOXBhWFBYbzN0OUhnTlRaWU9yaUQ0Q2hUcEJqSUdEdE1zMTN1QjEzSmJ5aDA3T0pzbHprVG1HNmZiMVE?oc=5"
+ },
+ {
+  "ngay": "2026-12-06",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "TP. Hồ Chí Minh cấp hơn 38.400 giấy phép xây dựng | Vươn khơi - Ngày 6/12/2026",
+  "tomTat": "TP. Hồ Chí Minh cấp hơn 38.400 giấy phép xây dựng | Vươn khơi - Ngày 6/12/2026. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ HTV.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "HTV",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlFla3BrbjUtSC1yZ3RoZVBQTTVTdmF3VnY5SlVGdGFEYWRkN210V2s1Ri00WGZLNl9tMG9XSDA3a183SXUxOFJ6SEdfU1pLeXllMFg2Q2hrU2stNnZwQmFoeW94NUZycHlvZEpDRW5HWmlsSnVqR3lBZU9tdG9EMVBYbE14MEJrX2J1VHJhMDdOMENmRmZPaGVEeEMyX2VsZjMyX1k1YTJlZDh3VU1F?oc=5"
+ },
+ {
+  "ngay": "2026-12-06",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm",
   "tomTat": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VTV.vn.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "nguoiquansat.vn",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX3dtRE5GNzlKNGlpNVdvb2VsTFNNVHhPMGg3T21vQzFpZWotcmxjSW5kTUd0U01uNE5SSC1FQTJqUHdWc2hxc2FQOVdxWUpOTFNsbUpXTWFYY1BsckJqNWluNDFNV1dta0hvR1pnY2QxamQ5Y042bWJIWDUzVlNuQkgyYnplWDE4Slp5UTRLVzgzZERoOW5SSnU5T0JlUjl4M2tELU95LVpwcTNfdTMwOUxOc3F6RlJ2VlJnSmdHUkhiUW5tbkhtRjhoem4xQlVxclNvUFJ1SGxlY1JWV2hwX3FGY2hJa1U?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP.HCM: Từ 30/11 miễn giấy phép xây dựng cho nhà ở riêng lẻ, trạm sạc, tủ đổi pin",
-  "tomTat": "TP.HCM: Từ 30/11 miễn giấy phép xây dựng cho nhà ở riêng lẻ, trạm sạc, tủ đổi pin. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ baodautu.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "baodautu",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0UtckNqaGpwQVBNakE1M09yakhURUdTU2F5RC1fa0xvdTY2SjRreFFDTDMtMGt2eEM2ZHlwWTJxQm91YmFOOGNHVEF1c3huSUgzTlBta0Y1c3R4MDFFRnlKd0NqMHJPVUR4MDNxWXFDVnFQYUtYU3RDVXYzTjRqVnFIRUw0b0hQdnY3amF4cmxyQzhWdDBONTN5c3JyTkFYa2phZWJ0dlYxdkNObHc?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Gia Lai khởi công nhà máy chế biến xà bần, phế thải thành vật liệu xây dựng",
-  "tomTat": "Gia Lai khởi công nhà máy chế biến xà bần, phế thải thành vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Laodong.vn",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFZUSUN1YjlyeUtvdVE1cXpOWWV5ZGNhRnZFQ1pGdVloM2tPVU1FM21SZDFxeFJtbUhqYnhpdlJMMDU0WXRIenFQejFTdThESWQ5VmVfbmg4VG9HeWlPRVBHRXBnb3pxTTc5ZVg2QUd3Z2hJRkhkWEJFRUJXMld2VUFUY0FjX2pEMkJvUXBJa0JrUm9tYVpNYmxjUXFHUDZWcGNSNHdHM2otUjVURXJyYXQ0VEFHWHc?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-06T11:16";
+window.TIN_CAP_NHAT = "2026-12-07T01:14";
