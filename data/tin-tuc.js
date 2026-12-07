@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-07",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Tăng cường quản lý, kiểm soát, đảm bảo nguồn cung và ổn định giá vật liệu xây dựng trên địa bàn tỉnh",
+  "tomTat": "Tăng cường quản lý, kiểm soát, đảm bảo nguồn cung và ổn định giá vật liệu xây dựng trên địa bàn tỉnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Sơn La.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Sơn La",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZVB6YmZvcnk4YVUzMkNmRzh4amZpeGN4OE1Yd2Y2ZkVENnBFeFphX2x6OE53Y2p4SmxBek9FSVJOSGhXWjUyejYxeEJGWl9ObjVxY0lnM2hYQVRCQjE1V3oyZTVfeDF0Mk8xNjh6TUdGUG1qbWRaQ01BMDN3WXRiM1NFZGFwckZRV294eFhGaUtyUzdmdFp1ZWdSRm9fQV9uY0ROSmdhcjZlZkdQRlNVSXFoT0VheHVsZzBiUVFGZHJDN0l5RlVmZW5ucThmTlFXR2EtT09lRm10SzZoMXh0WVYtOU5yLWM?oc=5"
+ },
+ {
+  "ngay": "2026-12-07",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 7/12/2026: Thép Thượng Hải tăng nhẹ, quặng sắt giảm",
+  "tomTat": "Giá thép hôm nay 7/12/2026: Thép Thượng Hải tăng nhẹ, quặng sắt giảm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmNsNU9zZGdETEdBeE9Jd2p2NjFhNnNsdGlrSTFhQU95d1BZN08wQ3FRbjg5YmNKMVJfcEJjUFplN25iQWJqck5ET1ZYMXJlWDUtZ0pYRUNQaGxYdFM1X0tkWTA4cDNxeXY0ckhKXzN5aEg3bFc5SHZpX2VSdmZKZE1CUHYwYURGTTkxNHZyd1lVUXVFZGF1TC1LcWxud19UMThpdW94aW5tdw?oc=5"
+ },
+ {
+  "ngay": "2026-12-07",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh dự kiến huy động gần 360.000 tỷ đồng phát triển nhà ở đến năm 2030",
+  "tomTat": "Quảng Ninh dự kiến huy động gần 360.000 tỷ đồng phát triển nhà ở đến năm 2030. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "CafeLand",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOHVCRWR0bUhsbHA4WjJiTXBONTJOLTJuTkRMQ2FZY1dwZDhwWjY3U1RncW1oUmRQU0MtYjdNY3dmTDFDSUhIanFETDlBblZORXZ5aERIR0tVaHYyQUw1OEx5RVZ0cXJJaGpRS3FTeWJBdkp4V0kycmMzX0wwdVl4SFdyTVkwVEhydHQ5QlFPOWwzWjNIcy01ZFNidl9vTW5Gc3FPVXMtOFY5M1VGRHB5TVpZZG1sNm8?oc=5"
+ },
+ {
   "ngay": "2026-12-06",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "nguoiquansat.vn",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmRLMElqY1pETXlDSm42N1BuNEYyS29EM2NFVnZJamNrTHcyRzJuVWtmVXNCY0llcVFHTXR4cWI0UnpMcGxzRUJwWUlnTDRxRjZfbV9UcDFlRG1DSExwbjNzbmtYaVU3NVlQbmxWa1dXX291Nm4wNWNCenA4eU0wVUZFeHJXZEhucjh5NWhWdFV0RlhCN3dra1ZnakhQQnFuRmFZVWlXd0hhRzA1TXc?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TPHCM miễn giấy phép xây dựng nhà ở dưới 7 tầng",
-  "tomTat": "TPHCM miễn giấy phép xây dựng nhà ở dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tiền Phong.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo Tiền Phong",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUNyMnFVVllVMFJ4NVNTQUU4SWhhWFRtYlNnbE5RME5VWXBTNWQ0dkJjVkFUcHlqbFVkUVZ6ekpUVjJ4TVhSeVdzY1REUWNRY0RhT2RwLVVZSGFFa1VaZy0ySzg4WFhwQnhTQlhBd01YMi1XbGM3RnFCWlhhMUFZRUdqbWU3V1I5ek5nTg?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "UBND tỉnh cho ý kiến vào chính sách hỗ trợ phát triển cụm Công nghiệp và quy chế xây dựng, công bố thông tin giá vật liệu xây dựng trên địa bàn tỉnh",
-  "tomTat": "UBND tỉnh cho ý kiến vào chính sách hỗ trợ phát triển cụm Công nghiệp và quy chế xây dựng, công bố thông tin giá vật liệu xây dựng trên địa bàn tỉnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Nghệ An 24h.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Nghệ An 24h",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbDR6SmVuLS04N2pSdUp3Zy1yblV1NnVjeFlydzZUOUZJQmNIeUxIU05uLUE0dmwxaVg4TXB6YkkySGYyNW1HU1IzaEpDZnh5Zi1KVnRYVmNPMWYxekthUnpZUFhmQzBRZngwLWFzS2loN3h2bWxwdGYyQmR6TzlnU2dVY29rSWh3VnY4WkJxbWpGNHprV01nSi1JSDNiZkItY1U5NGt0REdmc1ZiSjJUdUhJX1JBZHZhWElPREtTVWlxdnB0bW9KTnUtNUhzckg4Wkk4aGZtUHhVcktTdl83cTJkR29fczkzZnNmN1dFVFRxMWhqVzRCcnFta09rZUFMSGl6N1o2QUpmWmgxRHc?oc=5"
- },
- {
-  "ngay": "2026-11-25",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "'Miếng bánh' 4-5 triệu tấn thép cao cấp tại Việt Nam bị Nhật - Hàn chiếm 40% thị phần: Hòa Phát mở đường giành lại sân nhà",
-  "tomTat": "'Miếng bánh' 4-5 triệu tấn thép cao cấp tại Việt Nam bị Nhật - Hàn chiếm 40% thị phần: Hòa Phát mở đường giành lại sân nhà. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoiquansat.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "nguoiquansat.vn",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX3dtRE5GNzlKNGlpNVdvb2VsTFNNVHhPMGg3T21vQzFpZWotcmxjSW5kTUd0U01uNE5SSC1FQTJqUHdWc2hxc2FQOVdxWUpOTFNsbUpXTWFYY1BsckJqNWluNDFNV1dta0hvR1pnY2QxamQ5Y042bWJIWDUzVlNuQkgyYnplWDE4Slp5UTRLVzgzZERoOW5SSnU5T0JlUjl4M2tELU95LVpwcTNfdTMwOUxOc3F6RlJ2VlJnSmdHUkhiUW5tbkhtRjhoem4xQlVxclNvUFJ1SGxlY1JWV2hwX3FGY2hJa1U?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-07T01:14";
+window.TIN_CAP_NHAT = "2026-12-07T11:34";
