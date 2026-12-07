@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải",
+  "tomTat": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHU1Sm42MW9ONnVrdUJITE5KNzBRSFJrYmd2aHZtUzhVWC1vMWI3cElDTWhWM3NuRlRPZURqZzRhQTZsVTc1cmFPVnM3V0J4WmJYZVBRZ01pMEpSbG8wcEtnNWgzNmVMODA5YkRJR2VVeFU1STNBQmhNSkk3QnZHUlJQMUxuMUU5SVVFRUgyWUpXVW5ST1FyekdlZGJHd0xDeHpWR19aMA?oc=5"
+ },
+ {
+  "ngay": "2026-12-07",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 7/12: Than luyện cốc ghi nhận diễn biến mới",
+  "tomTat": "Giá thép hôm nay 7/12: Than luyện cốc ghi nhận diễn biến mới. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGJrNGpmRmVNLUhzYm1XRWpYQVZNeWtwWk9UYmNKeFRWSHBxUDBCa1pFR25LZVdaM2pXNW42cjVBVEVIaVhXQmt0ZkkzT29QU3dfbmZRV2JIejB5UmVRdVdtWEs0ODdmTnNJV2JyWVdrOXBGb3RpTUtPNkF2RnptVUtvNFJHNEFUMWxVYU9LZzY1bXZRRk9uQWZQWnNOZnhrdTZzMkt4VUZ6Zw?oc=5"
+ },
+ {
+  "ngay": "2026-12-07",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "TP. Hồ Chí Minh mở rộng diện miễn giấy phép xây dựng",
+  "tomTat": "TP. Hồ Chí Minh mở rộng diện miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ https://nnmt.net.vn/.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "https://nnmt.net.vn/",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96X2VfUC1heUk5TnJHak1RbDhQbm5XR1UwNHlGdnliNHhtc3dDQjh5ZndXTkl0TXBxU1ZuN3ZBdzc1MlVjMlpCUFhsSkRYTzl0VUZwWUw5XzU4WWdjZ0VqVjJpTEZNNl9KMWRZSkg3OGhsX19VZU9QRlN4bw?oc=5"
+ },
+ {
   "ngay": "2026-12-07",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Tăng cường quản lý, kiểm soát, đảm bảo nguồn cung và ổn định giá vật liệu xây dựng trên địa bàn tỉnh",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "CafeLand",
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWtjSVRCUjA2Z0ZtOWRJME12VVFmSVBUR1JiVHlqQ0psOXdyVFZhOWNaT3piRGFEN2g5d3BpWnJXN0NzSW16VGlUdWJxRmpCelduc0FOeEliam1qVFBZZVNKTW1TV0x3T19wdGtxMFNlWjZFMUx2Zk94VkktckFuT19OWG9ieHBscTYxOU85dnVJazVhV2hRcFRkYlVzdDM4RzY0djRPREVYSHI4dmxmTmtqMVhIcHNzQUQ0VTV2U3FtM3JMbXdIMEw3MmNuR3ZWeGM1WGZJMHVDNmIzU3ZTS0IxWDk?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "Sản phẩm nội thất và tiêu dùng đang lấy cảm hứng từ thực phẩm",
-  "tomTat": "Sản phẩm nội thất và tiêu dùng đang lấy cảm hứng từ thực phẩm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnEconomy.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "VnEconomy",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXhndnNrZnA3cmpaZGNfX1NGSWNrOWladk9sX1dMLUVmbWw3N3NaamJLSlhTTjVfek43bVdvZk5nekt2dHZDa1VOdjNUbUpEOUpXa00wdjR2VWY4bjV4YW5MSjFjMVR3QWVkdWJLcHdZLWZQQWQ4SjBJSDlMNnRucFlPV19JT1ZYUDhkNG9EMA?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Ninh Bình: Điều chỉnh, bổ sung giá vật liệu xây dựng tại 6 khu vực",
-  "tomTat": "Ninh Bình: Điều chỉnh, bổ sung giá vật liệu xây dựng tại 6 khu vực. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ dangcongsan.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "dangcongsan.vn",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPanhlZW5jTUJTaFkwZHc4MDMtVFZVNDVXNnFMNXFuUk1NWlRLMzJNOHo5blRpeWRVT05WdVg0T3ZQQXRLNVBKM0RkRFNFUDlPOFpZeC1qckRPeXRsOUdqQmk0MnNHQXFSdDh2YmRNcS1keHEyTHBvcHRXTjZ5TXczdFNKTnB4emI2R0J2WklmUUJuNFNRRnJpOUIwbWlmeHlVelY1ZkE1OFVrQmRaekhtUzA3NXJUR3Y1ZWZOVE5pOHlLUQ?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "'Vua thép' Hòa Phát (HPG) được dự báo lãi tới 7.500 tỷ đồng trong quý IV/2026",
-  "tomTat": "'Vua thép' Hòa Phát (HPG) được dự báo lãi tới 7.500 tỷ đồng trong quý IV/2026. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoiquansat.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "nguoiquansat.vn",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmRLMElqY1pETXlDSm42N1BuNEYyS29EM2NFVnZJamNrTHcyRzJuVWtmVXNCY0llcVFHTXR4cWI0UnpMcGxzRUJwWUlnTDRxRjZfbV9UcDFlRG1DSExwbjNzbmtYaVU3NVlQbmxWa1dXX291Nm4wNWNCenA4eU0wVUZFeHJXZEhucjh5NWhWdFV0RlhCN3dra1ZnakhQQnFuRmFZVWlXd0hhRzA1TXc?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-07T11:34";
+window.TIN_CAP_NHAT = "2026-12-08T06:17";
