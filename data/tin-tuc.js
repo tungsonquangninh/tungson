@@ -3,11 +3,47 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-08",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "‘Nhà lắp ghép’ – giải pháp hiệu quả trước tình trạng khan hiếm vật liệu xây dựng",
+  "tomTat": "‘Nhà lắp ghép’ – giải pháp hiệu quả trước tình trạng khan hiếm vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOH.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VOH",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOVppRkN1Q0tkUkhUam1nYmdoaGNsTWdXVlR6d0RucGUyXzlPUHh4RUEtLTlscUY0XzZtRVlVNUJIZ0Q0OENzVVdkcjVjZm9Ld3pwT3AxMVlQZmc2cy1TSXJtbE9LM2RobXlCR2FoSnROUmZRMndfM04xdFFqWjd5NzA2U21xY0d5X0p4cFdZRXU5c2VLZEFzaXVPc3FtZDBFa2VYMlczUFAwZG40V0NIS2FXYUszbVYyS3dkZTJ0dDc4aVFJV29jS0gxalp3M3RTZXY1c1M1X2pJbHNPU21GTWdKRTNxYld1WVl0OWFmRlBBRThaMGVlUmd1RTJ0T0V5dVVKMw?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 8/12/2026: Quặng sắt giảm sâu khi sản lượng gang chạm đáy 9 tháng",
+  "tomTat": "Giá thép hôm nay 8/12/2026: Quặng sắt giảm sâu khi sản lượng gang chạm đáy 9 tháng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWp3bmRQZDZaLVJtdk5VVnQ5TFBUcnhuWHdSZzdwXzVnWVdPSGJDVEtablVjdWNzdXplWVd3TE5HdkV6Q1ZjOFZDaE5FVTR5cGdJT3plOEg4a09MZ1ZqU1JsekJNZFBXc1NvVXV1c21rSkR5dVYwei1hbTlNS0VyelI5eWdQMUNNNmVac2xmZ2tSWkZsN05BalNoc3J3S09FQzFCZHNfY0FpOEJud3N0Wm43N2QxYzhFekRNYUd3?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "TP. HCM miễn giấy phép xây dựng nhà ở riêng lẻ dưới 7 tầng",
+  "tomTat": "TP. HCM miễn giấy phép xây dựng nhà ở riêng lẻ dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Điện tử Luật sư Việt Nam.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXU2LVRiNDJzeU9HSlhEYVM1bXlGTDdNeXVLNUdYTXZnYldVUUljTWFzbkMwRG9UZzN2aHVBWEVTbUlaMzdGN3Nkb3dFTVdIb0YyeTQ3U2tkc1k1Z01DVUszRE94cHBrQk12S2FhcjlWb0d5aXIwX2dNNDQzMlAyTU5xckpKbUhSS1FUZkg5dw?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải",
   "tomTat": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "tin.skydoor.net",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHU1Sm42MW9ONnVrdUJITE5KNzBRSFJrYmd2aHZtUzhVWC1vMWI3cElDTWhWM3NuRlRPZURqZzRhQTZsVTc1cmFPVnM3V0J4WmJYZVBRZ01pMEpSbG8wcEtnNWgzNmVMODA5YkRJR2VVeFU1STNBQmhNSkk3QnZHUlJQMUxuMUU5SVVFRUgyWUpXVW5ST1FyekdlZGJHd0xDeHpWR19aMA?oc=5"
+ },
+ {
+  "ngay": "2026-12-07",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Đề xuất hỗ trợ tối đa 6 triệu đồng cho hộ dân lắp điện mặt trời mái nhà ở Quảng Ninh",
+  "tomTat": "Đề xuất hỗ trợ tối đa 6 triệu đồng cho hộ dân lắp điện mặt trời mái nhà ở Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVdzY0l2Ql81aTlkY05QQzY1MXBzcGRILXBwbUhGRmczSzNZS0ZobWJFUXhWaU92SVVTRTlrNWlIUE9hRW1zZW9BWE4wOEJGZVlpbWFuWmRsdEFWZ3Qya0pZWFllalZnX1E2NkJ5bGM3LXluVWJuMy0yeWJ4d2xtZFFPTlFFSV9Lb19tamN2cTNFYXVRNnRVUmNiSmxXbUhNOEttak9nWmI0a0JGRnV6Y0lwRXVJZDAtSjB5YjlZaw?oc=5"
  },
  {
   "ngay": "2026-12-07",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTdSeUJaWHl2Tk5zejJ1clhxY3N3NGVFdVM0Z1NIYV9ocnNlcnVub3o1YXlGRkdHVDctdXZ5RTV2YWNTdTBNbGk3d3FKVDZrd1Y5eHB2RVpJLWJuNVBMUWFFbVJJUzN5dzloZUxsUGt2dlZxWXUtYmd3dWpJNUl3RUtTUlgyTWdGMUNLTWJzaWotYkhGRHc3NXVjZ0FyZUdFWHlpcU1rNW9Mal8x?oc=5"
- },
- {
-  "ngay": "2026-11-27",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng: Thị trường xây dựng đón thêm động lực",
-  "tomTat": "TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng: Thị trường xây dựng đón thêm động lực. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thế giới tiếp thị.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Thế giới tiếp thị",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWWo5N1pHaU5MYy1pdTZ3dG5GZVJ3NG1hYkZacFFEbEtQOWxhYnRTekdfN2FVQW1QbnJyZFVDNEJWbi1vbVlYRnYta3lEaTVwRUtDUC1mbEM4U3dTVU5nTkdSdzhSWEFxTkIwV1ZMUHJFUjRSNmtOb3I1UDdvTWRxVC1PbHpsVl8zSlR6aDU3VlVoMUZMZzFQVWh1cUlEdTZzQllmODA4cHVqeE5PN2NJY3VicXhuSDdEeFl1VXliYm5pMVdLbzFpcVpHZnNIUQ?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Cần ưu tiên giảm phát thải cho xi măng",
-  "tomTat": "Cần ưu tiên giảm phát thải cho xi măng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Xây dựng",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmZfdGs0OUVSc1VFSVVsTUM5ZThCZEM5d3o2Rm9OUWVwQ0pyeF9BUWVFRnFxbXlIcFdTclZJZFhwbkFkYWJ5ay13UWtpU0dhOXRQdFhnaXRDcHcyMzd0V0l4aDlwMXAtazMzaHdIWEJxMHZTSk16VFBTb2RvbktYUjM0NlJpNUpHQm5j?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Huy động 4 tháp nâng thủy lực và 126 trục bánh xe, di dời cây cầu thép nặng 4.000 tấn mà không cần tháo dỡ, lắp đặt qua cao tốc chỉ trong một đêm",
-  "tomTat": "Huy động 4 tháp nâng thủy lực và 126 trục bánh xe, di dời cây cầu thép nặng 4.000 tấn mà không cần tháo dỡ, lắp đặt qua cao tốc chỉ trong một đêm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Doanh nghiệp Cuộc sống.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Doanh nghiệp Cuộc sống",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbTh6YkpfYWtPU2tkZzY0WHJDTXgxdlo1WThyRGc4NlRaLWZnelJQV1N2eGVSQ1dyZmFCdXVjc1JGRG9OZ3JYaVpub2NUcGgyS1g0WjBXcm9aMkVKOHE1d2ZwM1lia2U0MFBQdVZXTURkOW9NdXdVYk9nd09hcUw3aU80LWZpZjhhQnRFRXd0QktsMnNZVFB1WVllUGdsUWxyZ1FUM01UUWVHbV91M0plVnplQ2EzMUdJZlhhSVUzeEYzYTRGTWpGaEFhVUtqM2NDV1g5eXZkNTR5cEFEOXpnQ0kweW50N05wLW10X3NxMmxlUW1fcTRuZUpocXh3c3llODMwbElub0pGdUxJTUhKTkhCeVo?oc=5"
- },
- {
-  "ngay": "2026-11-26",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Bất động sản 24h: TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng, mời gọi đầu tư 90 dự án hơn 1,27 triệu tỷ đồng",
-  "tomTat": "Bất động sản 24h: TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng, mời gọi đầu tư 90 dự án hơn 1,27 triệu tỷ đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWtjSVRCUjA2Z0ZtOWRJME12VVFmSVBUR1JiVHlqQ0psOXdyVFZhOWNaT3piRGFEN2g5d3BpWnJXN0NzSW16VGlUdWJxRmpCelduc0FOeEliam1qVFBZZVNKTW1TV0x3T19wdGtxMFNlWjZFMUx2Zk94VkktckFuT19OWG9ieHBscTYxOU85dnVJazVhV2hRcFRkYlVzdDM4RzY0djRPREVYSHI4dmxmTmtqMVhIcHNzQUQ0VTV2U3FtM3JMbXdIMEw3MmNuR3ZWeGM1WGZJMHVDNmIzU3ZTS0IxWDk?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-08T06:17";
+window.TIN_CAP_NHAT = "2026-12-08T15:33";
