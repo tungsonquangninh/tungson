@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-08",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "[VIDEO] Nhà thầu cuối năm chịu áp lực thiếu thợ, vật liệu tăng giá",
+  "tomTat": "[VIDEO] Nhà thầu cuối năm chịu áp lực thiếu thợ, vật liệu tăng giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Tri thức và Cuộc sống",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzNrRC1yazh1Q0ZfcUx6M2J6b25TcGVtck14bXNsUHZnNVJoeVRWSkRYRGwtREVBM3o2ejJVU1l0ZnE5Q1lxR09hWU4tX3lJN2trWUFFd3RJR2JwVGlIMTk3c0RlcWJtcFFPX191SjBPa2hNZE1HUjZEWHRJQ0NvQ2lTWlFKQl9QdnlFZWZ4QnhYakNDd1J3R3dZZVg0SlNnbHRwZHJ5bw?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Mexico áp thuế chống bán phá giá tạm thời đối với dây cáp thép Việt Nam",
+  "tomTat": "Mexico áp thuế chống bán phá giá tạm thời đối với dây cáp thép Việt Nam. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUN2ZlhyLVBoQXc4eDJRMkpkSjFUVlJNazVlaEt5T3Zydmt0ajhhR0RoTjRucFVKZ0xhWlJWYnlKOUxvbEdJdHZsaGdLcnNPQnYwd0hIUFJWSnBVVE9oRDFJbHhIOGdGd0kwZHNScGY4UW5wbklNTDdNRnhoX2t1enhKb09WYUJGU2dPRDgtbnNNVnZKRFdxeTM5a09udmFWTE1j?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Ghé thăm nhà nữ hiệu trưởng nghỉ hưu: Sống hơn 10 năm không thay đổi nội thất, căn nhà vẫn đẹp sang và sạch đến khó tin",
+  "tomTat": "Ghé thăm nhà nữ hiệu trưởng nghỉ hưu: Sống hơn 10 năm không thay đổi nội thất, căn nhà vẫn đẹp sang và sạch đến khó tin. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ aFamily.",
+  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
+  "nguon": "aFamily",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORzBtTHplOGNwS2NaVU84ZmlvaU1qRjB3d2tUVTJWTGJ0MXQ0cGpPQVd5Vm4wZ19NMzRpSGhObmlvdl9aUE5mV0FjQjZfWUdvQmdDU3RZRHdtMUZZS1RKR0NBR2hTUWlEbkhDaENJUHhMMDNBS05MN01IRXpyelFGVnY5eWsxdkNGcjdiS09UclVQR01SUnRSY3RtUVd5eTI4TnlVTlctQTlYZG9RTzBuQWhzQTRPTFBHdC0zeXZaMFZfaGhuVW9lakdYS1FMTXdQUlFKUTdIUHNuOGN0N0NxaWF5WWRUdFpaeTVMTVA3UXk?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "‘Nhà lắp ghép’ – giải pháp hiệu quả trước tình trạng khan hiếm vật liệu xây dựng",
   "tomTat": "‘Nhà lắp ghép’ – giải pháp hiệu quả trước tình trạng khan hiếm vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOH.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
   "nguon": "Tinxe.vn",
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzZuOFEtRVZHRW00d0ptc1otNlFDcTBDN3kzRUFqMW1ndjJENjhyTFNudThySXFGNWNlUC1wMjhPVXJBeFEyYzJ6RGVCTWI3WHZ1ZGhMMWhWSUk5RUZWRWtKSzRhVEJKZWNuOXhpOEpSQWtpQllZUXVic09xMGM3NFBPSWp5eHhLTmRIOVRFaERneGJwYTJJc25wcHJZYjZIZUhnUjctbUcyNGdoRmFMYVNlZXhzbUs4WEFKLWdhMk9DNkdKeHRnRkJ1MEpOTmpORFBEVjF4UQ?oc=5"
- },
- {
-  "ngay": "2026-11-28",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Nóng trong tuần: TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng từ 30/11, Đồng Nai được lập quy hoạch tổng t...",
-  "tomTat": "Nóng trong tuần: TP.HCM miễn giấy phép xây dựng nhà ở dưới 7 tầng từ 30/11, Đồng Nai được lập quy hoạch tổng t.... Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc1NudjlPRVVZQmNKUGllMXI3UzBTU1ctVkg5Q3hsbmdibmkzMW9oektkSFNoQVI1d05jYks1Sm0xSUI1OEZUbXIwYnJIbUJQcFdtOFV2dHNtSUFWZHppX25EeEtPcUxDQy1hZFo3RWVWYlZaZEJhbEk2NVBPZmpKVU4xcExlUWJveWdLVDl5a2JfNWZfa1phUFJYajFnR1ExNVFFVkotV2hBelZlcmxhRWhfOE9DbEQxNko1V1FaaXdMb0lQcGVEVHdJek10emVHSjkwa2RGcVF5Zl9ONlJNZXYtbkZjdHRJcUw4aQ?oc=5"
- },
- {
-  "ngay": "2026-11-27",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đắk Lắk: Thiếu vật liệu thi công, nhiều dự án chậm tiến độ",
-  "tomTat": "Đắk Lắk: Thiếu vật liệu thi công, nhiều dự án chậm tiến độ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ baodautu.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "baodautu",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVhnTkMzRktwRmxIazdMNWRkdWlZUnRhSExJOUVnOGExS3luMlZGNHJjSFlFbTJJX25oYi1sQU52bEx2TFk5TGxJYmNtejJEZ1BXRGJGaEVjLUZXeXFMemJDZTBMQVFRQWh2Qzdzam00LXdHM3BmaUFSZmZzZ2ZBdnM0QW4ySWJfLXYtRndFZHhRd1E?oc=5"
- },
- {
-  "ngay": "2026-11-27",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 27/11/2026: Quặng sắt tăng mạnh nhờ lực mua tích trữ",
-  "tomTat": "Giá thép hôm nay 27/11/2026: Quặng sắt tăng mạnh nhờ lực mua tích trữ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTdSeUJaWHl2Tk5zejJ1clhxY3N3NGVFdVM0Z1NIYV9ocnNlcnVub3o1YXlGRkdHVDctdXZ5RTV2YWNTdTBNbGk3d3FKVDZrd1Y5eHB2RVpJLWJuNVBMUWFFbVJJUzN5dzloZUxsUGt2dlZxWXUtYmd3dWpJNUl3RUtTUlgyTWdGMUNLTWJzaWotYkhGRHc3NXVjZ0FyZUdFWHlpcU1rNW9Mal8x?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-08T15:33";
+window.TIN_CAP_NHAT = "2026-12-09T04:34";
