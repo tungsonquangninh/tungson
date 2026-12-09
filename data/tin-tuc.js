@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá vật liệu tăng tới 40%, Đèo Cả đối mặt nguy cơ đội vốn tại cao tốc hơn 17.400 tỷ đồng",
+  "tomTat": "Giá vật liệu tăng tới 40%, Đèo Cả đối mặt nguy cơ đội vốn tại cao tốc hơn 17.400 tỷ đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Người Quan Sát",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajV4UGw1c2M0cHRUVENsQXdSSV84UmNCdFNCbXFFSlNKSmFwbi16X3lkMElNRTNocFd6dmU0dmIyWkpzbUtmNE80UW1YS1BqWEF4Zkxpal8wTndGSVZGRnhLaWhEaUNtcWptaU5Sa3JHRjhUVVZmdUxFMExkMWdSU25WSEhaY29GSkx1NkJFbjJ6WXowRWg3V0puQUtJOUl6eHFLWHBtNUxuR3Y0RzZnbG5VTC14X0o1VzFqLTNZSQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Đốt vòm thép nhịp cầu chính đầu tiên vừa được hợp long, vòm vô cực của siêu cầu vượt sông Hồng 16.200 tỷ đồng nối khu phố cổ với Long Biên do Sun Group triển khai dần lộ diện",
+  "tomTat": "Đốt vòm thép nhịp cầu chính đầu tiên vừa được hợp long, vòm vô cực của siêu cầu vượt sông Hồng 16.200 tỷ đồng nối khu phố cổ với Long Biên do Sun Group triển khai dần lộ diện. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Gia Đình Mới.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Gia Đình Mới",
+  "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbFdnY0tHOUZwZHQtTnNfeGRHekkzaHNDV1c5N2hRN2t2MjF1VmRzU0tacjVyUWpEU3M4dzB5SUp4WjY4Y0l2a2xCOGI2VFl3NFg3NEI3V3dOcFRaQ0FMUnhtbjVhS2o1aE8xazZaOUk3Z0lSVVlMLUQzVUMtUXBtWTd1MXE0VzVyb0RSWHlKT3I4MHFNdHd1ZlJUeFlZVVczMXlCRUVTdVNKT1lVOWo3MXlXcldnRDl3TEZHejBOekdZNGhoZmhUZlNCRTZfQ1lXdk9UYS1nZ2p1Nm9uWWphQVpoODh3ZjlWWGZneVRDZV9IU2pDa29hMUk2cFVIUVBfa21jX0V0cS04dS1oN01PQkhMQW1YMHpFelVyOUhtbDJHX1VEbXF5QXJabzdsc3dU?oc=5"
+ },
+ {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Dự án của Công ty An Du có một số công trình xây dựng không đúng quy hoạch: UBND phường Cao Xanh (Quảng Ninh) ra quyết định buộc tháo dỡ",
+  "tomTat": "Dự án của Công ty An Du có một số công trình xây dựng không đúng quy hoạch: UBND phường Cao Xanh (Quảng Ninh) ra quyết định buộc tháo dỡ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Pháp Luật Việt Nam.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Báo Pháp Luật Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNW9od1pmOHBfRk9qZ2ZiVFVmQnJyNGNtcUtXQ0wzcUcyaHdyOTVROHFWS0pZVGdnY1Rpa1pUS29kWkVpQ3A1RXdZaDBSbFp4WW1TUEtYNVdqcldIb0NJZ29IWFR1TGwwSWFuVXpZeG1JZFVabEp1Sm11cDJCQlZ4czdjaVBEdG9VUXRxMXBmZzBQcUUxWnBWOG9SM3hBUloteHlPTGxXdlZya2tpbGhIUTdEWXBwZFlhMXJRTjJaT2RFQTdFbkdfa1JJQl8wU2M3MWExcHg0TVYzMi04XzIwd0x0X3QxR0tmeXE1Y0FGYURwa2c?oc=5"
+ },
+ {
+  "ngay": "2026-12-08",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Ngành gỗ và nội thất sẵn sàng đón đầu xu hướng thị trường",
+  "tomTat": "Ngành gỗ và nội thất sẵn sàng đón đầu xu hướng thị trường. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ شبكة تواصل الإخبارية.",
+  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
+  "nguon": "شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnMDFyTGFBVzNxQ1RCanZCMDJVYjI3NmVhVTQwX19IR0JheXh5dTR4VmZWRG5OOGZucEhrNC1OVWNkTmVaX2pQeGRGbndPQ1VpLXJ3?oc=5"
+ },
+ {
   "ngay": "2026-12-08",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "[VIDEO] Nhà thầu cuối năm chịu áp lực thiếu thợ, vật liệu tăng giá",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Báo Tri thức và Cuộc sống",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1I1Wk02Z25aNEJ3WFlWeE9NTWFiWV83amRXOXlGQVFna2lFVVU1LXV0aGh3ZnZEMmZXT3d6Yk9SN29XWkhkUVA5cGV4ZUpGSlY0b0dubXVLNDNjS0VXb0p1VlY3dmRVNjZ6UXFTS0ZZX01jZHhadUNCZXNneEdkM08xWTByajZIM0xiTHU0OGhUaGJxOEZPVzA0MUVHRzRFN21pRENmVXdsOWh2UmdnX29n?oc=5"
- },
- {
-  "ngay": "2026-11-28",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP HCM mở rộng diện nhà ở riêng lẻ được miễn giấy phép xây dựng",
-  "tomTat": "TP HCM mở rộng diện nhà ở riêng lẻ được miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYW50Rzg2ZHFaeTNsa1lOSlByMU8yal8xOFQ4TWN6eXpuT01yX0JuUU05UkxhazBrZWxUOERKZ25Fdmt6VkU1Zlp5dElJY0FsZEVnREZzV1dDNEloaFY3NzJZUl9LakplWk1GeF9wckhUb1VZWmtpV21BQWpEVWxyR0RuQnBycm1SYmR4UkprMzUxdU1pR0tMekp3SVpUWVhDb2dOaQ?oc=5"
- },
- {
-  "ngay": "2026-11-28",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Phát triển vật liệu và công nghệ xây dựng thích ứng với nền đất yếu ở Đồng bằng sông Cửu Long",
-  "tomTat": "Phát triển vật liệu và công nghệ xây dựng thích ứng với nền đất yếu ở Đồng bằng sông Cửu Long. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNk1TNC1MVFE1R2lnWUpzN1hqUG9yZG94d0x0X3ZtQ0lqRklpQTFmOGVCRG43Q2ZscHEwaWV3b254b1JqcHpLUnZSVU5ScWNmbjczbkk4VXQ4a2FHdFN5cUJUQ0ZnZ2ZYUGpvNEdHLU9SVDJMWUdneXY4TGdNeUhORkhqcG5aRDVoY3lCb3ltY3QxR28zV0dmczFsNzdXWW5UX3JIT25EeWhoWktIUkVyZG0zQzdXSEE?oc=5"
- },
- {
-  "ngay": "2026-11-28",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 28/11: Thị trường nguyên liệu thép đón nhịp hồi phục mới",
-  "tomTat": "Giá thép hôm nay 28/11: Thị trường nguyên liệu thép đón nhịp hồi phục mới. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOemVueWN5UjQwRVBGeDJ0OEYtRVBYZGhNdkhPbWxLVWhmUlVMM0RlODJINzEyd2V5Nmtqc2dHNFZYWWFIOVY4QkV5QmpoZUtKREJQdGVSS1pIZ3pqMGpob0x3MndGWDQ1OUl4dzdoWDBxY3VtbE9ENnM1UGFFdlpPX2ZhVzZMX3VGcDRnN1VQTzRvUmhVNkxLY3pLMmxlYlJQNTdpc21ULXVPWUNQQ1hYbFpOc3VRQXdMbU1n?oc=5"
- },
- {
-  "ngay": "2026-11-28",
-  "chuyenMuc": "thi-truong-son",
-  "tieuDe": "\"Xe hộp diêm\" Nissan Roox được bổ sung phiên bản Rock Creek hầm hố hơn và nội thất chống thấm nước",
-  "tomTat": "\"Xe hộp diêm\" Nissan Roox được bổ sung phiên bản Rock Creek hầm hố hơn và nội thất chống thấm nước. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tinxe.vn.",
-  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
-  "nguon": "Tinxe.vn",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzZuOFEtRVZHRW00d0ptc1otNlFDcTBDN3kzRUFqMW1ndjJENjhyTFNudThySXFGNWNlUC1wMjhPVXJBeFEyYzJ6RGVCTWI3WHZ1ZGhMMWhWSUk5RUZWRWtKSzRhVEJKZWNuOXhpOEpSQWtpQllZUXVic09xMGM3NFBPSWp5eHhLTmRIOVRFaERneGJwYTJJc25wcHJZYjZIZUhnUjctbUcyNGdoRmFMYVNlZXhzbUs4WEFKLWdhMk9DNkdKeHRnRkJ1MEpOTmpORFBEVjF4UQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-09T04:34";
+window.TIN_CAP_NHAT = "2026-12-09T14:54";
