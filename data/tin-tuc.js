@@ -1,6 +1,51 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-10",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Gỡ khó nguồn vật liệu cho các dự án đầu tư công",
+  "tomTat": "Gỡ khó nguồn vật liệu cho các dự án đầu tư công. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Quảng Ninh.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Quảng Ninh",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzdpdlp0czRyYjM4YjZ1aVdwRU1HX1dub1k5LUhWcldrLTYzNy1GZ3M4WnoybHZEWEZkeERTNllacHV0WHpIZTZXLTI0Y2ZkQm1PRkI4X0RsWS1NV1JyM29ST0hTUGUtMUxvcG1EQ19waFdoZlpDdkJ3LU03T1FXTHgzVDlka2Z4VXlfdGtTRl9pQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 9/12: Thị trường quặng sắt mất đà tăng trước tín hiệu từ Trung Quốc",
+  "tomTat": "Giá thép hôm nay 9/12: Thị trường quặng sắt mất đà tăng trước tín hiệu từ Trung Quốc. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVdNaWN5bnJZOU05M19PTlJVQjBRdlhtVU5uSHREcWltNi13bGFNZktSdVBKUDdNQVJaZmNxeE9NYlppSXIwZnQxRlJsbzVRRTJQMGJrUlI5S0JIOWJQMWV1b0dmZHRhMHAwTkNYWDNHOERpWEVKVzdGZ2lWbnhDaEFkYmNuMHdlTDlXVEVoOEQwbnBmRnA3ZHlHeFJJamtsZERtNC01WTdJTEZaVnk1UDNJXzA0eS0wM0JWTm9zcFZNTW1YMkJTbDB3?oc=5"
+ },
+ {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "thi-truong-son",
+  "tieuDe": "Phát minh vật liệu mới làm rung chuyển ngành xây dựng: tạo loại sơn phản xạ 97% ánh nắng, thu gần 400 ml nước từ không khí mỗi ngày",
+  "tomTat": "Phát minh vật liệu mới làm rung chuyển ngành xây dựng: tạo loại sơn phản xạ 97% ánh nắng, thu gần 400 ml nước từ không khí mỗi ngày. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeF.",
+  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
+  "nguon": "CafeF",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMDZ2Ni02U042WE14MTJtSjJJY1F0elFnQ2FrU0YySzlXSWZBcGM1MW51UjRLNUJnY3FDd0syczVKX1BTX3BrM1RpSE1tN2NfckxtMnRCZElTTW5tbmJIRlpWQkhtT1RlT2V2cVZ1MVFUZjY0Q09ESHpiUmpSb0NiZXZMUVZOZTZhdzRyWXhqUjI0bDJXNkZKejUxbU11MWZMbU1xbVRFOGIyRHFwYmt0WFFDN3NWamVyS1phQzNUMWFsTERpXy1obVpidDVoZnZCdEIxTWdPbU43WFlSTmRhb1VPUmxCVUtfUDdhcU5Ydy1ZUXNfWDZxQW5YVG8?oc=5"
+ },
+ {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Kinh nghiệm Nhật Bản: TOD không chỉ xây nhà ga, mà kiến tạo đô thị",
+  "tomTat": "Kinh nghiệm Nhật Bản: TOD không chỉ xây nhà ga, mà kiến tạo đô thị. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRTJZXzM5dnhZd09SV0VBSFJuX2hTRk5kQUU0YlZaY2J0dldrUTZHNmNNUGN3bWxtTUowWDB5VW96cFA3UFl4U3d6dVVJd2pvWmRlaDRqbmhOc3BIY0syb2hSWEhMQk93NXl4QWgzNU1kek52VWstenFoWUItRk02cHZyWTlGTS1OeTM3NDRPMTg?oc=5"
+ },
+ {
+  "ngay": "2026-12-09",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Bộ Xây dựng phản hồi đề xuất quy hoạch cao tốc nối Quảng Ninh với Vành đai 5 Vùng Thủ đô",
+  "tomTat": "Bộ Xây dựng phản hồi đề xuất quy hoạch cao tốc nối Quảng Ninh với Vành đai 5 Vùng Thủ đô. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVRaZ0YybFlxR3VVbmx6QW9RZk5zUXZHakEtQTVMWVViUUR3anV6Y3dNbkp1LWp1UV9yWlU1UWo3aVktdlBaS0VBSUM4STJkYXZXRkNNX2Y3OFhFcWc0a2tla0RmcDZJRmJYSXV1U3ZManRNTmp2WkJSRHdwclFhTUdON2tOaUc5QzBQTjZkZlI3MzYyNllxNW04SkxvSEpMN1FBWmt4ZHNnbEJaV0xBODdSclpnSTl2VVV1VlFjNHRyaUp6eTg2RzBpR25Ydw?oc=5"
+ },
+ {
   "ngay": "2026-12-09",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá vật liệu tăng tới 40%, Đèo Cả đối mặt nguy cơ đội vốn tại cao tốc hơn 17.400 tỷ đồng",
@@ -494,51 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "dangcongsan.vn",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGhicnJCVjZWOTBVOWhkWERkaDZlVDk3eHIwWkZET0pnNkpOdzc4M044dWRUNEtkRmVKZ3F1aVJweTNQVGFNNzREYUo3WEV5Y2E0ODZCOEs1VEpIWWVJMUJzRW5aU3hWcTRKSUlScmdmV0N4aE1rZjRSYjZtSXFUaVB4akVlNEtmeTlqTF9mNFJNSWRxM2IzUXVGSGFCbGxwcG1DOGlUalNmRUVldXhWd3BIQV9PcmFj?oc=5"
- },
- {
-  "ngay": "2026-11-29",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Huy động hơn 226.000 tấn thép, gần 876.000 m³ bê tông xây siêu sân bay rộng gấp 4 lần Nội Bài, dự kiến hoàn thành năm 2032",
-  "tomTat": "Huy động hơn 226.000 tấn thép, gần 876.000 m³ bê tông xây siêu sân bay rộng gấp 4 lần Nội Bài, dự kiến hoàn thành năm 2032. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Chuyển động Thị trường.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Chuyển động Thị trường",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUUFxMjdDZ3pqR0Q5M2x4ZlJrUHRNTmNzZU9reVJGR0wwODZvQmd5SU9RVGY3T0pWcUtGSHdORVZiaWZRdy1BYm00bnRjMk5KVVh6Wk5PcW1mQmh6SmhFSHBCRmdBT1pENHNNak1nNS1oWmU2TjBYdnM5MG1xWmFpUkNwenlxN09zT3pZOUZtdzFVR0stakpRN3dKY01uR1JiWVcxaVVBZmJldkhzSE84V3RpeU1teXpmVnpRd3c3Q196dldBT3BWdmhpZmFLSEtiZ1NfLTJqb3NmU2RRUDQtVW5oRGUwUkdXamk5VS14WUpXQ0E?oc=5"
- },
- {
-  "ngay": "2026-11-29",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP. Hồ Chí Minh miễn giấy phép xây dựng nhà dưới 7 tầng",
-  "tomTat": "TP. Hồ Chí Minh miễn giấy phép xây dựng nhà dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOH.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "VOH",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmRnNG9LRTRfbU9RcHJpOTdkRHNrbDV1MzR1aXpCQ3BwTENoYmRXbld4WDhQSVlvZHVSZWpWak5oN01ja1Zmb2sySHdneE80T3haOHRZTExpbE1VWTA0UmdxNEx2VmJDTnkyRzQwOFVTVmVuWGotZDdIbGdIZS16WFZuVmVIQ2dRWHNvMzdkd0d3OV85T1NZ?oc=5"
- },
- {
-  "ngay": "2026-11-29",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh công bố giá bán 2 dự án nhà ở xã hội với hơn 1.700 căn hộ",
-  "tomTat": "Quảng Ninh công bố giá bán 2 dự án nhà ở xã hội với hơn 1.700 căn hộ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWdqVU1qNjBaOUVSYmRLTmpPZldmc0pDSHZ5RENNcGo2eEt3a2c4MGVQcmFOaFVsam92UDRLYmo4bjFWWUY5dGlHWXk1VnpxODhHU2NLTGRTQVEzbDRaRWZYY1BrMkhHWjBsWEF5SGI1OEprQXYxS1FHV2JNdUFSSmEySjFhbElDZW51QlM3UzBpV211QTFVT0VBbHU2M3RWRmZ5a0pCSEZ2aXM?oc=5"
- },
- {
-  "ngay": "2026-11-29",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 29/11/2026: Sắc xanh trở lại, quặng sắt đảo chiều tăng",
-  "tomTat": "Giá thép hôm nay 29/11/2026: Sắc xanh trở lại, quặng sắt đảo chiều tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLXhOZ2RGQ0dRdWl1Z1FMOGZqSmMzUzVVaF8yNnNubWdTS3lMMm5OTTl2ZlRIT2lNeTlCTHZIcjdFel85anl2QTFlRDRBR3BxNU52R2NwWDRtSDBvSVo4SEFHaHUzUUpfekt3XzRZdkhDNnZvRVAxRUZtVU1CSXVPSWJsTzhEZHM3eUpZNXlhTHp0RVNkbzVTWFZ4MHV4Q0VFb2dPci0wZ0NlakVaMlE?oc=5"
- },
- {
-  "ngay": "2026-11-28",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Phát hiện vật liệu xây dựng giống bê tông 5.000 năm tuổi",
-  "tomTat": "Phát hiện vật liệu xây dựng giống bê tông 5.000 năm tuổi. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Tri thức và Cuộc sống",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1I1Wk02Z25aNEJ3WFlWeE9NTWFiWV83amRXOXlGQVFna2lFVVU1LXV0aGh3ZnZEMmZXT3d6Yk9SN29XWkhkUVA5cGV4ZUpGSlY0b0dubXVLNDNjS0VXb0p1VlY3dmRVNjZ6UXFTS0ZZX01jZHhadUNCZXNneEdkM08xWTByajZIM0xiTHU0OGhUaGJxOEZPVzA0MUVHRzRFN21pRENmVXdsOWh2UmdnX29n?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-09T14:54";
+window.TIN_CAP_NHAT = "2026-12-10T07:21";
