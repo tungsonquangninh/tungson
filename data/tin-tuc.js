@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-10",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Bắc Ninh tháo gỡ vướng mắc, tăng nguồn cung, minh bạch giá vật liệu xây dựng",
+  "tomTat": "Bắc Ninh tháo gỡ vướng mắc, tăng nguồn cung, minh bạch giá vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nhân Dân điện tử.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Nhân Dân điện tử",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnBlRy0yVllNS0VNdG4yVkR3enpVMmdWV2pBb2Vsd2RGVFBkaUwzYWxtQ0FCVDJFa0hndjNjT3htc1hYZ1VmMlNjU2VrdTU4SGdZemxOSW9lMG1QM1JEX05YaGhPdzVqR0hUTF9JdE9NX09yNXluZl9yZU1xZWRwN0NPNWdiQlQzSUhEV2hHZlNWQ291bE5makxDSFlyZFZ3eFotVFNKMzFnVkYzTDVn?oc=5"
+ },
+ {
+  "ngay": "2026-12-10",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Huy động 6.200 tấn thép và hơn 96.000 bu lông, thi công nhà ga tại sân bay rộng gấp 1,7 lần Tân Sơn Nhất, dự kiến khai thác năm 2029",
+  "tomTat": "Huy động 6.200 tấn thép và hơn 96.000 bu lông, thi công nhà ga tại sân bay rộng gấp 1,7 lần Tân Sơn Nhất, dự kiến khai thác năm 2029. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Gia Đình Mới.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Gia Đình Mới",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTExb0xkU3R2VlNKZzJYZUVWSE5iTUFlYS1Xcy11cjdVWjZFY3R1eC1OWkc3R3k3MkszajhvenJPQU85NGNHd0ExQXpzUHpvYl9WWDh3T2txYml4UDhfOVZpa2UyY2FRQlVNYUhWNzlmT0JEYm1HVi1WN09sdDBfM05STTZqcE5Id01vb19EeU8wenN0WlVwa0syODZyUVFCbXJHT0xydV9RV0d4SGhHbVlKSTBjY21FT1dJX0VaVnpPSERBTHM4SlRxNlFLVHRDdDdaMjl0T0VYN25iLW0td1BhYU0xS0JJRXFLVlRXUzdTeDhL?oc=5"
+ },
+ {
+  "ngay": "2026-12-10",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Cụ thể quy định về việc miễn giấy phép xây dựng nhà ở TP.HCM",
+  "tomTat": "Cụ thể quy định về việc miễn giấy phép xây dựng nhà ở TP.HCM. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "VOV.VN",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdG9ZblFFUWF2RlJpN1RLbkxWeDdiUWpORTI5eGc5bFB6SnFBY1VWc0Y5V1hVU095MHdnLV9yYkxvQ25KSmNCTXY2dURXVFphTmxmaVVYODB3REpiSVRJcGhvdC1NdHFFRWMzZW8ybi1TRUthbk03al9mSnVwMHhSOWZNWGJvQ2lxR2laRWtIYVJIek94Um02NXBjUU9nVjQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-10",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Gỡ khó nguồn vật liệu cho các dự án đầu tư công",
   "tomTat": "Gỡ khó nguồn vật liệu cho các dự án đầu tư công. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Quảng Ninh.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Báo Dân Việt",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMF9mV0xmamhlSmtwd3BjNmYtc2lpRGtXNWEtXzVUcUtxNFJrMGxlVGpGVnd3VW5fR2huM29rNnRLLUFqSVhwSEhZZGtQQ1l4bWk1X1h2TlpHeWVXWXNhNm5zTk05RjBWQzZpdHRyTXoxbHRlWGNnZzJWRzU5MExXc2d5TFZvMWlDTXNuajZRbzMtcWNhZkUyZmZRQ0kzbUF3SFpRSQ?oc=5"
- },
- {
-  "ngay": "2026-11-30",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Khánh Hòa: Vì sao nhiều hộ dân có đất ở nhưng không được cấp phép xây dựng nhà?",
-  "tomTat": "Khánh Hòa: Vì sao nhiều hộ dân có đất ở nhưng không được cấp phép xây dựng nhà?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công an Thành Phố Hồ Chí Minh.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo Công an Thành Phố Hồ Chí Minh",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMzlROTlLN0JlNG5Lcmp0RTY2MjQzNGFlS0lZNm00RkxHWUI0ZDI5bG5SODJmaTF6ako0cmlPM1RYV0wzZjlQb29wTHRtMFdHS1hLQ0lKNHpmLXF2T0s3V1ZUT2lMbmNFTzlaZEhpXzZmRzhxMmk0Wk0zR29TRmRjbmI5Y1BiMEg5MmRUT2RkUmRqZXJGdzRKY2tsTE1DRzV3SFpfdVdHblZ1bmFTRWNqMWFLTTBUYm5NRk5J?oc=5"
- },
- {
-  "ngay": "2026-11-29",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Công bố giá bán nhà ở xã hội hơn 21 triệu đồng/m² ở Quảng Ninh",
-  "tomTat": "Công bố giá bán nhà ở xã hội hơn 21 triệu đồng/m² ở Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Laodong.vn",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDZaUm1kMTJzUDZtcEZNaVQ0QjZOOFdsZFRmTE9VNVJxU0FocDJoUnBfcm91ZGRXVmpHRWFXZi1Pd3hMWlVzUk5OTGphRzE2eXVOM1E0ZEFRVkxPUm5NS29YaE5naWNVSlBhbjZGZ29UTHlweldJZk5BVHVZcjREYzcybWpYb0tfUDB0TDF6dGp6MXVrcVl0QXZGVC1RQ0dyUWxHUg?oc=5"
- },
- {
-  "ngay": "2026-11-29",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Ngành vật liệu xây dựng chủ động nguồn điện sạch, giảm chi phí",
-  "tomTat": "Ngành vật liệu xây dựng chủ động nguồn điện sạch, giảm chi phí. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ dangcongsan.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "dangcongsan.vn",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGhicnJCVjZWOTBVOWhkWERkaDZlVDk3eHIwWkZET0pnNkpOdzc4M044dWRUNEtkRmVKZ3F1aVJweTNQVGFNNzREYUo3WEV5Y2E0ODZCOEs1VEpIWWVJMUJzRW5aU3hWcTRKSUlScmdmV0N4aE1rZjRSYjZtSXFUaVB4akVlNEtmeTlqTF9mNFJNSWRxM2IzUXVGSGFCbGxwcG1DOGlUalNmRUVldXhWd3BIQV9PcmFj?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-10T07:21";
+window.TIN_CAP_NHAT = "2026-12-10T18:32";
