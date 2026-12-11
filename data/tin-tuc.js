@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-11",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Điều chỉnh phương án điều phối vật liệu xây dựng cho các dự án trọng điểm",
+  "tomTat": "Điều chỉnh phương án điều phối vật liệu xây dựng cho các dự án trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnEconomy.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "VnEconomy",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDV1eVpWbUlDYklENzl0U3c3ai1RSmQzTVNycmI1bVlNbXdHWUJnU25SUGhZWENNNV8tTDdleUxtQ05oc3dSOTUwNkp5al8yQi1KTnNzQURteFlxbDdybXhsZ0RVUEkydEZoY3kxYXNmVm1vc3FDS0wxWEVfeENVRC14VVQ5b2tnekFvcmIwZmlTYmJ2QUM0RTVvRnVpeEk?oc=5"
+ },
+ {
+  "ngay": "2026-12-11",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Cổ phiếu thép bứt phá, kỳ vọng gì vào triển vọng ngành năm 2027?",
+  "tomTat": "Cổ phiếu thép bứt phá, kỳ vọng gì vào triển vọng ngành năm 2027?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Dân Việt",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzFXbk1VX05tYUJqQzlqdlczU2FGUGl0SzEtZ1FQUGdON1phVDNCZGxEckJjRU81d0VBVGtaX0tCMkI1eVlnYjExd3hpck1DaEt3R0JwZ1Q2bl9GNlMxa0txQWZWLWJramZCWnd0MlN1WG05M0ozdy1jX2xFOUpqU2F1R0ZDeUVqVzZUakxPcXdKOUgycDFubWh3UQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-11",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Đà Nẵng tháo gỡ \"điểm nghẽn\" thẩm quyền cấp phép nhà ở riêng lẻ tại Khu kinh tế mở Chu Lai",
+  "tomTat": "Đà Nẵng tháo gỡ \"điểm nghẽn\" thẩm quyền cấp phép nhà ở riêng lẻ tại Khu kinh tế mở Chu Lai. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3p4dDVsSHE1Y1hENDduOGJjNTZpcGU1X0xrWGR5MmpBMzRFallnQmEwN2l1cXBtNTZNZTlKQ3NVd1FxNTZMWG9zWm91NkFPWW5NSFJDeEFMLXlIX2J1Z3FqLUhOb2lLVGg5ZWFXUHRnTGgxRWwtLXVDSERMdmxuVS1HX3VBN0U3TFk2ektObGRKck5nTThtZEFweG0yT013YjRpTHduejNiVjkzYjZjcQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-11",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh vượt chỉ tiêu hơn 6.200 căn nhà ở xã hội",
+  "tomTat": "Quảng Ninh vượt chỉ tiêu hơn 6.200 căn nhà ở xã hội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam+ (VietnamPlus).",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Vietnam+ (VietnamPlus)",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXBwakIzYWVNM3ZFQ241SVhSdUtTWkZidjJZWjk5MkNPMElGR3gwOTk1a21CcE83cm5LTHVKTFNZSzI0ZHJraEVfSkw1Y09fVzdvU1YwSVRmSWsyTy1hcXZCZ0lDenJFbGFfckhZU2h5Ykc1cFBIdkhwdVBYT3B4LWw4b2FzR0o0YUdJbzVzdHVnZHY1eDI4bw?oc=5"
+ },
+ {
+  "ngay": "2026-12-11",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giám sát chặt chẽ việc khai thác, vận chuyển, sử dụng vật liệu",
   "tomTat": "Giám sát chặt chẽ việc khai thác, vận chuyển, sử dụng vật liệu. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGQ1OW5FMG55M0xSczN0VkdsaTcxdUFsYmU5d3k5RVRRanhVdnRhQXZwSnBKRWE3VlY2YU1vQnc0M0hOSm1GRXJFUy03NWd6eU9vakMzQWI4QzBVMTZzU3NWWUN5YlZ1S2xkVXhwbzNjcUNYdTFzUE5JcHFmcWYzeXh1cTkwSFdpQXVpb3V0S18yY1hING04MFhNOXBLMzQtM0hSWlIyU0I?oc=5"
- },
- {
-  "ngay": "2026-12-01",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Toàn cảnh 17h: Cựu chủ tịch Công ty BMC bị truy tố | Nới diện miễn phép xây nhà dưới 7 tầng",
-  "tomTat": "Toàn cảnh 17h: Cựu chủ tịch Công ty BMC bị truy tố | Nới diện miễn phép xây nhà dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thanh Niên.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Thanh Niên",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0JvbzlzY2tJdWhLd2FwQ2xaUUdQVW5ON3N3bmpuS0FWZ1FiMVpWVHJDWm9lc0lXaFNIUWhTOXBrQzZoOG5DV1F6QUJPNGFjZmNYQ3RKOWo4RHdEc1B6SDRxMGhzbFczSUtudjRHTWV0VjYxWE5SeGhNMXJ2TWgwRDVNYVVNdVZiNjMwQWs1X0FPbnVHYndUajc3MFFaUHJkZkh5T1NiRU9vWWF3QlRvRlFDNGRCSlJyYzJGdHFCeFowVWNxZm5ZUTctbw?oc=5"
- },
- {
-  "ngay": "2026-11-30",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giải bài toán năng lượng xanh từ thực tiễn của ngành vật liệu xây dựng",
-  "tomTat": "Giải bài toán năng lượng xanh từ thực tiễn của ngành vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Bnews.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Bnews.vn",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEotbGlSM1VaTDFkWmpPby1GQ3Q2VHhMNEQ2U3AzT1hpRVNqaVFNMlJRLVhleHFTTWF4N3I0WmdvOFdPaEZYN2p2Z2VPM2ZMSUlEdkJlcTFfWF95b2ZubDNUYjUyNk5ybDN0T09hN3RxNXRWT24xVllFSjVzbW5rdUNtY1Y0ZnBjd1U2SzNDSTItVE1UN2pRS3g5NXlZbzdZ?oc=5"
- },
- {
-  "ngay": "2026-11-30",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 30/11/2026: Thép thanh tăng nhẹ, quặng sắt chững lại",
-  "tomTat": "Giá thép hôm nay 30/11/2026: Thép thanh tăng nhẹ, quặng sắt chững lại. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFVxelg0WnVYTVQxZEJ5M1ZYai14QnUyMjdyQ1ZfX3hzRDlRdk83eXdMTTUxTEpRY0lfX2UtdWJBa1ZPeHNtczBHUnU2TFFudnR6d2llUWtpNkplZkk4cG1UVERIQi1kOHRSdDVzbnBLZ1U4c09fOTR4blkyRnBSek1tZEZJTk9HMWY4QmRxeGV3bTc3bU5WSVhjek84Mk9YczVlb25XVTk3M1U?oc=5"
- },
- {
-  "ngay": "2026-11-30",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Đồng Hới đổi mới quy trình, rút ngắn thời gian cấp phép xây dựng",
-  "tomTat": "Đồng Hới đổi mới quy trình, rút ngắn thời gian cấp phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ dangcongsan.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "dangcongsan.vn",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1p3cXd3UmhhWHB1aUxNVC11TGV6dUprakRyOFpfeXlYdkhBV09LODNodkxVVVE2N0RXdkNPbDE0SnNxMW9PZ2V4MmRnT1VGN3dzb20wQUthX1pjeHFEMEplUWRqQjFiTDBPcnNQNGl5N1hHa3phM2JET1ZaX0owNnBDb0gwU2tsekNvcUdqRFFtYnFfVTRLLVFQSTEtM0ktTEoxTmU0eVRhOUM4cUtsaFhLdVpXTkxRTUE?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-11T09:53";
+window.TIN_CAP_NHAT = "2026-12-11T19:18";
