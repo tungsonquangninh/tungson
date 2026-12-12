@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-12",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Bộ trưởng Bộ Công Thương được giao quyết định điều chỉnh phương án điều phối vật liệu xây dựng giữa các tỉnh, thành",
+  "tomTat": "Bộ trưởng Bộ Công Thương được giao quyết định điều chỉnh phương án điều phối vật liệu xây dựng giữa các tỉnh, thành. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Công Thương.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Công Thương",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDhRbWR4WUo5TWZlOVNrVzBsV1pQX2Uyb1oyUGJZNUtQajlMcGVuRkdWV2RwcHZPRmZXZldRYUtzczhTM1hZOFFDck9HU3Z0Zjh2VXFmQW1XaHg4ODZfZEVWY0ZPMHZENDVXT0RZZ1lVdGdpUEdoQU53R0RyNGxQTjJvVkhHeUZULXRaRXhDX21zbzJkWUtoNUpmcmpMWFNMcEJmZkNUQTJJR1ZUc3hLTC1JRWY3d0Q2ZHVqc2tqYV9FT3FLM0Zqby1LU3dYSWUyUnRBWXVoU2FWX29lVXZxZElJLVNjOEFaWlE?oc=5"
+ },
+ {
+  "ngay": "2026-12-12",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 12/12: Thị trường quặng sắt tiếp tục suy yếu",
+  "tomTat": "Giá thép hôm nay 12/12: Thị trường quặng sắt tiếp tục suy yếu. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHh5S3pCc2JWRW9RWk1JY3piVEM4UGg3aE1yU0h2Mjh6SVMyMU9VMzZRNkxSRjFvcWJOeUVoZk9ld3V5QlNnSGFCYlBfTDBJTkE0ejA3clZCMzJWQWlsS0xzcG1pQ3RJUG42T2lpOTBQeWlPdDNJYUxFcHNRaXQ4cEkweURwVHhUamhtWDR2TVZzZmx3eGlPZk1PZzVobUwyeEd6Ri1MSi1nN2M?oc=5"
+ },
+ {
+  "ngay": "2026-12-12",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Những lưu ý cho người dân khi miễn giấy phép xây dựng",
+  "tomTat": "Những lưu ý cho người dân khi miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Sài Gòn Đầu Tư Tài Chính.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Báo Sài Gòn Đầu Tư Tài Chính",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlc5cHFGZ0g0My1FN054a3B5U1JhajNQQ3huaThKV043cGJzQnhOcS00S1NuYTJGN2k4aGg3Z3ZmV0pEU3ppUjktbHV5MWV5Sk80TEZIMkJpQ0R0YjJOeDZVc2dIUFowdzFvTE9fdS1yQjdsdzcyejFpUUFQM19CdHRFdDVMNzZIT2FqRnRWd25vaFR2UFFnanR3?oc=5"
+ },
+ {
+  "ngay": "2026-12-12",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 12/12/2026: Thép thanh và quặng sắt đồng loạt giảm",
   "tomTat": "Giá thép hôm nay 12/12/2026: Thép thanh và quặng sắt đồng loạt giảm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Thuonghieucongluan.com.vn",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEdXTk9FUjN1MEdISmlrR1N4RFVLSkV5SjVXU2g0WFNmLUtwUXZLd2ROeGN3UzlIUU04UXlxUEt6QzNLcTN6SWg2M2tHSHVDRjRXSmlfcUNJWlM5c2xsMmI0OGhXd2ozZVF6NUk0WGVkX0dHelc5bG5IcEprT3BhZm9LazhRSG5DeF92Z3doRVV2dVRzZzROa1dBOVpxN0dMZ1Z5ZHpoWEUyV0ZKWmJtQ0QtdndoX0tHWk1sNzZKUUF6d0JiM0ZaLW4zeEFMZw?oc=5"
- },
- {
-  "ngay": "2026-12-02",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Không phát sinh thêm thủ tục khi miễn giấy phép xây dựng",
-  "tomTat": "Không phát sinh thêm thủ tục khi miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ093TllLaWI5V0wzLXdheWJmUDZ0Q2I3alc2Q2NNUElnbjA2NVY5Z3M2ejVienpocURVcVo1VE1OWUdlbjA4SlhwenRnZnZDVW5CMFJMMnFWSVN3SlBISkM1clV6QnlTZWlzaTNUakZQTFk4V3FmajUwckZIRHVVNE5EUE1udw?oc=5"
- },
- {
-  "ngay": "2026-12-02",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Phú Thọ tăng cường quản lý, công khai giá vật liệu xây dựng",
-  "tomTat": "Phú Thọ tăng cường quản lý, công khai giá vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nhân Dân điện tử.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Nhân Dân điện tử",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWVmMUdOT0FFZTRPeWM3c1haY3g5LUI2ZkNaekxXRGxYdy1tZU5sdWpoZ08zYlZEUU0xM0lVQjVFczgzZ0VaOFhuNlVIRWlESzhUbGtqZFJQbHAydTNKQ3NydDJMVGdtUVRpd1lBYzFtSUQwSGhnOXZNNFNuVjVZYXh0WV9YNDA3X19IQWtvVzlCRkNSX25qV1hn?oc=5"
- },
- {
-  "ngay": "2026-12-02",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Nhà máy thép ray 10.000 tỷ đồng của Hòa Phát vừa nhận 'siêu ưu đãi': Miễn tiền thuê đất liên tục gần 18 năm",
-  "tomTat": "Nhà máy thép ray 10.000 tỷ đồng của Hòa Phát vừa nhận 'siêu ưu đãi': Miễn tiền thuê đất liên tục gần 18 năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Người Quan Sát",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVFhacktJTWludHI1aVoyRWw0YXp4MFAwM3MtRzkxVVRCOEx6QlBxZm5uQlpEQ1VpajFRS3FHZ3R3eGZNUy1XUlo1VTQ5MDNlNHhBMFoyWkFjUTdHa3VnMC0zb3ZYd21hZHBTVXk2anFqaTlLU1lhOFBBRUZyU0V3WUR2SFZhYkNuczZTTjVWczUwN3hNbnZrX3oyaTlKSGxtRUV1ZktEMG9uaUY3cW0wNlBiS2E4aDBLSVFsTmVNSWFra1NYSlFxcE5LR2tqTGQ4N1RGZVNVNA?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-12T09:50";
+window.TIN_CAP_NHAT = "2026-12-12T19:27";
