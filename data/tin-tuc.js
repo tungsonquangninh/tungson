@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-13",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Mặt bằng chưa thông, giá vật liệu tăng: Nhà thầu tại Nghệ An chịu áp lực kép",
+  "tomTat": "Mặt bằng chưa thông, giá vật liệu tăng: Nhà thầu tại Nghệ An chịu áp lực kép. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Kinh tế chứng khoán Việt Nam.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWU9KbjMwN2pBOGEwUndHRzkwZWszbEdpZ3Z6di1ZNkJmckNKWXZZVjY1ZHJoampmbzNILTh0OENFOVpZRVNYbm9URUpRSEZMZENNVEVuZlh3dGxiV0FYYTdjUU5SZkl2OTBPOFFzVFFWWHFQTE05Q3BTalEwMlhUeDhfVG5VaWJNTld4NC1zTGhtU1MzSmMzbklrZFhWWEtlQy1UWQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-13",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Hòa Phát (HPG) không chỉ làm thép xây dựng, chuẩn bị lấn sân sâu hơn vào mảng thép đặc biệt",
+  "tomTat": "Hòa Phát (HPG) không chỉ làm thép xây dựng, chuẩn bị lấn sân sâu hơn vào mảng thép đặc biệt. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Người Quan Sát",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUW5sT0NES2ROdjBJbGQxQldiUVN6cnRuMS1JYm50SWM3QzJjbmQ1WWNianNsTVNFdjhNWkZPdFI2cUlHdkNZajVBY1lBWkNKQU9jcjVNam9uTnVxVURULWdRRThVck1JUkNXdDZpTXpJNTlqczVDUllxU19peEQ0anhjX3daWWc3ZjJVS1hPQjU4Qmlja3dDczVxQ2Y5WFVaSHB0c2UwWC1Kd0tSV09MYktXZE11SHJDeUNSajJEd3JBdw?oc=5"
+ },
+ {
+  "ngay": "2026-12-13",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Bỏ quy định người nước ngoài được sở hữu nhà ở riêng lẻ từ 1.7.2027",
+  "tomTat": "Bỏ quy định người nước ngoài được sở hữu nhà ở riêng lẻ từ 1.7.2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTBITWdVV1BHckRoQng1WWN3c2YxNEd5bFd2c29xT2lRLXU3cXZPTWp2dEFndTBlRVYtRncxbWhqaU5Ec3RQbTFXNEdyaWhWeEtNZlpGNzJLWVltT3FtaHRCQl9kbUx2MUZZRlJFeS1IZXJ2WU1LZ3hQTzA1QnFQTzlGNEhkc2xyeTZrc3c3S0JmdkpLSGZBS3k0UW4yNnYzOWMzc0F2V0tMQWNTZlE?oc=5"
+ },
+ {
   "ngay": "2026-12-12",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 12/12: Quặng sắt chạm đáy hơn 4 năm",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "tin.skydoor.net",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjJEeGM2RTVGcEgtb3IzUXRDdnl4LUZ1TzJSV3JxTDNaRXhCTURReG5uU2tVcy0tUWs0SW1LOW5JQUEzT2h1ZHI2VHg0RDdyTF83MHJkXzFRNU5jRjRoUFU1UVFROUcxcEFyUDVObDcwa3ZlS2cxS2U0SWNNVDRMb1pVa3hSeThVemhtYQ?oc=5"
- },
- {
-  "ngay": "2026-12-03",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Thông tin mới về tiến độ các dự án nhà ở xã hội tại Quảng Ninh",
-  "tomTat": "Thông tin mới về tiến độ các dự án nhà ở xã hội tại Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDgzcC1MeE1scDI3NGxkbVQwOVFsYUc0ODBzVGNaZHlaT21FMlZIVndRTTRGOEhCdFJST3BITjl5ZlBIUV85LTVwQ1otdjYtcm1xLWs5blZ1ajZ4bi1DMUJydkF3WEFKNTdwaDVuY1RGN0Y0TFFSUGpwbnpxZUFNMkpsVUtOV2JfZnpIUHAwRndLY0EtdWJKZnFDTzBRbTYtUmdlVA?oc=5"
- },
- {
-  "ngay": "2026-12-03",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm",
-  "tomTat": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nghệ An.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Nghệ An",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTZVSU9LVEROVnBJbExIYWtIWFQwTEpXZm9tNXR2S2pObl9YQ2JUc2JBZEZiT0VFVEpidmI4RUo5WjBLS1M1ODFrR1pqOXVHU09KRXFCV1ZrQ0ZnQnI0REhaZG8tUmwyalowNUlGMlVFSE1ybE90VzBtbzNFUWM2ejIxSTNlaWJicUFYWkNLQ0E3SXBQZlhqV2tCU3BNNGMzNmtFVzF2MDAyRmliMWVCbzJnaFk1QQ?oc=5"
- },
- {
-  "ngay": "2026-12-03",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 3/12/2026: Quặng sắt lập đỉnh 3 tuần nhờ kế hoạch của Vale",
-  "tomTat": "Giá thép hôm nay 3/12/2026: Quặng sắt lập đỉnh 3 tuần nhờ kế hoạch của Vale. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeTA4eEtNQUZDSmtOa2VkMXh2dDFLRE9fbjZpNWVfLVhwT21JakNuemFmSzZmVzR1Mzl5ck1wYWo4SjM0X2xTZ2p3SFdxeE1LbW8zTnNubzBqZE1va0FPMzFsMHFhNy12R3R2WXlZX1ZOY1VFR05KMVBobkJ3V0lFRFluUWcwQkR1SFJvTUlBOVIyN3p2TmJKRWkzdkNhaHhFdHc4d1BsQm1kY1JzU2RCYnd3S1I?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-13T08:33";
+window.TIN_CAP_NHAT = "2026-12-13T17:15";
