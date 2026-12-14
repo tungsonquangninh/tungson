@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027",
+  "tomTat": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VietnamBiz",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUp3V3R2cHd4eTZPWlFNX3djQVVwX2ZxTjUwYmt2OFgxWTdoMXdjRDRPaC0yNkZ1bUZ3MTdPLWhqVGZqVUtGVnowXzNsRkVNWGVmRHJPZ0UzRHNlZ1Zac1N2eWUyV0ZtMmJLMHdkUVlCQzF6VEpFU3JoR1RxQWt5M1VOWW5ZSjhUMGRvaGNVY2RVSUh6X1h5d1RsSWw1T3gtYndTTm5ZLTFRN29oRFpzTnBRRk9DbEZSWmF5X2pYOA?oc=5"
+ },
+ {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Luật Nhà ở 2026: Bỏ quyền sở hữu nhà ở riêng lẻ của người nước ngoài",
+  "tomTat": "Luật Nhà ở 2026: Bỏ quyền sở hữu nhà ở riêng lẻ của người nước ngoài. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Báo Dân Việt",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmlvR2RaQnZ4N25KcGlWZDRCZl9EUURlRzBIYzJ2TEVXQ1RKLTBwcWdjam5PRkdEUFV1dzQ4alhfM0NjYzZDY2lOSG5fbzRyanhIUlk0VXdmRWViQjhvM0NpSUd6OGxqaUdXVEdyRFdMSHkxdkJVR2pWc3p2dm0waGtnQm1tTVA1clZnS2VUZi1MdDQ3X3FWRkxmTW13SmczbHc?oc=5"
+ },
+ {
+  "ngay": "2026-12-13",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Chính phủ yêu cầu bảo đảm nguồn vật liệu xây dựng cho các dự án trọng điểm",
+  "tomTat": "Chính phủ yêu cầu bảo đảm nguồn vật liệu xây dựng cho các dự án trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Người xây dựng.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Người xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHJOdEJDa21pbDFPSmxLYnhMNmRrUTJIdkIxTVgzUHE3NnljTkpuZWI1OE1veHhNM1ItS1BTTGg2bl8tREoydHBfcDZWSFlmUFRTRFVZLWFpM1pxTHhZb0drVzFfc1NNNzJ0aDY3UnkyNk9kMkJxbjNDTkg2NEl2djhwek5fUElNVVRab3BTRFdQOGYtRDdwTnRObjV3R3ktdDNaeDhGb3lTVGVLV1hCODEzWQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-13",
+  "chuyenMuc": "thi-truong-son",
+  "tieuDe": "Cầu truyền hình trực tiếp “Hai tay xây dựng một sơn hà”",
+  "tomTat": "Cầu truyền hình trực tiếp “Hai tay xây dựng một sơn hà”. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VTVgo.",
+  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
+  "nguon": "VTVgo",
+  "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBzdTNxU2JHOWtldHFxOWd3U2wzWHBmYmNSanl6T1ZtOWR3aXpKcUlMZWNXOW16MzJ4UzlFVVY0RmU?oc=5"
+ },
+ {
   "ngay": "2026-12-13",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Mặt bằng chưa thông, giá vật liệu tăng: Nhà thầu tại Nghệ An chịu áp lực kép",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "VnExpress",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbHRyRHlfMl9xcFhqY0lDN0k0X0ctN25STzRJQ3ZPODlubDNYMWVIU0dvOXBNTzFXRk9SMmNudlN5WkdEeVNPQUZ5Y0pWZU1DNEVhQ3Ywd0VoczZ1RndKS3Zsc0oxZFRMaWpoajZsVzVZZE5FRzZTV3ZhV3RxbE9ibHl5XzdQMGNKSThsM3FTRzc4WXc1V1RvSElxaXg?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh phát triển nhà ở phải gắn với định hướng phát triển đô thị và các chính sách an sinh xã hội",
-  "tomTat": "Quảng Ninh phát triển nhà ở phải gắn với định hướng phát triển đô thị và các chính sách an sinh xã hội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWlZlS1BBd0JlLWU3VjhLTlZTSTRMM2w0UWVySFdFOG9KYlVlQ3dBRnd0a2txNkhHd2ppSnIzSmQ0enFEMmRxWS14ZHRnTHBSak9ZVE9ITHVhdzRQRnJCdk96ZTFxdV8tSmVZRDZWdzFJdmMzOWZZZUZLQ1dwTTNtWmxIUm8tbWcxY1h6Q056YlVyTU5HSG5lTm1xNkhPbHRKb3VIZDlySXZWX2RPdjhHTTBidUFLaWtDUDRTb0JqRmRyRWZBQWNtM2FmekdROGI3VHhmemItM1VQSUh4Nlp1TkpDVQ?oc=5"
- },
- {
-  "ngay": "2026-12-03",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TPHCM mở rộng diện miễn giấy phép xây dựng",
-  "tomTat": "TPHCM mở rộng diện miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOH.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "VOH",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3VETkdUQVJuVWRfRHZTUGFVT1RxemhlaEpmNXdxb3hZNlRaMExQVHBLY1lVQmhhNjRUeV84b2tZZjJzMjlwbnkzSVl2Mms2MG9UbVRLOVdYOElKUllhZmtndlZ5N2xtaUs1TWo3WFVJRndMdHJTOW9ZOWlReTRNX1AzNjhqU2ZrYnhQbXcwUWp1N044VE1KY0RHT0RXSTJsNGtLT3NvRQ?oc=5"
- },
- {
-  "ngay": "2026-12-03",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 3/12: Thị trường quặng sắt tăng mạnh, Vale duy trì sản lượng",
-  "tomTat": "Giá thép hôm nay 3/12: Thị trường quặng sắt tăng mạnh, Vale duy trì sản lượng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Hangthat.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Hangthat.vn",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkxiUU9pampvM3N2aV9zd0JVVmpHUFZYQ0ZhZ1R0aENXbWplX0tNU1NidE1POE9obElydV9rRWs3X1Y5THF4OHhmdW9DaVhJOG5rSjJtenBIY3piS2ViVG55SGhPZE9iQWNtRUFqT3VTTmpuemFSTExlYzdGSF9Nel9UYVN4U3lRdExuRnN1VDl1OEdidjU3cUpvZ2dxZnY2aXFnZENMODRfdVZtQUZvZHQteDZIdk5hd0hmQkluMldSWlJYZXMtWTNRdw?oc=5"
- },
- {
-  "ngay": "2026-12-03",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP.HCM đề xuất nới rộng quy định miễn giấy phép xây dựng nhà ở",
-  "tomTat": "TP.HCM đề xuất nới rộng quy định miễn giấy phép xây dựng nhà ở. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjJEeGM2RTVGcEgtb3IzUXRDdnl4LUZ1TzJSV3JxTDNaRXhCTURReG5uU2tVcy0tUWs0SW1LOW5JQUEzT2h1ZHI2VHg0RDdyTF83MHJkXzFRNU5jRjRoUFU1UVFROUcxcEFyUDVObDcwa3ZlS2cxS2U0SWNNVDRMb1pVa3hSeThVemhtYQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-13T17:15";
+window.TIN_CAP_NHAT = "2026-12-14T08:20";
