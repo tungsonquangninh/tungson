@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-14",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Cần sớm xây “thư viện” vật liệu xanh để giảm phát thải carbon",
+  "tomTat": "Cần sớm xây “thư viện” vật liệu xanh để giảm phát thải carbon. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Tri thức và Cuộc sống",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFpXbmROVlpGQkh4a3JWMlhxXzlEaHNPNHoyU1g2VVpvYWxyWDR0em1fbVNzanpmR3dVZF83dGpZcG1IaVFGdnhXdHBFaTkzZjFFQlhNWXdJSG5qOTh4YVJlMTFud3E0YzZsWTJtMFZjSURKY0pnNHYxeXk5NENubllNNnNlYjJqbU5QNThNT0trVmtwMWdnRXAzaS01eDJEZ1E?oc=5"
+ },
+ {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhà máy Cán thép Lưu Xá: Đổi mới sáng tạo để nâng tầm giá trị sản phẩm",
+  "tomTat": "Nhà máy Cán thép Lưu Xá: Đổi mới sáng tạo để nâng tầm giá trị sản phẩm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Công Thương.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Công Thương",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkNSNUdidmJfanJtRVJxRGFDclhxWHlXYTlfS2JkUHI1dGM0UWJNWkJKNE1oZ19kV2E5QzBub0RUZGpVZUJqTUoxVUhKTXNfMEVDVFJIa3V5Z2l6X0stTlV2Y2tTaGsxLXhZbEdfOWhNaXpkQmdTaFZ3OXI4dDZJQzRRekNQY21oQTdDMWEtR0JIRlg0OXRycEJFX2l0VmIzUTBhRldZQ2lSU2pnRlE?oc=5"
+ },
+ {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "thi-truong-son",
+  "tieuDe": "Thợ ốp lát, sơn bả nhận 33 triệu đồng/tháng, trả dứt nợ, sửa nhà đón Tết",
+  "tomTat": "Thợ ốp lát, sơn bả nhận 33 triệu đồng/tháng, trả dứt nợ, sửa nhà đón Tết. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân trí.",
+  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
+  "nguon": "Báo Dân trí",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRU5YVThSV0U5VGNUZ3o2OXZEdzhfZTh0NnR5SmpXS1VtaHowb3drSld3UzlZaHREVDBOT3VUbkt6OEl1OUpjcFdjTVJXOTNfTXFoVTJwSFdHLWRhYVFCcV9Peml0ZU1vRmx2UE1JTXkxWGNFMG1aNVNaM2JQNUszRW9DTm5rN3RuYlBhX3pwRFVfOXZOLTAteFpoa2ItYmY0TzlDY1J3YjRGVHRMTUtPNndsY2R3VVRDdC1NWTY4aUhQb00?oc=5"
+ },
+ {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Nghị quyết 17/NQ-HĐND Quảng Ninh 2026 hủy bỏ danh mục công trình, dự án thu hồi đất",
+  "tomTat": "Nghị quyết 17/NQ-HĐND Quảng Ninh 2026 hủy bỏ danh mục công trình, dự án thu hồi đất. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ LuatVietnam.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "LuatVietnam",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUFU5Q043TmUyd0RXeDBFR0Y4azk3WHFmV09UMlcyYS0tZ3J0bi1ZUlMyYmNJNFBWaFZDZmhCR1RBakxQZ2QxOHhERnF0S3VOVmpFWThrZUtsSnEyb09sVjJIN2pHbFhONFBQZUtUTFZzRXByYnNDNFRkYlg1MmJXcVFBcVhWQWMwVG9ENFIzZG9VWUU0bDhYZm0wVDlzQlVLUWpzWlZkbWRHS2dvOHdaNjBRazkzX0l2MGwxYlRHSkt4Q3BseGNn?oc=5"
+ },
+ {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027",
   "tomTat": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "VOV.VN",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGQ0bzQyNjJteVhYOUZBQjNaSDJmbXoteFZfN2psSk40ZUJMY2lUODl2eUZPNUFZU25SNnBXN2lIUnFEcWVNWkEteFV6Z1RndHRUSFB1QUNZOTBGeERkWUh2c01UeG5tWno3UGNZMi1EbjNUMHJJVzZNd1B3c09LbGpPallwX011WVVtNjQ1VjdWRW1xRi1jUThQNEdOWWYwMEFvd3lmb2U2RXRrYzNZ?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Sóng đầu tư hạ tầng năm 2027, cổ phiếu thép nào hưởng lợi lớn?",
-  "tomTat": "Sóng đầu tư hạ tầng năm 2027, cổ phiếu thép nào hưởng lợi lớn?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Dân Việt",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1hZT2NVV1RNLW15ZUlPdW41V25nanRPM0ZPbF82QUo5U0RTMFlIR1RETnljS0dhdkJZRVRVTXFoVEQ5cWoxbWY1UDBodU5QZnkxdjA5cU5ncUdheWVIQmVBVTcyOExLUlJPd2RLSUZzRlhsTDFaaVB3TlZmNWZOLVNpTVR6Q2JMRG1pUjQzMjZjdlpsMk5wVA?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm",
-  "tomTat": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG9UR0pady13Z0xVMmpRUDIwTU1jM0MtVVpKNU1NT0YyXzdWcjBqRndtSjVsZXFlVWNEbTNwWkxnMGljY2JzV2JfT1FfNUFiT1lzYlhYTkpkQkZNdnVMYUd2Y0tZSmNPTWplUW5VT1dOR0U3ZVN1OWR1MHZvaHBhcnVaamMzTVdYb05nR3BDSmJsa3ZpOVBOYzF3?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tiêu thụ thép năm 2027 dự báo đạt 41,5 triệu tấn, Maybank đánh giá Hòa Phát (HPG) chưa chịu áp lực lớn từ VinMetal",
-  "tomTat": "Tiêu thụ thép năm 2027 dự báo đạt 41,5 triệu tấn, Maybank đánh giá Hòa Phát (HPG) chưa chịu áp lực lớn từ VinMetal. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHFFSG50RkVBYUxoRXhBTXk1ZU9Jd3U0aVpDX0N2ZkMwWjRkRkRiSW5uR2VUN1FGWlFDRU1IeGlSVWY3UUo2SWFMdXdpdVU3N1N4NzBfekxMdXJVVkphVWdzYU5VMG92UlRuR0taU0RpM0o1dDIwV0RIOHFwOUkwZk9TZ3o4TldHTFZ6VENCOEhiWEFJOFdrb0xxaDg3ajI0cFdNUEtkLXUtcTBFdFFnM1lrV0hwY1BzVHhBZnNrLU11UXhiRzNEejBNdlJuRE0?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "5 bước cần làm trước khi xây nhà diện miễn giấy phép ở TP HCM",
-  "tomTat": "5 bước cần làm trước khi xây nhà diện miễn giấy phép ở TP HCM. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnExpress.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "VnExpress",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbHRyRHlfMl9xcFhqY0lDN0k0X0ctN25STzRJQ3ZPODlubDNYMWVIU0dvOXBNTzFXRk9SMmNudlN5WkdEeVNPQUZ5Y0pWZU1DNEVhQ3Ywd0VoczZ1RndKS3Zsc0oxZFRMaWpoajZsVzVZZE5FRzZTV3ZhV3RxbE9ibHl5XzdQMGNKSThsM3FTRzc4WXc1V1RvSElxaXg?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-14T08:20";
+window.TIN_CAP_NHAT = "2026-12-14T17:58";
