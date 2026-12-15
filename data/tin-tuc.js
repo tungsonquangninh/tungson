@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-15",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Tăng sản lượng khai thác mỏ, phục vụ nhu cầu vật liệu xây dựng cuối năm",
+  "tomTat": "Tăng sản lượng khai thác mỏ, phục vụ nhu cầu vật liệu xây dựng cuối năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Hà Tĩnh.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Hà Tĩnh",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTNzVFdvci1odnVOcXFiTkNoeWFGb2JmRFFLZFBmM05fS3pIaUZIYUZCYmwwdGdLZ3V5UWFRc2VYZ2prZi02N0w3U3pJRkszZEM5N0FvdHJQZmhnWUdBbVI4RFV0ZWkyRFFtS19SQ2JqM1VDX1A2b3F2X1QxcTdpX21rd0JQMm84ZG5MWlNYTzN2ZnQ4bDc4bFVqYTN3WFdXb2N4RENoOFlVMG8?oc=5"
+ },
+ {
+  "ngay": "2026-12-15",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 15/12/2026: Quặng sắt lập đáy mới vì nhu cầu yếu",
+  "tomTat": "Giá thép hôm nay 15/12/2026: Quặng sắt lập đáy mới vì nhu cầu yếu. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDVqT2hoV0lTOTRaeG5uV215MDRrdi01bjU2anBnQW8yVXdndGVueTByWDlnYTNmeV9ETlhESXpVMFVNZ2V5anNRWEVFajYxa2hqWWhXR0p5M1lLNENXeHhfcy0yMy05S1NSWjB2NXIwZ3M5QVRBT3ZxOVU5RTl3Rjl2UmphWG1ZYVN2T1pVUmpTazZSc1FaUDU2RkZkZFZsck1qT3llVQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-14",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Một tập đoàn Mỹ \"rót\" hơn 2.000 tỷ đồng xây dựng nhà máy ở Đồng Nai, đăng ký sản xuất hơn 88 triệu sản phẩm mỗi năm, gồm linh kiện cho iPad và Mac",
+  "tomTat": "Một tập đoàn Mỹ \"rót\" hơn 2.000 tỷ đồng xây dựng nhà máy ở Đồng Nai, đăng ký sản xuất hơn 88 triệu sản phẩm mỗi năm, gồm linh kiện cho iPad và Mac. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeF.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "CafeF",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY2JPQjZ0aDZNQjczSzBMbjE0ZXdwRDVCLU1vZ1BmWWZGLVBCdHdyM3JxMnVxRWo0Wl9FQ2pVTGowMlNEeWg3WjJCMExNS3VKUXdXNVptQlRldlBTYUh2LWN3eGhhekMwRnR6ODlBeFlTWjNuaUZPYWNqWlJuNGVoS1I3TVd4LTNoN1dDOGZSN2hYbTBvcEk3djZocUlqc0lKaV9NVkJQWGxILXVsZmFJNzVNNjRTaWZ2MVlEWUlBRzBVRWFYcGU4LVJvTTVWZFdCVERQa2E5cXJnTklnYkdCSjdkRXVobnl5SlJvRkh4UC1COFo1YnFMR1hvamV5Rm52VXlXUWhwcGJaYUo5OFE?oc=5"
+ },
+ {
   "ngay": "2026-12-14",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Cần sớm xây “thư viện” vật liệu xanh để giảm phát thải carbon",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Thuonghieucongluan.com.vn",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWExSN0hEZmFNTkpmVzlGakthaWlEVlZBd1JHd09SQVQ5bDJpV3YzUVVMbzZ5aWV4NldvZnNIb0VydEgwLXBoakxaekdnRzJUM1R6RUp2NjZwV21nT3Q2QkktRFcydG15NkRKd0lwb0FvU192clVYTk4wT2ZyZmZFWHhlSEJqRjVJRFBVOWVnSFBsT3FCSUV2ck1ub21Ea0gwS2hVVEttdGViVmFocjVQekVXMVJ1WDllSnpUZzlXSGlmQQ?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Rà soát trữ lượng, bảo đảm nguồn cung vật liệu xây dựng",
-  "tomTat": "Rà soát trữ lượng, bảo đảm nguồn cung vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzlVSVVRQnJZWXI3bmFPSUlqMXg0cnAxaXZXbXFUeHg4RUYwOXZmc0tQV1BPd2dqX0NhQTJuWjI4amZnNlZ6bEp0Z0FULUNobkRWbXpTTlg4VFRIUkJScThVd2tCUjExRFhOa3ZDRkNCVUM3S3dDN19kZkEydEhOQ0RoLWxHek8zWXpfb0JOUHlWQWx2?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Bộ Xây dựng nêu lý do chưa cần thêm quy định kiểm tra vật liệu chống cháy",
-  "tomTat": "Bộ Xây dựng nêu lý do chưa cần thêm quy định kiểm tra vật liệu chống cháy. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Xây dựng",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUXJabDJiNGtteF9aWW5IUTBNbnZIZVJ5QWRRX0RXVFRvV2lDWjN3RzBIXy1jaUU0WHBpMEM4MDJ1WGZQUFZyS0tjaS1sdGl1STNPQVJqR1RUbFVHTnFKbnJCVXctNFFiLXVUallmMVo1dnQ3cTU4S2xic3plRVBDSEk2cndHb3lWTmo0a2otcnlqME1vOWNSbkN1VEtOeENmUTBmUEdRXzBWUEczTXRzaVJTWF9oUUc4a2c?oc=5"
- },
- {
-  "ngay": "2026-12-04",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá vật liệu tăng vượt xa dự toán, doanh nghiệp xây dựng \"gồng mình\" bù lỗ",
-  "tomTat": "Giá vật liệu tăng vượt xa dự toán, doanh nghiệp xây dựng \"gồng mình\" bù lỗ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "VOV.VN",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGQ0bzQyNjJteVhYOUZBQjNaSDJmbXoteFZfN2psSk40ZUJMY2lUODl2eUZPNUFZU25SNnBXN2lIUnFEcWVNWkEteFV6Z1RndHRUSFB1QUNZOTBGeERkWUh2c01UeG5tWno3UGNZMi1EbjNUMHJJVzZNd1B3c09LbGpPallwX011WVVtNjQ1VjdWRW1xRi1jUThQNEdOWWYwMEFvd3lmb2U2RXRrYzNZ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-14T17:58";
+window.TIN_CAP_NHAT = "2026-12-15T14:03";
