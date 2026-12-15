@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-15",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng",
+  "tomTat": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnEconomy.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VnEconomy",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTR0a3NsTkFwSW9LV1FiRC1fbmhuaFcxa1pnOXBtcG1yNjN6cUowWjJTZnQyaEd6a1NDaTctSmJiRkF5SmVTamVNWUE1OFpsSFZHRUMyYW9TUnBuOW5ZenFDYTBORFoyX2g2dXc3cEJITEc4a09RQUpfcjQxc0s0a0NQZkFuNDA?oc=5"
+ },
+ {
+  "ngay": "2026-12-15",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá kim loại hôm nay 15/12: Vàng, bạc đồng loạt giảm, thép biến động trái chiều",
+  "tomTat": "Giá kim loại hôm nay 15/12: Vàng, bạc đồng loạt giảm, thép biến động trái chiều. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYjFXbm1PWTZDbmlVN1NnNjQ1eHZteEM2MFJkLWtuUmxIUFIwMld6NDRKUWpSYXgyUlNSRGx6dW10SXZkcndJMzBFS1BkSFVzbGgxU1Qtc1Q1U1NaRjcxOWpWRHVrSi1XMks1amZ4TmV3LXFyNVZwR0VJWExaMWdTajdLaW5HRkZlSnNJbG90UWdwSzQ3N0pzQU9aaUtadDljbUNYWWItVFNSTGhscTV3Vy1pMDMxWllBTWZsUA?oc=5"
+ },
+ {
+  "ngay": "2026-12-15",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Agribank hỗ trợ 30 tỷ đồng xây dựng nhà văn hóa tại xã Sông Vàng, Đà Nẵng",
+  "tomTat": "Agribank hỗ trợ 30 tỷ đồng xây dựng nhà văn hóa tại xã Sông Vàng, Đà Nẵng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "VietnamBiz",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEt1eEZGbXpCRWVaVU9hYTU2NllUb01ObFJMWk5UU0plY01jZ3ItRnVSdXN2LXExWXhOSElzRGprTFUwdVFqUHVEeHZRNlRxdTZNZXMycVo1d084dkNERlVBMmZLV0dZRWk0eEpuYmZrY00yWmhRUDg0Y1JtNEU4UXVZYjZHZEFOdXFIYUk4N2lqaTlfcG5wdHhkNUw5Vnhod0pidTZmdjQ2NXNReU41dVVlY2RBcDQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-15",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Tăng sản lượng khai thác mỏ, phục vụ nhu cầu vật liệu xây dựng cuối năm",
   "tomTat": "Tăng sản lượng khai thác mỏ, phục vụ nhu cầu vật liệu xây dựng cuối năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Hà Tĩnh.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "VTV.vn",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMW1MVng4bGtXV0hDRFVJeGFIcFJyQ0QtUDRVYUd4M0ZsV1BmODExWWxmVWdYR2s2MnR1cTFZVkpJVEtHMm40QmF0UVVEMkFYSDk0Mmpxc3VMOVZyQjVUaGlOdGlPWFp2MTdES3ZvSW5QblNIaHI5eTlTYWJkM045R1JUOENtT2tOcFdKX0x0VVlCakx6TFE?oc=5"
- },
- {
-  "ngay": "2026-12-06",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tỷ phú Trần Đình Long hai lần \"đại tu\" dây chuyền Danieli tại Dung Quất: Lắp thêm giá cán thứ năm nâng công suất lên 3,9 triệu tấn/năm, nay thay hệ dẫn hướng thủy lực sau 16 triệu tấn thép ra lò",
-  "tomTat": "Tỷ phú Trần Đình Long hai lần \"đại tu\" dây chuyền Danieli tại Dung Quất: Lắp thêm giá cán thứ năm nâng công suất lên 3,9 triệu tấn/năm, nay thay hệ dẫn hướng thủy lực sau 16 triệu tấn thép ra lò. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Doanh nghiệp Cuộc sống.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Doanh nghiệp Cuộc sống",
-  "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOdXpGNjBBWG1DNGFESjBUbjdSRVpBdU1NTkpfZXJqZHZxb0ltZ29vR0JBMTIxa1F0dTUxS1R3cmhkdDVxcVBiN0dpdmRnQzNKTzgzR1Y5Y1FUeFFzNC1vZWlSaEQwYXFQUXRqRWpBS0VFNUwzQVRpYVZ1UnlRTnJpRmZZa0o4V1FDRUpMa29BZVgtMk5IMGpXelpXVkdEYmM4LWkwak1Kbl9NZUllRE95ODUyMXVjUWliNV8teElxUi1CeDI4WXM2SHRHVzJGZ2d3b3paQy1DUVFwRl9SaEk4VjBENU1nQVo2SFhGNWt3SDB0blB3MnVoUGltX1R2Q0dzbVdpQXlHM0hITHIzU3FWZ3BxaThWeC1ORURrTGhxelQxR3NBZlZERkJtZk1ZU2lCcXRqU2p6dnVlWElNY3hyTmZ2czJoTFFwM1JEN2VuSmlOWnZuZldB?oc=5"
- },
- {
-  "ngay": "2026-12-05",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 5/12/2026: Quặng sắt tăng tuần mạnh nhất từ tháng 3",
-  "tomTat": "Giá thép hôm nay 5/12/2026: Quặng sắt tăng tuần mạnh nhất từ tháng 3. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlFobHd6NC1lTnN4aU5HbENvWlVFdUxmRWoxRVFDdGpFYTNCUGxXeUFwejVuWDMyZmlNeFNCdURpLTZtc2JLOWR2bW12NmhHMEZvTGQ0WlBYMThyVW9aODVKM0xhSEFoZEVqcmxhVldKanJEdk80ejRlVkRlcHg4bnZ0cWk2VTFUZG0xTHFxWjlfSmhUeUt3V0pNdHBYZHdKd000N0tsZTBGWVk?oc=5"
- },
- {
-  "ngay": "2026-12-05",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 5/12: Thị trường quặng sắt ghi nhận tuần tăng trưởng ấn tượng",
-  "tomTat": "Giá thép hôm nay 5/12: Thị trường quặng sắt ghi nhận tuần tăng trưởng ấn tượng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWExSN0hEZmFNTkpmVzlGakthaWlEVlZBd1JHd09SQVQ5bDJpV3YzUVVMbzZ5aWV4NldvZnNIb0VydEgwLXBoakxaekdnRzJUM1R6RUp2NjZwV21nT3Q2QkktRFcydG15NkRKd0lwb0FvU192clVYTk4wT2ZyZmZFWHhlSEJqRjVJRFBVOWVnSFBsT3FCSUV2ck1ub21Ea0gwS2hVVEttdGViVmFocjVQekVXMVJ1WDllSnpUZzlXSGlmQQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-15T14:03";
+window.TIN_CAP_NHAT = "2026-12-16T00:01";
