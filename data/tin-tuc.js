@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 16/12: Giá thép thanh ổn định",
+  "tomTat": "Giá thép hôm nay 16/12: Giá thép thanh ổn định. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEJDQU1YWVBXS1VQOV91b0dnNlZ2RGJUa20yOGRUSEtGNlBXakRHdmRJWW9hQnhvbGc3R3NzLTlSOTdMVEo5NTZOa0l1b2poVnVLd0lNV3J4dVZHUGVEZG9TMlRSWHF4ODRyMXJsT2dfM2pSTWdFS2xwbTh4ekpsNEpLTzFzcWt1QlFLMERTZ2hhY1pSR1Nj?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Nhà thờ màu hồng Tân Định 150 năm tuổi: Những dấu ấn kiến trúc",
+  "tomTat": "Nhà thờ màu hồng Tân Định 150 năm tuổi: Những dấu ấn kiến trúc. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFY4TnpiUGh5UTQzQW5oeV8xT0UwTWtWYS1MVlo1SEp0MWp2LWFDekRmWXE2Vi1YN1hXbE04SmU5OVFZYTRzSjNRSmg2aWlhR0U4WC1wYkVwX2ptX2VWZk1Rd3FISm8wREdkcW9kbkhaU3V2R1dQX01nb3BDTXp2dTlmZkp0REdCLVUxWA?oc=5"
+ },
+ {
+  "ngay": "2026-12-15",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Thái Nguyên nỗ lực bảo đảm nguồn cung vật liệu cho các công trình trọng điểm",
+  "tomTat": "Thái Nguyên nỗ lực bảo đảm nguồn cung vật liệu cho các công trình trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VOV.VN",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFZ4ZmV0SEZMck5sQVRYZWlQbmozbTd3UjRsU3VXTnBCdUQ1ZjludmF6RTJhWTA3T0JLUDF2SFZjUG4tX2dCZWRsVndIUDFRQmpRY1VRa0VaS3ZselZuUXFLdDJ6STd0RTdUNjItWDBDUU5xTDhGa0REb01yUGszdDl6Mm9YRlJzYzVIQTBsdXVPVlY3dTBWa0FwMTViMWVmUEZxQ2VsUi1ZM2ZVVm8waEtxUFNJUQ?oc=5"
+ },
+ {
   "ngay": "2026-12-15",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
   "nguon": "CafeLand",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOHVCRWR0bUhsbHA4WjJiTXBONTJOLTJuTkRMQ2FZY1dwZDhwWjY3U1RncW1oUmRQU0MtYjdNY3dmTDFDSUhIanFETDlBblZORXZ5aERIR0tVaHYyQUw1OEx5RVZ0cXJJaGpRS3FTeWJBdkp4V0kycmMzX0wwdVl4SFdyTVkwVEhydHQ5QlFPOWwzWjNIcy01ZFNidl9vTW5Gc3FPVXMtOFY5M1VGRHB5TVpZZG1sNm8?oc=5"
- },
- {
-  "ngay": "2026-12-06",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá",
-  "tomTat": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmhFY29FRzdFRFN5Nk1SdHlSSXJGbjZPdm85SHljeDFoZVp1bjJIOWVrNEYzSm95djBRR3N5TGhScVRsTmstZjg1ZVViYXF5OW5ieTY4UHhnemZkWmlRVUwtOE1iOHVDOXBhWFBYbzN0OUhnTlRaWU9yaUQ0Q2hUcEJqSUdEdE1zMTN1QjEzSmJ5aDA3T0pzbHprVG1HNmZiMVE?oc=5"
- },
- {
-  "ngay": "2026-12-06",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP. Hồ Chí Minh cấp hơn 38.400 giấy phép xây dựng | Vươn khơi - Ngày 6/12/2026",
-  "tomTat": "TP. Hồ Chí Minh cấp hơn 38.400 giấy phép xây dựng | Vươn khơi - Ngày 6/12/2026. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ HTV.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "HTV",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlFla3BrbjUtSC1yZ3RoZVBQTTVTdmF3VnY5SlVGdGFEYWRkN210V2s1Ri00WGZLNl9tMG9XSDA3a183SXUxOFJ6SEdfU1pLeXllMFg2Q2hrU2stNnZwQmFoeW94NUZycHlvZEpDRW5HWmlsSnVqR3lBZU9tdG9EMVBYbE14MEJrX2J1VHJhMDdOMENmRmZPaGVEeEMyX2VsZjMyX1k1YTJlZDh3VU1F?oc=5"
- },
- {
-  "ngay": "2026-12-06",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm",
-  "tomTat": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VTV.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VTV.vn",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMW1MVng4bGtXV0hDRFVJeGFIcFJyQ0QtUDRVYUd4M0ZsV1BmODExWWxmVWdYR2s2MnR1cTFZVkpJVEtHMm40QmF0UVVEMkFYSDk0Mmpxc3VMOVZyQjVUaGlOdGlPWFp2MTdES3ZvSW5QblNIaHI5eTlTYWJkM045R1JUOENtT2tOcFdKX0x0VVlCakx6TFE?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-16T00:01";
+window.TIN_CAP_NHAT = "2026-12-16T11:31";
