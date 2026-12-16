@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giải bài toán thiếu vật liệu xây dựng cho Hà Nội",
+  "tomTat": "Giải bài toán thiếu vật liệu xây dựng cho Hà Nội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ شبكة تواصل الإخبارية.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fX2UzTjV5UUNOeUY0ZzA5U2NkOHduT0xVeGh0NGQ1UE5WRHA2MFE5T2UxLW1DX1AwRVFqOGdlXzYwdTVRZm11Um5VdWh2T0tVckZF?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Thông tư 89/2026/TT-BXD quy chuẩn kỹ thuật vật liệu xây dựng",
+  "tomTat": "Thông tư 89/2026/TT-BXD quy chuẩn kỹ thuật vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ LuatVietnam.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "LuatVietnam",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGJHYjVfMU5qVV9YX1dBSHRJMUFldVlTU1loR2lTMEd4MjhZZkhETFEtWWh1OElJTG5udGtQd2NsNUtQZEsxQXZIRDUwU2ttY2ZtZGdPckRGUV9fQTFhNk96RUt2Ny1nNGk0cTlSODc4YVkwcTZ5eW9WenJSUUdwTmJ3ajNrNnFVeGFabjdVVzB1MVdha2ZiQkdrb05GejRKQU1pWU12ZGNjbEpzb3hN?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "[VIDEO] TP HCM miễn giấy phép xây dựng nhà dưới 7 tầng",
+  "tomTat": "[VIDEO] TP HCM miễn giấy phép xây dựng nhà dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Báo Tri thức và Cuộc sống",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbS04MEJmT1BwU3doRzgyU21JTHhtVVZOeTFiTVM2d0Nlb2JXNWZBZjZsZURlZXFkMWg2SGRRX2UxSDV3cmt4cGZCTTF0RDhtSzk0T1pfVnhEdzhoVjV4WXBjdE5MVWkyY3lhOUdWR2RfUWlCaUpmeUN0NlBjSDJaU1hqMHBqTkVtUjJIc3g1eWNJdURJeWtFQUJiSjI3cUUzSldlYW1GVjBha1NUM0ZucA?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh: Công bố 11 quỹ đất phát triển nhà ở xã hội cho thuê",
+  "tomTat": "Quảng Ninh: Công bố 11 quỹ đất phát triển nhà ở xã hội cho thuê. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ batdongsan.baoxaydung.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "batdongsan.baoxaydung.vn",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2kyck5DZDdGLUZJek1TWEs3dk4zY2pDVHhWYkJoYTJBV1otVFk5bFluOGdfRy1lWnBfcUEzZU5wc1UxNmFoWWpRSi1BZ0ttUXc3UUJUN3VWRGdXN0dxMGxCd0ZreWl2YmJFWXF4a2NxbFBGMXFoM2U3Q2FFMzBFM1BfSFA1UGVpMENxWktGbTd6Z29oU3lVVlN0SEl4bkZMLUJpMGI1Yll6Zk1JMjZOWU5VTi1TWXFXZ0E?oc=5"
+ },
+ {
   "ngay": "2026-12-16",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Nhiều doanh nghiệp thép tăng giá bán, cao nhất thêm 300.000 đồng/tấn",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXU2LVRiNDJzeU9HSlhEYVM1bXlGTDdNeXVLNUdYTXZnYldVUUljTWFzbkMwRG9UZzN2aHVBWEVTbUlaMzdGN3Nkb3dFTVdIb0YyeTQ3U2tkc1k1Z01DVUszRE94cHBrQk12S2FhcjlWb0d5aXIwX2dNNDQzMlAyTU5xckpKbUhSS1FUZkg5dw?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải",
-  "tomTat": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHU1Sm42MW9ONnVrdUJITE5KNzBRSFJrYmd2aHZtUzhVWC1vMWI3cElDTWhWM3NuRlRPZURqZzRhQTZsVTc1cmFPVnM3V0J4WmJYZVBRZ01pMEpSbG8wcEtnNWgzNmVMODA5YkRJR2VVeFU1STNBQmhNSkk3QnZHUlJQMUxuMUU5SVVFRUgyWUpXVW5ST1FyekdlZGJHd0xDeHpWR19aMA?oc=5"
- },
- {
-  "ngay": "2026-12-07",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Đề xuất hỗ trợ tối đa 6 triệu đồng cho hộ dân lắp điện mặt trời mái nhà ở Quảng Ninh",
-  "tomTat": "Đề xuất hỗ trợ tối đa 6 triệu đồng cho hộ dân lắp điện mặt trời mái nhà ở Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Laodong.vn",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVdzY0l2Ql81aTlkY05QQzY1MXBzcGRILXBwbUhGRmczSzNZS0ZobWJFUXhWaU92SVVTRTlrNWlIUE9hRW1zZW9BWE4wOEJGZVlpbWFuWmRsdEFWZ3Qya0pZWFllalZnX1E2NkJ5bGM3LXluVWJuMy0yeWJ4d2xtZFFPTlFFSV9Lb19tamN2cTNFYXVRNnRVUmNiSmxXbUhNOEttak9nWmI0a0JGRnV6Y0lwRXVJZDAtSjB5YjlZaw?oc=5"
- },
- {
-  "ngay": "2026-12-07",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 7/12: Than luyện cốc ghi nhận diễn biến mới",
-  "tomTat": "Giá thép hôm nay 7/12: Than luyện cốc ghi nhận diễn biến mới. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGJrNGpmRmVNLUhzYm1XRWpYQVZNeWtwWk9UYmNKeFRWSHBxUDBCa1pFR25LZVdaM2pXNW42cjVBVEVIaVhXQmt0ZkkzT29QU3dfbmZRV2JIejB5UmVRdVdtWEs0ODdmTnNJV2JyWVdrOXBGb3RpTUtPNkF2RnptVUtvNFJHNEFUMWxVYU9LZzY1bXZRRk9uQWZQWnNOZnhrdTZzMkt4VUZ6Zw?oc=5"
- },
- {
-  "ngay": "2026-12-07",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP. Hồ Chí Minh mở rộng diện miễn giấy phép xây dựng",
-  "tomTat": "TP. Hồ Chí Minh mở rộng diện miễn giấy phép xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ https://nnmt.net.vn/.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "https://nnmt.net.vn/",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96X2VfUC1heUk5TnJHak1RbDhQbm5XR1UwNHlGdnliNHhtc3dDQjh5ZndXTkl0TXBxU1ZuN3ZBdzc1MlVjMlpCUFhsSkRYTzl0VUZwWUw5XzU4WWdjZ0VqVjJpTEZNNl9KMWRZSkg3OGhsX19VZU9QRlN4bw?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-16T17:16";
+window.TIN_CAP_NHAT = "2026-12-17T02:38";
