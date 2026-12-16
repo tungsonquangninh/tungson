@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-16",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhiều doanh nghiệp thép tăng giá bán, cao nhất thêm 300.000 đồng/tấn",
+  "tomTat": "Nhiều doanh nghiệp thép tăng giá bán, cao nhất thêm 300.000 đồng/tấn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRzlza2NBZzVRWF9fXzl0S3ZpZS1uYUFkbmJNVjBZUkZjdzJ2WU1mZFh0cXdDSjd3YkVsX1VTT05ZWGZFbE5RWkFOUFF6ZXNrOGNUck1IZ1B1SzgwYWkwYzdzbFQ5ZmpjOTl2MnpqN1UwdjI2TVpMMlJVYVg5a3NRT0lLcTF0RnhjRm1hYzN1WHhHa185ODA0RU9QaURsb3JBWHQzNGdGY1ZwTnRzUjlHOA?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá kim loại hôm nay 16/12: Vàng phục hồi, bạc và thép đồng loạt giảm",
+  "tomTat": "Giá kim loại hôm nay 16/12: Vàng phục hồi, bạc và thép đồng loạt giảm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNV9SQjUtNy01NW1rVjZ0YWNrQmEzNTVxWU5na0ptdW5VaG03dG0tby1JX1UyM2Zjdk1QMUxna1JMQ1ZHUWVuTU1PVHM4Q3ZCakhyS25STXpFVkdkQ0Z5RVh0ekFDbXVaZERXSWphSjZCb3g2VFdyNFFtVWVrUWVaUHB3UlFRS3M5cFBMcDBlNFh0VlVVdFBZYUVTWnNRRW1uVkF5V1pxMTNlRHp0ZHBaQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Thứ trưởng Bộ Xây dựng: Giá chung cư, nhà ở riêng lẻ, đất nền đã giảm khoảng 5–20%",
+  "tomTat": "Thứ trưởng Bộ Xây dựng: Giá chung cư, nhà ở riêng lẻ, đất nền đã giảm khoảng 5–20%. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeBiz.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "CafeBiz",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmtpNXNXYmNEdFBQYzNmQjFmTjZFWlc0TzB4MmJ6UURlOWd6Y0pXNEJMV0lhYnFhUzRPbGh3WFZrMlFSN0p6Ml9lZGp0Q2FYRlVmbmZ2M3p2clFHZGlrYTBzcXdCejZvb3ZfNXI0SzBNUmJoR0swMkQ5ZUFnTDRJRkQza3pzLTFpWU9rZUYyMVZUZ2FfdS1QZWtBNWdYWEl2VFdvSVJiaG1jeGViX291SDhXV19ERm5Pdl84?oc=5"
+ },
+ {
+  "ngay": "2026-12-16",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 16/12: Giá thép thanh ổn định",
   "tomTat": "Giá thép hôm nay 16/12: Giá thép thanh ổn định. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "https://nnmt.net.vn/",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96X2VfUC1heUk5TnJHak1RbDhQbm5XR1UwNHlGdnliNHhtc3dDQjh5ZndXTkl0TXBxU1ZuN3ZBdzc1MlVjMlpCUFhsSkRYTzl0VUZwWUw5XzU4WWdjZ0VqVjJpTEZNNl9KMWRZSkg3OGhsX19VZU9QRlN4bw?oc=5"
- },
- {
-  "ngay": "2026-12-07",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tăng cường quản lý, kiểm soát, đảm bảo nguồn cung và ổn định giá vật liệu xây dựng trên địa bàn tỉnh",
-  "tomTat": "Tăng cường quản lý, kiểm soát, đảm bảo nguồn cung và ổn định giá vật liệu xây dựng trên địa bàn tỉnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Sơn La.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Sơn La",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZVB6YmZvcnk4YVUzMkNmRzh4amZpeGN4OE1Yd2Y2ZkVENnBFeFphX2x6OE53Y2p4SmxBek9FSVJOSGhXWjUyejYxeEJGWl9ObjVxY0lnM2hYQVRCQjE1V3oyZTVfeDF0Mk8xNjh6TUdGUG1qbWRaQ01BMDN3WXRiM1NFZGFwckZRV294eFhGaUtyUzdmdFp1ZWdSRm9fQV9uY0ROSmdhcjZlZkdQRlNVSXFoT0VheHVsZzBiUVFGZHJDN0l5RlVmZW5ucThmTlFXR2EtT09lRm10SzZoMXh0WVYtOU5yLWM?oc=5"
- },
- {
-  "ngay": "2026-12-07",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 7/12/2026: Thép Thượng Hải tăng nhẹ, quặng sắt giảm",
-  "tomTat": "Giá thép hôm nay 7/12/2026: Thép Thượng Hải tăng nhẹ, quặng sắt giảm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmNsNU9zZGdETEdBeE9Jd2p2NjFhNnNsdGlrSTFhQU95d1BZN08wQ3FRbjg5YmNKMVJfcEJjUFplN25iQWJqck5ET1ZYMXJlWDUtZ0pYRUNQaGxYdFM1X0tkWTA4cDNxeXY0ckhKXzN5aEg3bFc5SHZpX2VSdmZKZE1CUHYwYURGTTkxNHZyd1lVUXVFZGF1TC1LcWxud19UMThpdW94aW5tdw?oc=5"
- },
- {
-  "ngay": "2026-12-07",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh dự kiến huy động gần 360.000 tỷ đồng phát triển nhà ở đến năm 2030",
-  "tomTat": "Quảng Ninh dự kiến huy động gần 360.000 tỷ đồng phát triển nhà ở đến năm 2030. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOHVCRWR0bUhsbHA4WjJiTXBONTJOLTJuTkRMQ2FZY1dwZDhwWjY3U1RncW1oUmRQU0MtYjdNY3dmTDFDSUhIanFETDlBblZORXZ5aERIR0tVaHYyQUw1OEx5RVZ0cXJJaGpRS3FTeWJBdkp4V0kycmMzX0wwdVl4SFdyTVkwVEhydHQ5QlFPOWwzWjNIcy01ZFNidl9vTW5Gc3FPVXMtOFY5M1VGRHB5TVpZZG1sNm8?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-16T11:31";
+window.TIN_CAP_NHAT = "2026-12-16T17:16";
