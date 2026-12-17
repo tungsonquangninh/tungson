@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-17",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Lãnh đạo UBND tỉnh kiểm tra dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại xã Cai Kinh",
+  "tomTat": "Lãnh đạo UBND tỉnh kiểm tra dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại xã Cai Kinh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Baolangson.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Baolangson.vn",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODQtLTBqYzlVRUNydVlBazdNai1ZaU9pSDZLSHBHWFdLVzNRQTAzT09sRDNCcFNWQmY4X291cG1jdWpEYzZNTk1pN2oyNE9wSTJBNGFhOHZybl9oSDREZEc2eWYxVlBGcGlvNEw1aVdGS1FnUVJTZXFIQ05xN0YxQUR1cVFsZU1wZWduSjF4aGtHYVNNMjRTcGlaQ1p6bkNwSEliWDdLOEtIY1FKOFVYcllrQmkxRzBOUVB0eVVvT3ZfT01oY21qT0Y2Zw?oc=5"
+ },
+ {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Gần 20 năm hành trình 'thép' của Formosa Hà Tĩnh",
+  "tomTat": "Gần 20 năm hành trình 'thép' của Formosa Hà Tĩnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02TzJ0azhtYlQwUHRYV3ROVzB3WTY3WWY1M2RlTWlYejR6bHFuRnYyazZZck11elo3TXZnczF4TFdUdlI5Yi1ISnFiUS13VmoxMWxwbUtzbV9GMXZ4VTFoOHVmV2tkdDJnZFhmNHRZeXhLdS1BUUxLaA?oc=5"
+ },
+ {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Thứ trưởng Bộ Xây dựng: Giá chung cư, nhà ở riêng lẻ và đất nền tại một số địa phương giảm 5–20%",
+  "tomTat": "Thứ trưởng Bộ Xây dựng: Giá chung cư, nhà ở riêng lẻ và đất nền tại một số địa phương giảm 5–20%. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ MoneyF.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "MoneyF",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3RybXJIWGRxdW1zSkFzZmxjaTJQTnE1cnFkcXpiaHFsbk9PSXc5RlZabk1ueUV4Mks0ZFpUOEwtaWg3aUgyNXc0eVNaZEdyTHg5NDh2QW1kVENrUWNhd05ic29BVnpfMGFHOXZ5bFNrRlljdmJXT2VpYmVrVjVwYnpqaw?oc=5"
+ },
+ {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá cả đầu ngày: Dưa lưới, quýt hồng vào mùa; giá thép xây dựng tiếp tục tăng",
   "tomTat": "Giá cả đầu ngày: Dưa lưới, quýt hồng vào mùa; giá thép xây dựng tiếp tục tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
   "nguon": "شبكة تواصل الإخبارية",
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnMDFyTGFBVzNxQ1RCanZCMDJVYjI3NmVhVTQwX19IR0JheXh5dTR4VmZWRG5OOGZucEhrNC1OVWNkTmVaX2pQeGRGbndPQ1VpLXJ3?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "[VIDEO] Nhà thầu cuối năm chịu áp lực thiếu thợ, vật liệu tăng giá",
-  "tomTat": "[VIDEO] Nhà thầu cuối năm chịu áp lực thiếu thợ, vật liệu tăng giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Tri thức và Cuộc sống",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzNrRC1yazh1Q0ZfcUx6M2J6b25TcGVtck14bXNsUHZnNVJoeVRWSkRYRGwtREVBM3o2ejJVU1l0ZnE5Q1lxR09hWU4tX3lJN2trWUFFd3RJR2JwVGlIMTk3c0RlcWJtcFFPX191SjBPa2hNZE1HUjZEWHRJQ0NvQ2lTWlFKQl9QdnlFZWZ4QnhYakNDd1J3R3dZZVg0SlNnbHRwZHJ5bw?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Mexico áp thuế chống bán phá giá tạm thời đối với dây cáp thép Việt Nam",
-  "tomTat": "Mexico áp thuế chống bán phá giá tạm thời đối với dây cáp thép Việt Nam. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUN2ZlhyLVBoQXc4eDJRMkpkSjFUVlJNazVlaEt5T3Zydmt0ajhhR0RoTjRucFVKZ0xhWlJWYnlKOUxvbEdJdHZsaGdLcnNPQnYwd0hIUFJWSnBVVE9oRDFJbHhIOGdGd0kwZHNScGY4UW5wbklNTDdNRnhoX2t1enhKb09WYUJGU2dPRDgtbnNNVnZKRFdxeTM5a09udmFWTE1j?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "Ghé thăm nhà nữ hiệu trưởng nghỉ hưu: Sống hơn 10 năm không thay đổi nội thất, căn nhà vẫn đẹp sang và sạch đến khó tin",
-  "tomTat": "Ghé thăm nhà nữ hiệu trưởng nghỉ hưu: Sống hơn 10 năm không thay đổi nội thất, căn nhà vẫn đẹp sang và sạch đến khó tin. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ aFamily.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "aFamily",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORzBtTHplOGNwS2NaVU84ZmlvaU1qRjB3d2tUVTJWTGJ0MXQ0cGpPQVd5Vm4wZ19NMzRpSGhObmlvdl9aUE5mV0FjQjZfWUdvQmdDU3RZRHdtMUZZS1RKR0NBR2hTUWlEbkhDaENJUHhMMDNBS05MN01IRXpyelFGVnY5eWsxdkNGcjdiS09UclVQR01SUnRSY3RtUVd5eTI4TnlVTlctQTlYZG9RTzBuQWhzQTRPTFBHdC0zeXZaMFZfaGhuVW9lakdYS1FMTXdQUlFKUTdIUHNuOGN0N0NxaWF5WWRUdFpaeTVMTVA3UXk?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-17T10:30";
+window.TIN_CAP_NHAT = "2026-12-17T23:03";
