@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-17",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá cả đầu ngày: Dưa lưới, quýt hồng vào mùa; giá thép xây dựng tiếp tục tăng",
+  "tomTat": "Giá cả đầu ngày: Dưa lưới, quýt hồng vào mùa; giá thép xây dựng tiếp tục tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Tuổi Trẻ",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1Z4dHVhMnN5NE1HOThYejRMSlF1TVQ1UVpsbmREcXVYUnRyMmtFZHNDd0JabWhGaldONDZmX1gtTFF5eTFUNnZ1TFFjUklLZEwzZk12b2lBS3l0bWlCNUpRdUJsb05WY2pRN1AxLVlKcUlxRTMtN211WGI1SDhBb21xSXlYNHpmYXduODNzeko0X1R5UG1iaTFWTHpKTWpPZF81dnUxQ3NkS3lhdmZIWm1ZRFJEODg?oc=5"
+ },
+ {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Nhà thờ màu hồng 150 năm tuổi rực rỡ đón Giáng sinh",
+  "tomTat": "Nhà thờ màu hồng 150 năm tuổi rực rỡ đón Giáng sinh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Dân tộc và Phát triển.",
+  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
+  "nguon": "Dân tộc và Phát triển",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWU5NemFBQU9kVk5HTXdtdDhHTHJRMEY1Y0Y0M1Zndkc5bmpFVXNJWkotZVZ0cXlITWM5VXdaRGI0YnVOenRRbkVfMUx3MWdKSUs1VkQzdUdFeTJNRVRVYTF6bmpCVmhuOFdkVUVHQ1hqeGNSek5QN1JkeC03c29Fa3lwLWlJOWdESWNsSUtkU09VNFpteGRfQzVOaU9jNmlFdmc?oc=5"
+ },
+ {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Điểm tin xây dựng - bất động sản ngày 17/12: Quảng Ninh đưa 11 khu đất vào danh mục thu hút đầu tư nhà ở cho thuê",
+  "tomTat": "Điểm tin xây dựng - bất động sản ngày 17/12: Quảng Ninh đưa 11 khu đất vào danh mục thu hút đầu tư nhà ở cho thuê. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ PetroTimes.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "PetroTimes",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMEJCcGQ3RHlZenl5THdpaTdkZ1RJR1hMWExVTUZXbnpfejVZLVoybnkwcnE0V3dIWUZLZmxUUm5TcG1WTUI4QWdVZ0RfVFJUUDJqZW1oTlNaUnJ3U0hxQzRtUEVQXzExTFozWGM3VXZTdTJGeXpqQ2hvUXFNeXF5dWl6d2xwYkl1REQwTzAtaDNldmhfaXBhOU9vZTZvSnJ3YUZOcVlFa0FidTA4eU1Od1FXczBUeEQ1T0gwZUpWTnpvMnd5bXIyY05YOUJhNEpQU2FDc2NMZUJSZXRaRWZXYkhnMkZGbEZFSTdWX0ZZTQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-17",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giải bài toán thiếu vật liệu xây dựng cho Hà Nội",
   "tomTat": "Giải bài toán thiếu vật liệu xây dựng cho Hà Nội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ شبكة تواصل الإخبارية.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
   "nguon": "aFamily",
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORzBtTHplOGNwS2NaVU84ZmlvaU1qRjB3d2tUVTJWTGJ0MXQ0cGpPQVd5Vm4wZ19NMzRpSGhObmlvdl9aUE5mV0FjQjZfWUdvQmdDU3RZRHdtMUZZS1RKR0NBR2hTUWlEbkhDaENJUHhMMDNBS05MN01IRXpyelFGVnY5eWsxdkNGcjdiS09UclVQR01SUnRSY3RtUVd5eTI4TnlVTlctQTlYZG9RTzBuQWhzQTRPTFBHdC0zeXZaMFZfaGhuVW9lakdYS1FMTXdQUlFKUTdIUHNuOGN0N0NxaWF5WWRUdFpaeTVMTVA3UXk?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "‘Nhà lắp ghép’ – giải pháp hiệu quả trước tình trạng khan hiếm vật liệu xây dựng",
-  "tomTat": "‘Nhà lắp ghép’ – giải pháp hiệu quả trước tình trạng khan hiếm vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOH.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VOH",
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOVppRkN1Q0tkUkhUam1nYmdoaGNsTWdXVlR6d0RucGUyXzlPUHh4RUEtLTlscUY0XzZtRVlVNUJIZ0Q0OENzVVdkcjVjZm9Ld3pwT3AxMVlQZmc2cy1TSXJtbE9LM2RobXlCR2FoSnROUmZRMndfM04xdFFqWjd5NzA2U21xY0d5X0p4cFdZRXU5c2VLZEFzaXVPc3FtZDBFa2VYMlczUFAwZG40V0NIS2FXYUszbVYyS3dkZTJ0dDc4aVFJV29jS0gxalp3M3RTZXY1c1M1X2pJbHNPU21GTWdKRTNxYld1WVl0OWFmRlBBRThaMGVlUmd1RTJ0T0V5dVVKMw?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 8/12/2026: Quặng sắt giảm sâu khi sản lượng gang chạm đáy 9 tháng",
-  "tomTat": "Giá thép hôm nay 8/12/2026: Quặng sắt giảm sâu khi sản lượng gang chạm đáy 9 tháng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWp3bmRQZDZaLVJtdk5VVnQ5TFBUcnhuWHdSZzdwXzVnWVdPSGJDVEtablVjdWNzdXplWVd3TE5HdkV6Q1ZjOFZDaE5FVTR5cGdJT3plOEg4a09MZ1ZqU1JsekJNZFBXc1NvVXV1c21rSkR5dVYwei1hbTlNS0VyelI5eWdQMUNNNmVac2xmZ2tSWkZsN05BalNoc3J3S09FQzFCZHNfY0FpOEJud3N0Wm43N2QxYzhFekRNYUd3?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TP. HCM miễn giấy phép xây dựng nhà ở riêng lẻ dưới 7 tầng",
-  "tomTat": "TP. HCM miễn giấy phép xây dựng nhà ở riêng lẻ dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Điện tử Luật sư Việt Nam.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXU2LVRiNDJzeU9HSlhEYVM1bXlGTDdNeXVLNUdYTXZnYldVUUljTWFzbkMwRG9UZzN2aHVBWEVTbUlaMzdGN3Nkb3dFTVdIb0YyeTQ3U2tkc1k1Z01DVUszRE94cHBrQk12S2FhcjlWb0d5aXIwX2dNNDQzMlAyTU5xckpKbUhSS1FUZkg5dw?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-17T02:38";
+window.TIN_CAP_NHAT = "2026-12-17T10:30";
