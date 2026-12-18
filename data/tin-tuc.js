@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-18",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nghiên cứu sử dụng tro đáy lò đốt rác thải sinh hoạt làm vật liệu xây dựng công trình",
+  "tomTat": "Nghiên cứu sử dụng tro đáy lò đốt rác thải sinh hoạt làm vật liệu xây dựng công trình. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU0prd3BQcVFabnJuQ2VDWXF5VUhQXzhzQWFtVllCWFlFOWxjekZLaEpPMEJ3N0hUMHpLSzVWQWhwMEEwUDh6Q0lVNUhtSHU2RDNXN1pMNzF3VlZlc1RUaE92UGJfbE55RmZjQlRQZXA4V0ZnTHgyY0pMU0xKdW1sc0FMYWpQTjlJUm9QTFVyQmRLdWQtQmU2VmlwSTFIR0JfZ1FzRTZHaDRCUk81RDN0X3BnNVQwRWl2Y3M4NUF0UWVCWFlqYi1lQzZ2T2U?oc=5"
+ },
+ {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Lũy thép vùng Đông Bắc: Những tháng ngày quên mình để bảo vệ biên cương Hải Ninh",
+  "tomTat": "Lũy thép vùng Đông Bắc: Những tháng ngày quên mình để bảo vệ biên cương Hải Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Hànộimới.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Hànộimới",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpuX215a1BjT2d1MDJ3UWhpR3pyVEotdXRlSGhhQ2o2ZkxVdWN0SjFkNGQ0MW02V1Q2a0FRUnZUT2lOQ3ZfWEk4SkxCcnc1dFd1a2prUTVEanNlUk1VVTB1YktxVVBDRjhNUjhfX2pvRkJURmNPTndPTnJYVV9DbnZFMXI3TWhyZTFPdjN1OWVCYjZJOEdaNHdXX2h2WEtJRFE4ZXdkdkNlMzZPUHNabVJn?oc=5"
+ },
+ {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Luật mới nới thủ tục xây nhà, nhiều gia đình lên kế hoạch sửa nhà ngay sau Tết Đinh Mùi",
+  "tomTat": "Luật mới nới thủ tục xây nhà, nhiều gia đình lên kế hoạch sửa nhà ngay sau Tết Đinh Mùi. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR3hjWS1mZDZWNDh6d0RjYWo5MzVrMk5wODdSRVBLcVVWcTBFeklrWE1iVUZENmxvQ2k1NlJBdDlfdEpVYWNod2R1MUU0b1phMVlkUXUxODdHUlR0RHR5cXpFbmpGZlhPNWZDNnFYa05reFZGVWhWZ2RKcUM3NWhlckNkdHpRaTRDWXUxdkdBSTZXSTJWRUk5RVRONmwyc3l6R3Ryc1lQaUZnak1ZS1E?oc=5"
+ },
+ {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh: Cần hơn 358.000 tỷ đồng phát triển nhà ở giai đoạn 2026 - 2030",
+  "tomTat": "Quảng Ninh: Cần hơn 358.000 tỷ đồng phát triển nhà ở giai đoạn 2026 - 2030. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOE82Y2pxb3JjdWhJNWsxMENUVmpMTFdubTZ4WUI3Q2FxSUNqWWRPMlVfbk1yQUFJQ0pwZDhCdTNQNXliSmkzRklqdDN0M08tSDY3U0steG91LWVwNnhLUVZPVnNycjN0Y2ZnTXpob1U0VDJmc3B4QnBRU29jRkxBN2ZJYWY3d3RFZ2VET29RMXR6VVZCYXdQSW5B?oc=5"
+ },
+ {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Cân đối cung cầu vật liệu xây dựng: [Bài 2] Điều phối, tránh lãng phí tài nguyên",
   "tomTat": "Cân đối cung cầu vật liệu xây dựng: [Bài 2] Điều phối, tránh lãng phí tài nguyên. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nông nghiệp và Môi trường.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
   "nguon": "CafeF",
   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMDZ2Ni02U042WE14MTJtSjJJY1F0elFnQ2FrU0YySzlXSWZBcGM1MW51UjRLNUJnY3FDd0syczVKX1BTX3BrM1RpSE1tN2NfckxtMnRCZElTTW5tbmJIRlpWQkhtT1RlT2V2cVZ1MVFUZjY0Q09ESHpiUmpSb0NiZXZMUVZOZTZhdzRyWXhqUjI0bDJXNkZKejUxbU11MWZMbU1xbVRFOGIyRHFwYmt0WFFDN3NWamVyS1phQzNUMWFsTERpXy1obVpidDVoZnZCdEIxTWdPbU43WFlSTmRhb1VPUmxCVUtfUDdhcU5Ydy1ZUXNfWDZxQW5YVG8?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Kinh nghiệm Nhật Bản: TOD không chỉ xây nhà ga, mà kiến tạo đô thị",
-  "tomTat": "Kinh nghiệm Nhật Bản: TOD không chỉ xây nhà ga, mà kiến tạo đô thị. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRTJZXzM5dnhZd09SV0VBSFJuX2hTRk5kQUU0YlZaY2J0dldrUTZHNmNNUGN3bWxtTUowWDB5VW96cFA3UFl4U3d6dVVJd2pvWmRlaDRqbmhOc3BIY0syb2hSWEhMQk93NXl4QWgzNU1kek52VWstenFoWUItRk02cHZyWTlGTS1OeTM3NDRPMTg?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Bộ Xây dựng phản hồi đề xuất quy hoạch cao tốc nối Quảng Ninh với Vành đai 5 Vùng Thủ đô",
-  "tomTat": "Bộ Xây dựng phản hồi đề xuất quy hoạch cao tốc nối Quảng Ninh với Vành đai 5 Vùng Thủ đô. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Báo Xây dựng",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVRaZ0YybFlxR3VVbmx6QW9RZk5zUXZHakEtQTVMWVViUUR3anV6Y3dNbkp1LWp1UV9yWlU1UWo3aVktdlBaS0VBSUM4STJkYXZXRkNNX2Y3OFhFcWc0a2tla0RmcDZJRmJYSXV1U3ZManRNTmp2WkJSRHdwclFhTUdON2tOaUc5QzBQTjZkZlI3MzYyNllxNW04SkxvSEpMN1FBWmt4ZHNnbEJaV0xBODdSclpnSTl2VVV1VlFjNHRyaUp6eTg2RzBpR25Ydw?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá vật liệu tăng tới 40%, Đèo Cả đối mặt nguy cơ đội vốn tại cao tốc hơn 17.400 tỷ đồng",
-  "tomTat": "Giá vật liệu tăng tới 40%, Đèo Cả đối mặt nguy cơ đội vốn tại cao tốc hơn 17.400 tỷ đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Người Quan Sát",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajV4UGw1c2M0cHRUVENsQXdSSV84UmNCdFNCbXFFSlNKSmFwbi16X3lkMElNRTNocFd6dmU0dmIyWkpzbUtmNE80UW1YS1BqWEF4Zkxpal8wTndGSVZGRnhLaWhEaUNtcWptaU5Sa3JHRjhUVVZmdUxFMExkMWdSU25WSEhaY29GSkx1NkJFbjJ6WXowRWg3V0puQUtJOUl6eHFLWHBtNUxuR3Y0RzZnbG5VTC14X0o1VzFqLTNZSQ?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đốt vòm thép nhịp cầu chính đầu tiên vừa được hợp long, vòm vô cực của siêu cầu vượt sông Hồng 16.200 tỷ đồng nối khu phố cổ với Long Biên do Sun Group triển khai dần lộ diện",
-  "tomTat": "Đốt vòm thép nhịp cầu chính đầu tiên vừa được hợp long, vòm vô cực của siêu cầu vượt sông Hồng 16.200 tỷ đồng nối khu phố cổ với Long Biên do Sun Group triển khai dần lộ diện. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Gia Đình Mới.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Gia Đình Mới",
-  "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbFdnY0tHOUZwZHQtTnNfeGRHekkzaHNDV1c5N2hRN2t2MjF1VmRzU0tacjVyUWpEU3M4dzB5SUp4WjY4Y0l2a2xCOGI2VFl3NFg3NEI3V3dOcFRaQ0FMUnhtbjVhS2o1aE8xazZaOUk3Z0lSVVlMLUQzVUMtUXBtWTd1MXE0VzVyb0RSWHlKT3I4MHFNdHd1ZlJUeFlZVVczMXlCRUVTdVNKT1lVOWo3MXlXcldnRDl3TEZHejBOekdZNGhoZmhUZlNCRTZfQ1lXdk9UYS1nZ2p1Nm9uWWphQVpoODh3ZjlWWGZneVRDZV9IU2pDa29hMUk2cFVIUVBfa21jX0V0cS04dS1oN01PQkhMQW1YMHpFelVyOUhtbDJHX1VEbXF5QXJabzdsc3dU?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-18T09:41";
+window.TIN_CAP_NHAT = "2026-12-18T22:56";
