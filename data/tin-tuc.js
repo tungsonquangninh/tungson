@@ -1,6 +1,24 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Cân đối cung cầu vật liệu xây dựng: [Bài 2] Điều phối, tránh lãng phí tài nguyên",
+  "tomTat": "Cân đối cung cầu vật liệu xây dựng: [Bài 2] Điều phối, tránh lãng phí tài nguyên. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nông nghiệp và Môi trường.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Nông nghiệp và Môi trường",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUgyeWNTWEcwTHVROGpJSE5jaGNGTGgzSlFQUVhXZE9pRTh0aFQ0TVFoQmE0NVNGT0JnZ3FRNGIyZWVYQmF1U2pKc21oWmZJbGI1YWxsM3ptTWtmaHJtcC1qQ1p4eUppTFBaNlp2djR2REVQMndiQllHNlNPSzN3NXByUmduMlhDZ1V5bGtESmgxSnI1dmQyaUpYZ3VMd25iZmRYajFkOWxwcXZTaFEtUEIwLXg5aDlJSVF2cw?oc=5"
+ },
+ {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Đầu tư công tăng tốc: Xây dựng và thép đón sóng, bất động sản \"nghe ngóng\"",
+  "tomTat": "Đầu tư công tăng tốc: Xây dựng và thép đón sóng, bất động sản \"nghe ngóng\". Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Dân Việt",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNlpwY0hYS1QwbG41VjZrbWtKWXZFeHdCTFNLLXZjamxSdkpIdHRiMFBBYjM0dElhbEFFM3hsXzRQQ1ZKeFp6aDRkRUVsX0hObUxZMlc3VW1hSzhDcW5WSTVsSU9fX1hMZGlybTBQNkNYblBVenZBNWJsVTNCamRVQ09RSWRSUFh4SGN4RTl6VkJYd2N2YThEMUtlV25PODhNYUNpN293?oc=5"
+ },
+ {
   "ngay": "2026-12-17",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Lãnh đạo UBND tỉnh kiểm tra dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại xã Cai Kinh",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Gia Đình Mới",
   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbFdnY0tHOUZwZHQtTnNfeGRHekkzaHNDV1c5N2hRN2t2MjF1VmRzU0tacjVyUWpEU3M4dzB5SUp4WjY4Y0l2a2xCOGI2VFl3NFg3NEI3V3dOcFRaQ0FMUnhtbjVhS2o1aE8xazZaOUk3Z0lSVVlMLUQzVUMtUXBtWTd1MXE0VzVyb0RSWHlKT3I4MHFNdHd1ZlJUeFlZVVczMXlCRUVTdVNKT1lVOWo3MXlXcldnRDl3TEZHejBOekdZNGhoZmhUZlNCRTZfQ1lXdk9UYS1nZ2p1Nm9uWWphQVpoODh3ZjlWWGZneVRDZV9IU2pDa29hMUk2cFVIUVBfa21jX0V0cS04dS1oN01PQkhMQW1YMHpFelVyOUhtbDJHX1VEbXF5QXJabzdsc3dU?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Dự án của Công ty An Du có một số công trình xây dựng không đúng quy hoạch: UBND phường Cao Xanh (Quảng Ninh) ra quyết định buộc tháo dỡ",
-  "tomTat": "Dự án của Công ty An Du có một số công trình xây dựng không đúng quy hoạch: UBND phường Cao Xanh (Quảng Ninh) ra quyết định buộc tháo dỡ. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Pháp Luật Việt Nam.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Báo Pháp Luật Việt Nam",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNW9od1pmOHBfRk9qZ2ZiVFVmQnJyNGNtcUtXQ0wzcUcyaHdyOTVROHFWS0pZVGdnY1Rpa1pUS29kWkVpQ3A1RXdZaDBSbFp4WW1TUEtYNVdqcldIb0NJZ29IWFR1TGwwSWFuVXpZeG1JZFVabEp1Sm11cDJCQlZ4czdjaVBEdG9VUXRxMXBmZzBQcUUxWnBWOG9SM3hBUloteHlPTGxXdlZya2tpbGhIUTdEWXBwZFlhMXJRTjJaT2RFQTdFbkdfa1JJQl8wU2M3MWExcHg0TVYzMi04XzIwd0x0X3QxR0tmeXE1Y0FGYURwa2c?oc=5"
- },
- {
-  "ngay": "2026-12-08",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "Ngành gỗ và nội thất sẵn sàng đón đầu xu hướng thị trường",
-  "tomTat": "Ngành gỗ và nội thất sẵn sàng đón đầu xu hướng thị trường. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ شبكة تواصل الإخبارية.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "شبكة تواصل الإخبارية",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnMDFyTGFBVzNxQ1RCanZCMDJVYjI3NmVhVTQwX19IR0JheXh5dTR4VmZWRG5OOGZucEhrNC1OVWNkTmVaX2pQeGRGbndPQ1VpLXJ3?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-17T23:03";
+window.TIN_CAP_NHAT = "2026-12-18T09:41";
