@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-19",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "QCVN 16:2026/BXD về sản phẩm, hàng hóa vật liệu xây dựng",
+  "tomTat": "QCVN 16:2026/BXD về sản phẩm, hàng hóa vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietQ.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VietQ.vn",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmQ0NGR4S3pRa3VuVWp1VjdLT2QwaFZSSldFM002UEg5ZWVhbGEyUzFwYlVUdFJMTVdmNEgxb0dSRm4tM1ZvOUxTTER1N1RCTmFtUmZ6VzYtVi1OWHN3bkhTT3hHeWJwRVRJVzdES21yak9zUTFwR1ZDckh1R3U1Q2NESXdCY0xhTW9n?oc=5"
+ },
+ {
+  "ngay": "2026-12-19",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 19/12: Quặng sắt hướng tới tuần giảm thứ hai liên tiếp",
+  "tomTat": "Giá thép hôm nay 19/12: Quặng sắt hướng tới tuần giảm thứ hai liên tiếp. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "VietnamBiz",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXZMMldGcU5fVWo2OUxkNGF0M1hNY1czZl9yc3dRVUlmdTZhWjRMMmJpc01wRkRWWExqWWhQZlMtYlpkZnhzbW5RRjlrSGJ3T0FsVEJCVHhwVzZ2Zzdud3lHY2lpejlCQmRNX2NkV2xaX2VNLUl6UmY5T3lJOWlLWUxDbnEwNXVFaERaRE9CdlBJSXlGMDFITjU1SThtU01PM2IzQjRJSmRpVWlHYTNmT05R?oc=5"
+ },
+ {
+  "ngay": "2026-12-19",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "4 xu hướng cây cảnh nội thất được dự đoán lên ngôi năm 2027",
+  "tomTat": "4 xu hướng cây cảnh nội thất được dự đoán lên ngôi năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ vtcnews.vn.",
+  "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
+  "nguon": "vtcnews.vn",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2ZRY1NCNnhYdWxja2xxOHZFaTcwRjdCenUwXzctcmhHY3lJTndmTExiVjZvMDlFUXdGWmV2SWFUdndtcDVRbnE0VDZ5Xy03Zy1HR2JUbzlNWWR5M3liY0JYOEM5N3l4ZEhEM0Q5T3FsNnBoSWFVaEZWOXByVmhWczY4blVyUkt4bkpJdTRYcWI3ejdoT3NrUQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-18",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Bộ Xây dựng phản hồi kiến nghị về chính sách nhà ở xã hội của cử tri Quảng Ninh",
+  "tomTat": "Bộ Xây dựng phản hồi kiến nghị về chính sách nhà ở xã hội của cử tri Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzZySGlyRldZRHY3T3VzS0x5TUVEVllMVVc0WV9GUG5UTkZqdk9ZLXltNWRkeUc3WUp1ektuSW5XVVdfS1EyV2JjOUo0WlRlS01CNkpYelBwUGJkUmFHdGJjMnpaZG9jVElIcTUtRGJpN25ESGJqdHYwM2dmZHZiSVhRcmpic2M3QS01ZjBkYTdqcVhHT01Xb1lmazh4REJPRUFoUw?oc=5"
+ },
+ {
   "ngay": "2026-12-18",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Nghiên cứu sử dụng tro đáy lò đốt rác thải sinh hoạt làm vật liệu xây dựng công trình",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Gia Đình Mới",
   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTExb0xkU3R2VlNKZzJYZUVWSE5iTUFlYS1Xcy11cjdVWjZFY3R1eC1OWkc3R3k3MkszajhvenJPQU85NGNHd0ExQXpzUHpvYl9WWDh3T2txYml4UDhfOVZpa2UyY2FRQlVNYUhWNzlmT0JEYm1HVi1WN09sdDBfM05STTZqcE5Id01vb19EeU8wenN0WlVwa0syODZyUVFCbXJHT0xydV9RV0d4SGhHbVlKSTBjY21FT1dJX0VaVnpPSERBTHM4SlRxNlFLVHRDdDdaMjl0T0VYN25iLW0td1BhYU0xS0JJRXFLVlRXUzdTeDhL?oc=5"
- },
- {
-  "ngay": "2026-12-10",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Cụ thể quy định về việc miễn giấy phép xây dựng nhà ở TP.HCM",
-  "tomTat": "Cụ thể quy định về việc miễn giấy phép xây dựng nhà ở TP.HCM. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "VOV.VN",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdG9ZblFFUWF2RlJpN1RLbkxWeDdiUWpORTI5eGc5bFB6SnFBY1VWc0Y5V1hVU095MHdnLV9yYkxvQ25KSmNCTXY2dURXVFphTmxmaVVYODB3REpiSVRJcGhvdC1NdHFFRWMzZW8ybi1TRUthbk03al9mSnVwMHhSOWZNWGJvQ2lxR2laRWtIYVJIek94Um02NXBjUU9nVjQ?oc=5"
- },
- {
-  "ngay": "2026-12-10",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Gỡ khó nguồn vật liệu cho các dự án đầu tư công",
-  "tomTat": "Gỡ khó nguồn vật liệu cho các dự án đầu tư công. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Quảng Ninh.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Quảng Ninh",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzdpdlp0czRyYjM4YjZ1aVdwRU1HX1dub1k5LUhWcldrLTYzNy1GZ3M4WnoybHZEWEZkeERTNllacHV0WHpIZTZXLTI0Y2ZkQm1PRkI4X0RsWS1NV1JyM29ST0hTUGUtMUxvcG1EQ19waFdoZlpDdkJ3LU03T1FXTHgzVDlka2Z4VXlfdGtTRl9pQQ?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 9/12: Thị trường quặng sắt mất đà tăng trước tín hiệu từ Trung Quốc",
-  "tomTat": "Giá thép hôm nay 9/12: Thị trường quặng sắt mất đà tăng trước tín hiệu từ Trung Quốc. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVdNaWN5bnJZOU05M19PTlJVQjBRdlhtVU5uSHREcWltNi13bGFNZktSdVBKUDdNQVJaZmNxeE9NYlppSXIwZnQxRlJsbzVRRTJQMGJrUlI5S0JIOWJQMWV1b0dmZHRhMHAwTkNYWDNHOERpWEVKVzdGZ2lWbnhDaEFkYmNuMHdlTDlXVEVoOEQwbnBmRnA3ZHlHeFJJamtsZERtNC01WTdJTEZaVnk1UDNJXzA0eS0wM0JWTm9zcFZNTW1YMkJTbDB3?oc=5"
- },
- {
-  "ngay": "2026-12-09",
-  "chuyenMuc": "thi-truong-son",
-  "tieuDe": "Phát minh vật liệu mới làm rung chuyển ngành xây dựng: tạo loại sơn phản xạ 97% ánh nắng, thu gần 400 ml nước từ không khí mỗi ngày",
-  "tomTat": "Phát minh vật liệu mới làm rung chuyển ngành xây dựng: tạo loại sơn phản xạ 97% ánh nắng, thu gần 400 ml nước từ không khí mỗi ngày. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeF.",
-  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
-  "nguon": "CafeF",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMDZ2Ni02U042WE14MTJtSjJJY1F0elFnQ2FrU0YySzlXSWZBcGM1MW51UjRLNUJnY3FDd0syczVKX1BTX3BrM1RpSE1tN2NfckxtMnRCZElTTW5tbmJIRlpWQkhtT1RlT2V2cVZ1MVFUZjY0Q09ESHpiUmpSb0NiZXZMUVZOZTZhdzRyWXhqUjI0bDJXNkZKejUxbU11MWZMbU1xbVRFOGIyRHFwYmt0WFFDN3NWamVyS1phQzNUMWFsTERpXy1obVpidDVoZnZCdEIxTWdPbU43WFlSTmRhb1VPUmxCVUtfUDdhcU5Ydy1ZUXNfWDZxQW5YVG8?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-18T22:56";
+window.TIN_CAP_NHAT = "2026-12-19T09:37";
