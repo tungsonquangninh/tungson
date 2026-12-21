@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-21",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Chủ động nguồn cát xây dựng, tạo dư địa phát triển hạ tầng Đồng bằng sông Cửu Long",
+  "tomTat": "Chủ động nguồn cát xây dựng, tạo dư địa phát triển hạ tầng Đồng bằng sông Cửu Long. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1NzRVBvVElVN3J4OTRmaDVpX095bkxpWmc3ZWxWM0RJc1NnY1d3cTdzTUlBVDVfZG4zamFqaEVaN2J2RXQtMmVmZHE4XzFFeEFwWkxWcnZ3YWpvWU5RN2t0RFhOd2NUZzJ3c3Buekk2Sk5KWTJrdEE5QlZoTTg5YnNHc3paeDJYX0RoVGN6bEVLaVhuWXMydWQzQVdXYUVmSHlEOWRGbw?oc=5"
+ },
+ {
+  "ngay": "2026-12-21",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Sân vận động 60.000 chỗ ngồi, lớn gấp 1,5 lần sân Mỹ Đình do Vingroup xây dựng, đang lắp màng xuyên sáng ETFE trên mái vòm thép khổng lồ nặng 8.600 tấn có thể đóng mở trong 20 phút",
+  "tomTat": "Sân vận động 60.000 chỗ ngồi, lớn gấp 1,5 lần sân Mỹ Đình do Vingroup xây dựng, đang lắp màng xuyên sáng ETFE trên mái vòm thép khổng lồ nặng 8.600 tấn có thể đóng mở trong 20 phút. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlFDZEhrUElCbzgzTjRtMzlhZXd3Z3d6bE1LZjZuSzVGV2pQUVpHcnJEbFBVVm9VME01LXhwRl9NUUZmM0ozQVNOZzNEb1JHSTlneV90UlByQ1FEYlR0dHZxdnZfYjR6cHd1dzd6RFZLTGtmT3JzV0FxR1lUbVVKTmlqcExxZ2FyZmlXa056cmczSFRtMjNJaUNfU29ERXRBc3MyRnNB?oc=5"
+ },
+ {
+  "ngay": "2026-12-21",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Nhà cũ, nội thất cũ bất ngờ thành xu hướng thuê nhà năm 2027: Hội ở thuê giờ chỉ cần một thứ!",
+  "tomTat": "Nhà cũ, nội thất cũ bất ngờ thành xu hướng thuê nhà năm 2027: Hội ở thuê giờ chỉ cần một thứ!. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Kenh14.vn.",
+  "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
+  "nguon": "Kenh14.vn",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHpqYzFjMTN4bEo5bEVVbTBzRllGdjd3UU82bDk2T3VyQ2FqZ2ctQXd2Vk5MS2RzZFAwRXFrdXVmV19la25OYzRqZ2pwSF8wVUdldHRBMjZJTldBSkJMZVpjMWJmMVpnMGl5TFQ0eThJMHl6YV9LVzR1LTVobkE3X2RTOWhEa1R3aTI2NmpWQmF0ajN0TDh2a0MycmhsSzQtek5hLWowTWI3SXVqWFhxX2xMNUZPbEFSQmQ1UkQ4TlRUNXhwbXRHZTNwTQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-21",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh huy động nguồn lực lớn để phát triển nhà ở giai đoạn 2026–2030",
+  "tomTat": "Quảng Ninh huy động nguồn lực lớn để phát triển nhà ở giai đoạn 2026–2030. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnEconomy.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "VnEconomy",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQS0wQWw0RW5ZcXpsQkZsTS1WYzd4aDZ3bVVzUXJ3WnN6MDlDT0hRaUl1SkhGcnVIR0s3Z1RybFBBVUxIUlR6UUprQlZZUUxDRnJabXJuNU9aYjY2RHZZR19OcW5KNk1sS1FUWTNYV3duQ2pKM1RuaVNQR3Bla3ZRVHZyUWNNc3BYWUUwN0w3Y2JvUERIRWJrbUNKVnlmQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-21",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Huế mở rộng nguồn khai thác vật liệu xây dựng",
   "tomTat": "Huế mở rộng nguồn khai thác vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Nhadautu.vn.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWU9KbjMwN2pBOGEwUndHRzkwZWszbEdpZ3Z6di1ZNkJmckNKWXZZVjY1ZHJoampmbzNILTh0OENFOVpZRVNYbm9URUpRSEZMZENNVEVuZlh3dGxiV0FYYTdjUU5SZkl2OTBPOFFzVFFWWHFQTE05Q3BTalEwMlhUeDhfVG5VaWJNTld4NC1zTGhtU1MzSmMzbklrZFhWWEtlQy1UWQ?oc=5"
- },
- {
-  "ngay": "2026-12-13",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Hòa Phát (HPG) không chỉ làm thép xây dựng, chuẩn bị lấn sân sâu hơn vào mảng thép đặc biệt",
-  "tomTat": "Hòa Phát (HPG) không chỉ làm thép xây dựng, chuẩn bị lấn sân sâu hơn vào mảng thép đặc biệt. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Người Quan Sát",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUW5sT0NES2ROdjBJbGQxQldiUVN6cnRuMS1JYm50SWM3QzJjbmQ1WWNianNsTVNFdjhNWkZPdFI2cUlHdkNZajVBY1lBWkNKQU9jcjVNam9uTnVxVURULWdRRThVck1JUkNXdDZpTXpJNTlqczVDUllxU19peEQ0anhjX3daWWc3ZjJVS1hPQjU4Qmlja3dDczVxQ2Y5WFVaSHB0c2UwWC1Kd0tSV09MYktXZE11SHJDeUNSajJEd3JBdw?oc=5"
- },
- {
-  "ngay": "2026-12-13",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Bỏ quy định người nước ngoài được sở hữu nhà ở riêng lẻ từ 1.7.2027",
-  "tomTat": "Bỏ quy định người nước ngoài được sở hữu nhà ở riêng lẻ từ 1.7.2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Laodong.vn",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTBITWdVV1BHckRoQng1WWN3c2YxNEd5bFd2c29xT2lRLXU3cXZPTWp2dEFndTBlRVYtRncxbWhqaU5Ec3RQbTFXNEdyaWhWeEtNZlpGNzJLWVltT3FtaHRCQl9kbUx2MUZZRlJFeS1IZXJ2WU1LZ3hQTzA1QnFQTzlGNEhkc2xyeTZrc3c3S0JmdkpLSGZBS3k0UW4yNnYzOWMzc0F2V0tMQWNTZlE?oc=5"
- },
- {
-  "ngay": "2026-12-12",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 12/12: Quặng sắt chạm đáy hơn 4 năm",
-  "tomTat": "Giá thép hôm nay 12/12: Quặng sắt chạm đáy hơn 4 năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VietnamBiz",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnhaZ050VmNwTXVidUppaTZHX2lfVjRicTB4dnpJX2ZnWFRPeFFzLTl3Y0FXa0taS21WQ205WEhST3hNcmIyMmdmSXI3NmVYQXJ1N2h6b1JSQ3drTGUyQnZKTW53NFdjekY1cnd6YXN0SmtZZzJfNDFiU2dNaHUySFNmMGpfMFdoWGhUU05JNGVKVWRrMjJXWFNR?oc=5"
- },
- {
-  "ngay": "2026-12-12",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Bộ trưởng Bộ Công Thương được giao quyết định điều chỉnh phương án điều phối vật liệu xây dựng giữa các tỉnh, thành",
-  "tomTat": "Bộ trưởng Bộ Công Thương được giao quyết định điều chỉnh phương án điều phối vật liệu xây dựng giữa các tỉnh, thành. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Công Thương.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Công Thương",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDhRbWR4WUo5TWZlOVNrVzBsV1pQX2Uyb1oyUGJZNUtQajlMcGVuRkdWV2RwcHZPRmZXZldRYUtzczhTM1hZOFFDck9HU3Z0Zjh2VXFmQW1XaHg4ODZfZEVWY0ZPMHZENDVXT0RZZ1lVdGdpUEdoQU53R0RyNGxQTjJvVkhHeUZULXRaRXhDX21zbzJkWUtoNUpmcmpMWFNMcEJmZkNUQTJJR1ZUc3hLTC1JRWY3d0Q2ZHVqc2tqYV9FT3FLM0Zqby1LU3dYSWUyUnRBWXVoU2FWX29lVXZxZElJLVNjOEFaWlE?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-21T09:37";
+window.TIN_CAP_NHAT = "2026-12-22T02:26";
