@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-22",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Đấu giá nhiều mỏ khoáng sản, hạn chế thiếu hụt vật liệu xây dựng tại Lâm Đồng",
+  "tomTat": "Đấu giá nhiều mỏ khoáng sản, hạn chế thiếu hụt vật liệu xây dựng tại Lâm Đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tin tức và Dân tộc - TTXVN.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Tin tức và Dân tộc - TTXVN",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2RsMWluN2otYk1YSkpoMVBWN0dsQU9IVHdONjZHQUs1T0JoeFlJQzB0b1R0M3NzRk9EWXpnd25idmZ3eFBSUjIxYUNsc0VxVG1Ob2ZFWVk0ZmpZVm5nNmZySTdXOWxmYXZKaXJ1cmFyeUp3XzU2Tlg2ai1TdGI5WFBMTnlWQW9lM1FjMlVtT21wZUs0d045MzQ3dGJOOWo4c3h2YzVFcTJySXVIUHA5XzFaLXE?oc=5"
+ },
+ {
+  "ngay": "2026-12-22",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Đại gia thép Nhật Bản rút vốn khỏi Formosa Hà Tĩnh sau hơn 11 năm đầu tư",
+  "tomTat": "Đại gia thép Nhật Bản rút vốn khỏi Formosa Hà Tĩnh sau hơn 11 năm đầu tư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRNT1g0V3dBd0s5TWRNbWFlUk5seHI2QWhheVBWYmQxZGFjWmRHcEpXWnl6TE5pX0tSb3NvUUY3TDdfYzBZcFRWRzJ6N0taandLMzB1TEVPZXNQTmwwUnJQVVRkWnlWZUNFUWdTRzBURVFOeWZrYlFFUHFNSjRSN0hrQUhwMjZSM3pOX3pVbDdiREdteGlxZ1VsLTBBVk53UG1vRE8yMlpwcnpQVVFJVHNEeHh3Wnho?oc=5"
+ },
+ {
+  "ngay": "2026-12-22",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh dự kiến dành hơn 25.000 tỷ đồng phát triển nhà ở xã hội",
+  "tomTat": "Quảng Ninh dự kiến dành hơn 25.000 tỷ đồng phát triển nhà ở xã hội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Pháp Luật Việt Nam.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Báo Pháp Luật Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzRIelJzTXQ3YzhLRmxVcnVzSlh5RXByWDhpTldaLUw3Q0pEMzdpMnhJb3l0NGN6N0wzUnk0ZUtLYWRYV0tvb3R3dEppOEVhZnJPZllZTWNBTkNNenhOVTBxSkNka3F2bGZQZ2RKYnFxZ0NvUmszdWlNNUJWZVplcGtLS0llZUQ5UnhHVndxLWZPc0l3dTNFR0ZIUFRXZW9KclI3b2Vjaw?oc=5"
+ },
+ {
+  "ngay": "2026-12-22",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Đà Nẵng: Đẩy mạnh kinh tế tuần hoàn, số hóa toàn diện chuỗi cung ứng vật liệu xây dựng",
   "tomTat": "Đà Nẵng: Đẩy mạnh kinh tế tuần hoàn, số hóa toàn diện chuỗi cung ứng vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -26,6 +53,15 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "Người Quan Sát",
   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTm0wRTJsTllISnlFY1pNbGU0S3YySm9tNDJqUDZha2FoeFRFSkxKZEkxUHVqX1J3QVBaUHI0YUFlVlplSGZ0SzI4M2Vra0pRZll5VTJIakZjeHRteHZSRUs5WllNMS12aGs3UThWV2Vmc2QxbnEzYUNGUHV1cEFxZXp5TzZIWUZGUDloUGkyWnd5UzhfR284eklJSlZ1SXBIQkhpSkdYVW5zTDhZdjdEUU1hcHFZUUd5WnZUeGpKd2hNUGYyZGFuZzY2VHNJcnZiOEk1eHk5bUplbG9GelRmOTlUWjJ6RDVGeTFyVC1HQ0ZnZnp6R3NFSmxtVQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-21",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Nghịch lý ở Bắc Ninh: Người dân có sổ đỏ nhưng không thể xây nhà",
+  "tomTat": "Nghịch lý ở Bắc Ninh: Người dân có sổ đỏ nhưng không thể xây nhà. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "VOV.VN",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVVJN3lYMHR2UFlPbTUxZ3dGMTBqV2ZRUTVFMWR3bG51UWVaOUlrRGJOX3VlX3BqOVVIaTJkYWZ4MW5uaUZCNm1IXzF4dmF1SW1lSVh2VVB5SDVXclIzckNKdzhEUjJaZV9YclFhRy02QXZ1Y3hNbXVHYXdmNm1BT0p2WGQ4WjBvWVd2ZUNJSzNTQU9hS25pT3ZaMlN1X3FtZDNj0gGoAUFVX3lxTE5HNGV1dzNZek1PU040NUtoRXF5elZRSzZRYk93ZGZfelZRZk9hWjJpWll5S1R4akJabUFneWdGTHY3Q2Z5SUMyWTI4NjRhNzRMSzd6dEJzRWU3NU0tVDViNG1ReGp3S2loQlk0RDhYMXZHZjhtVGdhbEgzTEFFZjNidGM1SFVpci1USGl6aF85d3gzVkhMSGhGUlFYSzNWVmFMcXVCODFEWg?oc=5"
  },
  {
   "ngay": "2026-12-21",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Báo Tri thức và Cuộc sống",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFpXbmROVlpGQkh4a3JWMlhxXzlEaHNPNHoyU1g2VVpvYWxyWDR0em1fbVNzanpmR3dVZF83dGpZcG1IaVFGdnhXdHBFaTkzZjFFQlhNWXdJSG5qOTh4YVJlMTFud3E0YzZsWTJtMFZjSURKY0pnNHYxeXk5NENubllNNnNlYjJqbU5QNThNT0trVmtwMWdnRXAzaS01eDJEZ1E?oc=5"
- },
- {
-  "ngay": "2026-12-14",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Nhà máy Cán thép Lưu Xá: Đổi mới sáng tạo để nâng tầm giá trị sản phẩm",
-  "tomTat": "Nhà máy Cán thép Lưu Xá: Đổi mới sáng tạo để nâng tầm giá trị sản phẩm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Công Thương.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp chí Công Thương",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkNSNUdidmJfanJtRVJxRGFDclhxWHlXYTlfS2JkUHI1dGM0UWJNWkJKNE1oZ19kV2E5QzBub0RUZGpVZUJqTUoxVUhKTXNfMEVDVFJIa3V5Z2l6X0stTlV2Y2tTaGsxLXhZbEdfOWhNaXpkQmdTaFZ3OXI4dDZJQzRRekNQY21oQTdDMWEtR0JIRlg0OXRycEJFX2l0VmIzUTBhRldZQ2lSU2pnRlE?oc=5"
- },
- {
-  "ngay": "2026-12-14",
-  "chuyenMuc": "thi-truong-son",
-  "tieuDe": "Thợ ốp lát, sơn bả nhận 33 triệu đồng/tháng, trả dứt nợ, sửa nhà đón Tết",
-  "tomTat": "Thợ ốp lát, sơn bả nhận 33 triệu đồng/tháng, trả dứt nợ, sửa nhà đón Tết. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân trí.",
-  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
-  "nguon": "Báo Dân trí",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRU5YVThSV0U5VGNUZ3o2OXZEdzhfZTh0NnR5SmpXS1VtaHowb3drSld3UzlZaHREVDBOT3VUbkt6OEl1OUpjcFdjTVJXOTNfTXFoVTJwSFdHLWRhYVFCcV9Peml0ZU1vRmx2UE1JTXkxWGNFMG1aNVNaM2JQNUszRW9DTm5rN3RuYlBhX3pwRFVfOXZOLTAteFpoa2ItYmY0TzlDY1J3YjRGVHRMTUtPNndsY2R3VVRDdC1NWTY4aUhQb00?oc=5"
- },
- {
-  "ngay": "2026-12-14",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Nghị quyết 17/NQ-HĐND Quảng Ninh 2026 hủy bỏ danh mục công trình, dự án thu hồi đất",
-  "tomTat": "Nghị quyết 17/NQ-HĐND Quảng Ninh 2026 hủy bỏ danh mục công trình, dự án thu hồi đất. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ LuatVietnam.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "LuatVietnam",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUFU5Q043TmUyd0RXeDBFR0Y4azk3WHFmV09UMlcyYS0tZ3J0bi1ZUlMyYmNJNFBWaFZDZmhCR1RBakxQZ2QxOHhERnF0S3VOVmpFWThrZUtsSnEyb09sVjJIN2pHbFhONFBQZUtUTFZzRXByYnNDNFRkYlg1MmJXcVFBcVhWQWMwVG9ENFIzZG9VWUU0bDhYZm0wVDlzQlVLUWpzWlZkbWRHS2dvOHdaNjBRazkzX0l2MGwxYlRHSkt4Q3BseGNn?oc=5"
- },
- {
-  "ngay": "2026-12-14",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027",
-  "tomTat": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VietnamBiz",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUp3V3R2cHd4eTZPWlFNX3djQVVwX2ZxTjUwYmt2OFgxWTdoMXdjRDRPaC0yNkZ1bUZ3MTdPLWhqVGZqVUtGVnowXzNsRkVNWGVmRHJPZ0UzRHNlZ1Zac1N2eWUyV0ZtMmJLMHdkUVlCQzF6VEpFU3JoR1RxQWt5M1VOWW5ZSjhUMGRvaGNVY2RVSUh6X1h5d1RsSWw1T3gtYndTTm5ZLTFRN29oRFpzTnBRRk9DbEZSWmF5X2pYOA?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-22T11:10";
+window.TIN_CAP_NHAT = "2026-12-23T00:14";
