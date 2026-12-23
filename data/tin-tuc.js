@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-23",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Hôm nay xét xử cựu phó chủ tịch tỉnh Lào Cai và nhiều cựu lãnh đạo ngành thép",
+  "tomTat": "Hôm nay xét xử cựu phó chủ tịch tỉnh Lào Cai và nhiều cựu lãnh đạo ngành thép. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Báo Tuổi Trẻ",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVXNZbGo1c1BsNEwyQmZoWV9HTWd1QWdndTQ4cVZrTVF4eUw2dExrek5IZjRZaTRCbEtuTjc4a3F6TjBYQkVwOThBNXpDYVBVbmhzaXVVeUstSHNtei1UTG5VNV9JTnhXZlJOMDlJOXpmNnozWkFlUDY2UXVDSlR6aVNvb0hPZ2RwTlJGMWZxUkp0TURCS2FDMzlCdEh6ejZETlpwWV9zenlxTTduNmxBN05mSkdxQ0N0bFd3?oc=5"
+ },
+ {
+  "ngay": "2026-12-23",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh vượt 9,1% chỉ tiêu phát triển nhà ở xã hội năm 2026",
+  "tomTat": "Quảng Ninh vượt 9,1% chỉ tiêu phát triển nhà ở xã hội năm 2026. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEVoU1E4NkwzaVRTRG1NTXJERHZDdjFFV1E1UFdnSVNXV2tMSXdvbWtxRTB5UlNQd0N4T1JOTkFqZEk2bkJIMnlna2RFTGNXTDRNT2VNSEdCcHNTa1FiVFBzVUxVNjNGeVNmYmNQaDJWSnBKSG5nZXh6MWNQR25ZM002STFyRW41YzdybFpTb2RxN3FDWFNrZENJdl9uLUc5ajhrNjVwVQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-22",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Hậu kiểm phòng cháy, chữa cháy: Phải thống nhất kiểm tra vật liệu hoàn thiện công trình",
+  "tomTat": "Hậu kiểm phòng cháy, chữa cháy: Phải thống nhất kiểm tra vật liệu hoàn thiện công trình. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVJ5Umc1UVMtbWtrc3lTbW9IWElYMV9fSDJXTnJmMkF6VnpHSEpDcW1nbzQ4TXBVYmlLMGFuTVRXV0FteTdULW5ia2pISklPVUFFZFp4UTVDd1F3blFnRld2djI3Wm9SRU4tZDlVcF9ZRlF0UGFkNUtsTEJ4Z3FKWnVXUmpoMlMyU3BRYjRrenlhbWZfTlk5VUhfOG1XMWkzT09FbnQtS09vN2h4?oc=5"
+ },
+ {
   "ngay": "2026-12-22",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Đấu giá nhiều mỏ khoáng sản, hạn chế thiếu hụt vật liệu xây dựng tại Lâm Đồng",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Báo Hà Tĩnh",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTNzVFdvci1odnVOcXFiTkNoeWFGb2JmRFFLZFBmM05fS3pIaUZIYUZCYmwwdGdLZ3V5UWFRc2VYZ2prZi02N0w3U3pJRkszZEM5N0FvdHJQZmhnWUdBbVI4RFV0ZWkyRFFtS19SQ2JqM1VDX1A2b3F2X1QxcTdpX21rd0JQMm84ZG5MWlNYTzN2ZnQ4bDc4bFVqYTN3WFdXb2N4RENoOFlVMG8?oc=5"
- },
- {
-  "ngay": "2026-12-15",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 15/12/2026: Quặng sắt lập đáy mới vì nhu cầu yếu",
-  "tomTat": "Giá thép hôm nay 15/12/2026: Quặng sắt lập đáy mới vì nhu cầu yếu. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDVqT2hoV0lTOTRaeG5uV215MDRrdi01bjU2anBnQW8yVXdndGVueTByWDlnYTNmeV9ETlhESXpVMFVNZ2V5anNRWEVFajYxa2hqWWhXR0p5M1lLNENXeHhfcy0yMy05S1NSWjB2NXIwZ3M5QVRBT3ZxOVU5RTl3Rjl2UmphWG1ZYVN2T1pVUmpTazZSc1FaUDU2RkZkZFZsck1qT3llVQ?oc=5"
- },
- {
-  "ngay": "2026-12-14",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Một tập đoàn Mỹ \"rót\" hơn 2.000 tỷ đồng xây dựng nhà máy ở Đồng Nai, đăng ký sản xuất hơn 88 triệu sản phẩm mỗi năm, gồm linh kiện cho iPad và Mac",
-  "tomTat": "Một tập đoàn Mỹ \"rót\" hơn 2.000 tỷ đồng xây dựng nhà máy ở Đồng Nai, đăng ký sản xuất hơn 88 triệu sản phẩm mỗi năm, gồm linh kiện cho iPad và Mac. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeF.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "CafeF",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY2JPQjZ0aDZNQjczSzBMbjE0ZXdwRDVCLU1vZ1BmWWZGLVBCdHdyM3JxMnVxRWo0Wl9FQ2pVTGowMlNEeWg3WjJCMExNS3VKUXdXNVptQlRldlBTYUh2LWN3eGhhekMwRnR6ODlBeFlTWjNuaUZPYWNqWlJuNGVoS1I3TVd4LTNoN1dDOGZSN2hYbTBvcEk3djZocUlqc0lKaV9NVkJQWGxILXVsZmFJNzVNNjRTaWZ2MVlEWUlBRzBVRWFYcGU4LVJvTTVWZFdCVERQa2E5cXJnTklnYkdCSjdkRXVobnl5SlJvRkh4UC1COFo1YnFMR1hvamV5Rm52VXlXUWhwcGJaYUo5OFE?oc=5"
- },
- {
-  "ngay": "2026-12-14",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Cần sớm xây “thư viện” vật liệu xanh để giảm phát thải carbon",
-  "tomTat": "Cần sớm xây “thư viện” vật liệu xanh để giảm phát thải carbon. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Tri thức và Cuộc sống",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFpXbmROVlpGQkh4a3JWMlhxXzlEaHNPNHoyU1g2VVpvYWxyWDR0em1fbVNzanpmR3dVZF83dGpZcG1IaVFGdnhXdHBFaTkzZjFFQlhNWXdJSG5qOTh4YVJlMTFud3E0YzZsWTJtMFZjSURKY0pnNHYxeXk5NENubllNNnNlYjJqbU5QNThNT0trVmtwMWdnRXAzaS01eDJEZ1E?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-23T00:14";
+window.TIN_CAP_NHAT = "2026-12-23T10:37";
