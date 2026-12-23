@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-23",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhiều doanh nghiệp tăng giá bán xi măng từ đầu năm 2027",
+  "tomTat": "Nhiều doanh nghiệp tăng giá bán xi măng từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkttdXVGU1J2MjNJMXRrTUlGc2lQQVJYRnVVbDdacGFZTFk4WTE2SnFfU1RGVm8tWWE1Y190OUlaTnlBY3hGdVpvT0tDc09uUVc5el9pbHRPMUFUR29mT0d1LTVobGljWlVaYjZoTmxXaTh0V0lEQjBoVFVoUjNod2FFazlVSDNGRVFCd2NwcE50SWpOTjFzek9zT1hxcjdUbWc?oc=5"
+ },
+ {
+  "ngay": "2026-12-23",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật",
+  "tomTat": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU03ZkczSHNaRWdQek16OThhYXZhS1B6V0FsVk5ZOC0zV2dvRFJGMzlsTDBCRFdPd0huc1FqRzdPbldJOGVsUVVSSExNTXB4bnhLQU1PZ0hoVzdESU5QSVlpVlNVeEZLUXZrN0JnRUZZRm5xVUc1aXpPc0I5dExOelhZZ0Jtb1VSckFFQlhPeENOUzJ2RnBQLWs5bXBzRUptRmdMLURYblQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-23",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Đà Nẵng: Quy định quy mô, chiều cao công trình được cấp giấy phép xây dựng có thời hạn",
+  "tomTat": "Đà Nẵng: Quy định quy mô, chiều cao công trình được cấp giấy phép xây dựng có thời hạn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Điện tử Luật sư Việt Nam.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTI0TFFLMDY1N1RvQlJJS3JmdGNyMU8zeWE3NVZfUzVXYmRWVERNT05VY18xZVZER0gzOURFQVNUck8teUZNamxKaFVMM3dXZFBQTFV0aEJTa1pqMWxJakxHUjh5cHp3M2o1Z2NzRTIzM19BYjNOQVByRjItemhzOHAxYUxvUXVJZW1NdElGTWRkcXBJelhiNTc5SFV4WHVIYUtSRlJBQmRfUmNZMWxtTkV5WQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-23",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Hôm nay xét xử cựu phó chủ tịch tỉnh Lào Cai và nhiều cựu lãnh đạo ngành thép",
   "tomTat": "Hôm nay xét xử cựu phó chủ tịch tỉnh Lào Cai và nhiều cựu lãnh đạo ngành thép. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "VnEconomy",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTR0a3NsTkFwSW9LV1FiRC1fbmhuaFcxa1pnOXBtcG1yNjN6cUowWjJTZnQyaEd6a1NDaTctSmJiRkF5SmVTamVNWUE1OFpsSFZHRUMyYW9TUnBuOW5ZenFDYTBORFoyX2g2dXc3cEJITEc4a09RQUpfcjQxc0s0a0NQZkFuNDA?oc=5"
- },
- {
-  "ngay": "2026-12-15",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá kim loại hôm nay 15/12: Vàng, bạc đồng loạt giảm, thép biến động trái chiều",
-  "tomTat": "Giá kim loại hôm nay 15/12: Vàng, bạc đồng loạt giảm, thép biến động trái chiều. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Thương trường",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYjFXbm1PWTZDbmlVN1NnNjQ1eHZteEM2MFJkLWtuUmxIUFIwMld6NDRKUWpSYXgyUlNSRGx6dW10SXZkcndJMzBFS1BkSFVzbGgxU1Qtc1Q1U1NaRjcxOWpWRHVrSi1XMks1amZ4TmV3LXFyNVZwR0VJWExaMWdTajdLaW5HRkZlSnNJbG90UWdwSzQ3N0pzQU9aaUtadDljbUNYWWItVFNSTGhscTV3Vy1pMDMxWllBTWZsUA?oc=5"
- },
- {
-  "ngay": "2026-12-15",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Agribank hỗ trợ 30 tỷ đồng xây dựng nhà văn hóa tại xã Sông Vàng, Đà Nẵng",
-  "tomTat": "Agribank hỗ trợ 30 tỷ đồng xây dựng nhà văn hóa tại xã Sông Vàng, Đà Nẵng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "VietnamBiz",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEt1eEZGbXpCRWVaVU9hYTU2NllUb01ObFJMWk5UU0plY01jZ3ItRnVSdXN2LXExWXhOSElzRGprTFUwdVFqUHVEeHZRNlRxdTZNZXMycVo1d084dkNERlVBMmZLV0dZRWk0eEpuYmZrY00yWmhRUDg0Y1JtNEU4UXVZYjZHZEFOdXFIYUk4N2lqaTlfcG5wdHhkNUw5Vnhod0pidTZmdjQ2NXNReU41dVVlY2RBcDQ?oc=5"
- },
- {
-  "ngay": "2026-12-15",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Tăng sản lượng khai thác mỏ, phục vụ nhu cầu vật liệu xây dựng cuối năm",
-  "tomTat": "Tăng sản lượng khai thác mỏ, phục vụ nhu cầu vật liệu xây dựng cuối năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Hà Tĩnh.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Hà Tĩnh",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTNzVFdvci1odnVOcXFiTkNoeWFGb2JmRFFLZFBmM05fS3pIaUZIYUZCYmwwdGdLZ3V5UWFRc2VYZ2prZi02N0w3U3pJRkszZEM5N0FvdHJQZmhnWUdBbVI4RFV0ZWkyRFFtS19SQ2JqM1VDX1A2b3F2X1QxcTdpX21rd0JQMm84ZG5MWlNYTzN2ZnQ4bDc4bFVqYTN3WFdXb2N4RENoOFlVMG8?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-23T10:37";
+window.TIN_CAP_NHAT = "2026-12-23T23:51";
