@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-24",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "2. Chính phủ đặt mục tiêu số hóa dữ liệu ngành vật liệu từ năm 2027",
+  "tomTat": "2. Chính phủ đặt mục tiêu số hóa dữ liệu ngành vật liệu từ năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ nguoixaydung.com.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "nguoixaydung.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVJSMWkza2thVWZNNnh2Ymdfa3VHSTgzcW42aUpzc180YzV0WTcySERTU2JXVzdUWWh5MFZuYWt3d0ZqQ01EUVJXMDBvZFBtc1Fpd1lNS296bFZsVkw0Y1lMZ0lGSk9ZbU91MjcwdnpneWtvN2pjZnZHZVc0dWVrOEc1UWgxbE90SHF3Umpyd0w1TFI3YWJ6OUlSVmFEdlEwZm9pY1h5bUQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-24",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 24/12/2026: Quặng sắt thoát đáy 4 năm trước áp lực dư cung",
+  "tomTat": "Giá thép hôm nay 24/12/2026: Quặng sắt thoát đáy 4 năm trước áp lực dư cung. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhQOVNNeG1OX2puWEJ1TW9SUXVBY25DZnVLTnBJcndJb3hKcXFrUzlRUWlRMkp3UXB1SmY1bkl4ekQxMGtIN3JKTk85cUxmR0ZMbVRHSkFqdXk1YWtfVGt0T1E3YnBqbS1TNWdCaWVfNy01RHVLRzEwcmRmQm82SHplTm40elBaaEdfMWFUM1NPbVNPVTJneFh1U0R1cWNYazRES2ljWFZsU0JhemtZenZRa3k?oc=5"
+ },
+ {
+  "ngay": "2026-12-24",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Quy định quy mô, chiều cao công trình được cấp phép xây dựng có thời hạn",
+  "tomTat": "Quy định quy mô, chiều cao công trình được cấp phép xây dựng có thời hạn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEJjZURGa1p4MXNZajBPZEdveFJRSFBLajlVclJQZzNMeGhQX2pSb2swNHFiOU5GWEVNREswX2NpQ0ZwWU8tRGV5M19TQWlhYTVhVGZldGxQTFI3STdQTVZJWTdQS2FMOEg2dk1nVXFxY3R0elp4T3REN2lkMTVUS2kzTjhCUVd0anRYT01rSlh4Wm5zWkJ3Mk1n?oc=5"
+ },
+ {
+  "ngay": "2026-12-24",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh rà soát việc chuyển gần 1.700 m2 đất tái định cư thành đất nhà ở liền kề tại dự án Đồi Ngân hàng",
+  "tomTat": "Quảng Ninh rà soát việc chuyển gần 1.700 m2 đất tái định cư thành đất nhà ở liền kề tại dự án Đồi Ngân hàng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "CafeLand",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZHk3emhtU05PZndhNUU4VE9taTVabHFqTmtselJyN3pvV19zTHJqUnNZQUZWZnU1UHE1dWlVd3hEU0d6eDI5cXFUcHY0V1Z1OTNTaldTQmpTUUo1MXhib3R2YnpZUHlHQ1pmRnN4dDU3YVdta01kNUl2X3U1QzdnNGVKa1pPWGo3VHFMbHZqWGpKckMyTy1wdm9pQ0NQRnhqQmNWTDBvcldCNXBzOHliS1hETXhfU3NoLXp1NnU2Yk9nY044WWwwUUQ1SFFMN2hhYVVKczVLOFBBcmhWQUhJ?oc=5"
+ },
+ {
   "ngay": "2026-12-23",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Nhiều doanh nghiệp tăng giá bán xi măng từ đầu năm 2027",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "CafeBiz",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmtpNXNXYmNEdFBQYzNmQjFmTjZFWlc0TzB4MmJ6UURlOWd6Y0pXNEJMV0lhYnFhUzRPbGh3WFZrMlFSN0p6Ml9lZGp0Q2FYRlVmbmZ2M3p2clFHZGlrYTBzcXdCejZvb3ZfNXI0SzBNUmJoR0swMkQ5ZUFnTDRJRkQza3pzLTFpWU9rZUYyMVZUZ2FfdS1QZWtBNWdYWEl2VFdvSVJiaG1jeGViX291SDhXV19ERm5Pdl84?oc=5"
- },
- {
-  "ngay": "2026-12-16",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 16/12: Giá thép thanh ổn định",
-  "tomTat": "Giá thép hôm nay 16/12: Giá thép thanh ổn định. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEJDQU1YWVBXS1VQOV91b0dnNlZ2RGJUa20yOGRUSEtGNlBXakRHdmRJWW9hQnhvbGc3R3NzLTlSOTdMVEo5NTZOa0l1b2poVnVLd0lNV3J4dVZHUGVEZG9TMlRSWHF4ODRyMXJsT2dfM2pSTWdFS2xwbTh4ekpsNEpLTzFzcWt1QlFLMERTZ2hhY1pSR1Nj?oc=5"
- },
- {
-  "ngay": "2026-12-16",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "Nhà thờ màu hồng Tân Định 150 năm tuổi: Những dấu ấn kiến trúc",
-  "tomTat": "Nhà thờ màu hồng Tân Định 150 năm tuổi: Những dấu ấn kiến trúc. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFY4TnpiUGh5UTQzQW5oeV8xT0UwTWtWYS1MVlo1SEp0MWp2LWFDekRmWXE2Vi1YN1hXbE04SmU5OVFZYTRzSjNRSmg2aWlhR0U4WC1wYkVwX2ptX2VWZk1Rd3FISm8wREdkcW9kbkhaU3V2R1dQX01nb3BDTXp2dTlmZkp0REdCLVUxWA?oc=5"
- },
- {
-  "ngay": "2026-12-15",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Thái Nguyên nỗ lực bảo đảm nguồn cung vật liệu cho các công trình trọng điểm",
-  "tomTat": "Thái Nguyên nỗ lực bảo đảm nguồn cung vật liệu cho các công trình trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VOV.VN",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFZ4ZmV0SEZMck5sQVRYZWlQbmozbTd3UjRsU3VXTnBCdUQ1ZjludmF6RTJhWTA3T0JLUDF2SFZjUG4tX2dCZWRsVndIUDFRQmpRY1VRa0VaS3ZselZuUXFLdDJ6STd0RTdUNjItWDBDUU5xTDhGa0REb01yUGszdDl6Mm9YRlJzYzVIQTBsdXVPVlY3dTBWa0FwMTViMWVmUEZxQ2VsUi1ZM2ZVVm8waEtxUFNJUQ?oc=5"
- },
- {
-  "ngay": "2026-12-15",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng",
-  "tomTat": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnEconomy.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VnEconomy",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTR0a3NsTkFwSW9LV1FiRC1fbmhuaFcxa1pnOXBtcG1yNjN6cUowWjJTZnQyaEd6a1NDaTctSmJiRkF5SmVTamVNWUE1OFpsSFZHRUMyYW9TUnBuOW5ZenFDYTBORFoyX2g2dXc3cEJITEc4a09RQUpfcjQxc0s0a0NQZkFuNDA?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-23T23:51";
+window.TIN_CAP_NHAT = "2026-12-24T10:40";
