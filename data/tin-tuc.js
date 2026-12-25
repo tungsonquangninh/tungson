@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-25",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhiều thương hiệu xi măng tăng giá từ đầu năm 2027",
+  "tomTat": "Nhiều thương hiệu xi măng tăng giá từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Baodautu.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Baodautu.vn",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlhkYjdJeDBxREVHWmp5MTBFZWdWcW9GdDYxZDhSTTg0UVBYOVdfS0kyNUJOMDlKaWJNUm5PMHVFb1NiM1BjbDQ1LXpNby1kYzJ4bXlab19ubkdsLXhYTG84SHJfY2lCaFdYOHY1SEhvcmlVeVBuZHQ5OWt1bUFQcm1FdkdheWVuNXFV?oc=5"
+ },
+ {
+  "ngay": "2026-12-25",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Ngành thép năm 2027 tăng trưởng phân hóa, HRC và thép xây dựng giữ vai trò dẫn dắt",
+  "tomTat": "Ngành thép năm 2027 tăng trưởng phân hóa, HRC và thép xây dựng giữ vai trò dẫn dắt. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeUVYV0RzbDJTeTdKWnpNamdBZGVXMVk3UUhyX2tRMmR6ZkN3Y29waEZqekc0QkN3OXZFUnQ4RDVPZ3hkMG9QNHlZWUFzcVlwenRhdE1FRHJRQzNQaDFrVDVPdzJKRXdzTllFQVVGcnF5WTI3UHItTzZiLWFNd2xvUHRQLVlTQlpoWnFMZlBCQU1NZEExa1pSMi1kTFlfbE1TUlZsUTlnVTlXOVA1X0JaeTlEQ20tOWpUaHg3aGpobVJ2NDBa?oc=5"
+ },
+ {
+  "ngay": "2026-12-25",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Xã Thường Tín triển khai quy định về cấp phép xây dựng, quản lý trật tự xây dựng nhà ở riêng lẻ năm 2027",
+  "tomTat": "Xã Thường Tín triển khai quy định về cấp phép xây dựng, quản lý trật tự xây dựng nhà ở riêng lẻ năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Trang TTĐT Xã Thường Tín.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Trang TTĐT Xã Thường Tín",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWTBxUWg1cGhqeGd5UzlST3BNSC1WRFQ5VmU2NHQ1NnEtc0tTSzVQaTVvV3dST1hBSkg2VTg2aXJpZlhqTDJ0OWV6ajgxWE9ESEFISUdfcGJsMUpIY0ZjdDlMRmVubkkxNThtSFotblYxNkV2bG02OU4tZWJKVVhNR2lrMWI0VGZ0TEtoYU5lSnN1ZXZ5Q0tpbnZnYzdOMDVKRURlUkNMbWI5aTJhdWpKMFhubFROZ21ndFRNcllYT01ZOTBSTWx3eWUwYzc5MU90QUJ4ek4xRlhoY1dRT0Qzd1Rhb0ZoWThyWGw4SFB6OWZuX1hxUDEwNFZGYjFhRThQUmtlVGtZWQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-25",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Khởi công dự án nhà ở xã hội hơn 4.800 tỉ đồng tại TP Quảng Ninh",
+  "tomTat": "Khởi công dự án nhà ở xã hội hơn 4.800 tỉ đồng tại TP Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGY4Q1paRzNCZ05wczQwOVdodC1IZF8yZF85SWptZHZKV3Nmb0RkTEVyb05MX0U4MHhfTklvcW95VGp1UEFpVEZRd21CcEUzVURUVHNJYW1CSXk2RjJZb0k0VlM5WlhXdVIxNm5kbHRGTDk5b19IZnozZGQ5TWNuMEt4aTlnTkRqQnE3ZkZrZXdReHp5d2F4cWVqbzMzbExkSWphaGsyQVFma0U?oc=5"
+ },
+ {
   "ngay": "2026-12-24",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Vật liệu xây dựng cuối năm: Thép tăng giá, cát neo cao, xi măng rục rịch tăng",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
   "nguon": "PetroTimes",
   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMEJCcGQ3RHlZenl5THdpaTdkZ1RJR1hMWExVTUZXbnpfejVZLVoybnkwcnE0V3dIWUZLZmxUUm5TcG1WTUI4QWdVZ0RfVFJUUDJqZW1oTlNaUnJ3U0hxQzRtUEVQXzExTFozWGM3VXZTdTJGeXpqQ2hvUXFNeXF5dWl6d2xwYkl1REQwTzAtaDNldmhfaXBhOU9vZTZvSnJ3YUZOcVlFa0FidTA4eU1Od1FXczBUeEQ1T0gwZUpWTnpvMnd5bXIyY05YOUJhNEpQU2FDc2NMZUJSZXRaRWZXYkhnMkZGbEZFSTdWX0ZZTQ?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giải bài toán thiếu vật liệu xây dựng cho Hà Nội",
-  "tomTat": "Giải bài toán thiếu vật liệu xây dựng cho Hà Nội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ شبكة تواصل الإخبارية.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "شبكة تواصل الإخبارية",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fX2UzTjV5UUNOeUY0ZzA5U2NkOHduT0xVeGh0NGQ1UE5WRHA2MFE5T2UxLW1DX1AwRVFqOGdlXzYwdTVRZm11Um5VdWh2T0tVckZF?oc=5"
- },
- {
-  "ngay": "2026-12-16",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Thông tư 89/2026/TT-BXD quy chuẩn kỹ thuật vật liệu xây dựng",
-  "tomTat": "Thông tư 89/2026/TT-BXD quy chuẩn kỹ thuật vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ LuatVietnam.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "LuatVietnam",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGJHYjVfMU5qVV9YX1dBSHRJMUFldVlTU1loR2lTMEd4MjhZZkhETFEtWWh1OElJTG5udGtQd2NsNUtQZEsxQXZIRDUwU2ttY2ZtZGdPckRGUV9fQTFhNk96RUt2Ny1nNGk0cTlSODc4YVkwcTZ5eW9WenJSUUdwTmJ3ajNrNnFVeGFabjdVVzB1MVdha2ZiQkdrb05GejRKQU1pWU12ZGNjbEpzb3hN?oc=5"
- },
- {
-  "ngay": "2026-12-16",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "[VIDEO] TP HCM miễn giấy phép xây dựng nhà dưới 7 tầng",
-  "tomTat": "[VIDEO] TP HCM miễn giấy phép xây dựng nhà dưới 7 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tri thức và Cuộc sống.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Báo Tri thức và Cuộc sống",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbS04MEJmT1BwU3doRzgyU21JTHhtVVZOeTFiTVM2d0Nlb2JXNWZBZjZsZURlZXFkMWg2SGRRX2UxSDV3cmt4cGZCTTF0RDhtSzk0T1pfVnhEdzhoVjV4WXBjdE5MVWkyY3lhOUdWR2RfUWlCaUpmeUN0NlBjSDJaU1hqMHBqTkVtUjJIc3g1eWNJdURJeWtFQUJiSjI3cUUzSldlYW1GVjBha1NUM0ZucA?oc=5"
- },
- {
-  "ngay": "2026-12-16",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh: Công bố 11 quỹ đất phát triển nhà ở xã hội cho thuê",
-  "tomTat": "Quảng Ninh: Công bố 11 quỹ đất phát triển nhà ở xã hội cho thuê. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ batdongsan.baoxaydung.vn.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "batdongsan.baoxaydung.vn",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2kyck5DZDdGLUZJek1TWEs3dk4zY2pDVHhWYkJoYTJBV1otVFk5bFluOGdfRy1lWnBfcUEzZU5wc1UxNmFoWWpRSi1BZ0ttUXc3UUJUN3VWRGdXN0dxMGxCd0ZreWl2YmJFWXF4a2NxbFBGMXFoM2U3Q2FFMzBFM1BfSFA1UGVpMENxWktGbTd6Z29oU3lVVlN0SEl4bkZMLUJpMGI1Yll6Zk1JMjZOWU5VTi1TWXFXZ0E?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-25T10:22";
+window.TIN_CAP_NHAT = "2026-12-25T23:50";
