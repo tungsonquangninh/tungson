@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-26",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Gỡ điểm nghẽn mặt bằng, vật liệu, tạo đà đẩy tiến độ đường nối Vành 3 Hà Nội",
+  "tomTat": "Gỡ điểm nghẽn mặt bằng, vật liệu, tạo đà đẩy tiến độ đường nối Vành 3 Hà Nội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVy03VFRlSUdEVzYxcXNPRkJkNUV4cF96YThNNDU1Z3ExTTlqN3BfQTNydGd2cTFxSnRXN0h2b2FNRmlBak1PaW5ObnpicGxQZDVRRnZGQThjNUhWOW9kd0hVdm1iVmJjSVJ3NnNlNXM1elZYb2JyX1Z0Q0VGM0pCeWhteG5xV1JTUkdsX1N1VFNOdWlLVm1sUEs0RUg2NmxpZkpMOUNjZWhINUhkcnphMWJJNHhYdE5QR25z?oc=5"
+ },
+ {
+  "ngay": "2026-12-26",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Xuất khẩu thép trước sức ép mới: Minh bạch dữ liệu, giảm phát thải để giữ thị trường",
+  "tomTat": "Xuất khẩu thép trước sức ép mới: Minh bạch dữ liệu, giảm phát thải để giữ thị trường. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHAwdG50MDFXUEJ2TjRpREVHZnJ3aS1SVHdRcXB6MGd1VktIWTlNcXYwb2QxRUE3RjB1UDI0M09fb3BwQmdpM0VLbXg2dFdDcnFnUFQyYXZJYVRvRjh6MkpyTGhSS0FzNXBGQTU4QjlzdnBva1BQdE9GclRiZnYxRkl0SWtTdTk1ODAxRUZtZlQyODVETnVEbmVaZDEyallETWZ2UUt3eGc1UDAzOUg1SmVjT2F1dGpRQTkweEZfdVVTZG91Qnc?oc=5"
+ },
+ {
+  "ngay": "2026-12-26",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Bộ Xây dựng: Giá chung cư giảm 5-15%, nhà ở riêng lẻ và đất nền giảm 10-20%",
+  "tomTat": "Bộ Xây dựng: Giá chung cư giảm 5-15%, nhà ở riêng lẻ và đất nền giảm 10-20%. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Diễn đàn Doanh nghiệp.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Tạp chí Diễn đàn Doanh nghiệp",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVo4Nm9yZjN5MHBpOGNJcGx0YWlKU2xqNkdURnZ1dHNtZUF6ME9aWXR6aXVVS0RveEJ5UGM0dnlMRmtSckRUcEpLSXFUbzg5cFZwLTAxWGFpQ1BBeHI0dDZtWnZKNktBSUw4SmRJdE9JX0Z4OHBwTmhJUkpDUHVtY1U0UnZFTEc5Ump3MFVFR2lrRUU5d1Y1OEZhQVZyajdOQjBnRmdqNEhLR2ZWdkNaMkFPNklyQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-26",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh: Khởi công nhà ở xã hội, cho thuê Liên Hòa hơn 4.800 tỉ đồng",
+  "tomTat": "Quảng Ninh: Khởi công nhà ở xã hội, cho thuê Liên Hòa hơn 4.800 tỉ đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Điện tử Luật sư Việt Nam.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ3B2UGQxZUN2NHFfSVI0SURtTkZ5MTlOWWlqUXZqRG5wclkzZEFxUGNvZnpJRmxaT1BydWpQdUc3ZDJEZzQ2Sk1TS0ViZ25uMUFNbVVTUFhwWFN4eGZwOHVDS3ZoSUxnd04tOXhxUGFQV0xPeGJEaE5TM2tUWVR6MzdiTmhZdmpvdUxwSFNjN1BMOHItTlZDelJGM3EwQTQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-26",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Số hóa quản lý vật liệu xây dựng",
   "tomTat": "Số hóa quản lý vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Báo Nông nghiệp và Môi trường",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUgyeWNTWEcwTHVROGpJSE5jaGNGTGgzSlFQUVhXZE9pRTh0aFQ0TVFoQmE0NVNGT0JnZ3FRNGIyZWVYQmF1U2pKc21oWmZJbGI1YWxsM3ptTWtmaHJtcC1qQ1p4eUppTFBaNlp2djR2REVQMndiQllHNlNPSzN3NXByUmduMlhDZ1V5bGtESmgxSnI1dmQyaUpYZ3VMd25iZmRYajFkOWxwcXZTaFEtUEIwLXg5aDlJSVF2cw?oc=5"
- },
- {
-  "ngay": "2026-12-18",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đầu tư công tăng tốc: Xây dựng và thép đón sóng, bất động sản \"nghe ngóng\"",
-  "tomTat": "Đầu tư công tăng tốc: Xây dựng và thép đón sóng, bất động sản \"nghe ngóng\". Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Dân Việt",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNlpwY0hYS1QwbG41VjZrbWtKWXZFeHdCTFNLLXZjamxSdkpIdHRiMFBBYjM0dElhbEFFM3hsXzRQQ1ZKeFp6aDRkRUVsX0hObUxZMlc3VW1hSzhDcW5WSTVsSU9fX1hMZGlybTBQNkNYblBVenZBNWJsVTNCamRVQ09RSWRSUFh4SGN4RTl6VkJYd2N2YThEMUtlV25PODhNYUNpN293?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Lãnh đạo UBND tỉnh kiểm tra dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại xã Cai Kinh",
-  "tomTat": "Lãnh đạo UBND tỉnh kiểm tra dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại xã Cai Kinh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Baolangson.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Baolangson.vn",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODQtLTBqYzlVRUNydVlBazdNai1ZaU9pSDZLSHBHWFdLVzNRQTAzT09sRDNCcFNWQmY4X291cG1jdWpEYzZNTk1pN2oyNE9wSTJBNGFhOHZybl9oSDREZEc2eWYxVlBGcGlvNEw1aVdGS1FnUVJTZXFIQ05xN0YxQUR1cVFsZU1wZWduSjF4aGtHYVNNMjRTcGlaQ1p6bkNwSEliWDdLOEtIY1FKOFVYcllrQmkxRzBOUVB0eVVvT3ZfT01oY21qT0Y2Zw?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Gần 20 năm hành trình 'thép' của Formosa Hà Tĩnh",
-  "tomTat": "Gần 20 năm hành trình 'thép' của Formosa Hà Tĩnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02TzJ0azhtYlQwUHRYV3ROVzB3WTY3WWY1M2RlTWlYejR6bHFuRnYyazZZck11elo3TXZnczF4TFdUdlI5Yi1ISnFiUS13VmoxMWxwbUtzbV9GMXZ4VTFoOHVmV2tkdDJnZFhmNHRZeXhLdS1BUUxLaA?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Thứ trưởng Bộ Xây dựng: Giá chung cư, nhà ở riêng lẻ và đất nền tại một số địa phương giảm 5–20%",
-  "tomTat": "Thứ trưởng Bộ Xây dựng: Giá chung cư, nhà ở riêng lẻ và đất nền tại một số địa phương giảm 5–20%. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ MoneyF.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "MoneyF",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3RybXJIWGRxdW1zSkFzZmxjaTJQTnE1cnFkcXpiaHFsbk9PSXc5RlZabk1ueUV4Mks0ZFpUOEwtaWg3aUgyNXc0eVNaZEdyTHg5NDh2QW1kVENrUWNhd05ic29BVnpfMGFHOXZ5bFNrRlljdmJXT2VpYmVrVjVwYnpqaw?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-26T10:20";
+window.TIN_CAP_NHAT = "2026-12-26T22:53";
