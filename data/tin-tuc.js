@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-26",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Số hóa quản lý vật liệu xây dựng",
+  "tomTat": "Số hóa quản lý vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFbld1ZHZJNURrdldoUmRtMGx6NVdmbGVEeGNPU0JfSFZBUnJic3ZfblozUEJGV1pQandNVk5TanVqWFZxQVJqdi1JRXFaVktLVXdqeHEta0pWdVczc1dWdjVOZEJqZw?oc=5"
+ },
+ {
+  "ngay": "2026-12-26",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 26/12: Quặng sắt hướng tới tuần giảm thứ ba liên tiếp",
+  "tomTat": "Giá thép hôm nay 26/12: Quặng sắt hướng tới tuần giảm thứ ba liên tiếp. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "VietnamBiz",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFB2b3dZLXpIdHhLSnV2dlFIUmF1LUw5T0hMeXJ0Q042QUVVN1VhVllxVy1LSmswbWotTGNzandQVXhPOUpmWkNQZGt6TEY5ang0cEtVZVdiVmVKVU5HUUZMWFpFV1gwZDJtc0Etd2M5UEZCSUJDandpSkVlbWFIMWRIWWZmUlZPUmV3T3c0YXZYcGZ1dTM4N2ItN2Z2MGdrWFdTTkpoVGlBd2FHRzJIa3FB?oc=5"
+ },
+ {
+  "ngay": "2026-12-25",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Hé lộ dự án nhà ở xã hội gần 5.000 căn hộ, quy mô gần 30ha của Hateco tại Quảng Ninh",
+  "tomTat": "Hé lộ dự án nhà ở xã hội gần 5.000 căn hộ, quy mô gần 30ha của Hateco tại Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeF.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "CafeF",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGpzZ2I0bjh4MzBkdm9tTElhN0RGMm1zb2djdnBpbVVKQlBzMC1sLTYydUpycUgwRG0tcnhfOHVuNDlyQzJSdl9RTS1RZmRkRkswQldqLWFwcUxmOFRQX2dseTFRbjFOVmFSY0hVWDFIR1VGQi1QYnhkdkFFRlpsTWdPRDVRMThIRGF4Mk5DaUV6TmJxWG1sWmFzVFdPVHlyWHNMdVZLR3c2cWFXMExiRnRMcU1OeEtnMWtHYTBlbw?oc=5"
+ },
+ {
   "ngay": "2026-12-25",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Nhiều thương hiệu xi măng tăng giá từ đầu năm 2027",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "MoneyF",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3RybXJIWGRxdW1zSkFzZmxjaTJQTnE1cnFkcXpiaHFsbk9PSXc5RlZabk1ueUV4Mks0ZFpUOEwtaWg3aUgyNXc0eVNaZEdyTHg5NDh2QW1kVENrUWNhd05ic29BVnpfMGFHOXZ5bFNrRlljdmJXT2VpYmVrVjVwYnpqaw?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá cả đầu ngày: Dưa lưới, quýt hồng vào mùa; giá thép xây dựng tiếp tục tăng",
-  "tomTat": "Giá cả đầu ngày: Dưa lưới, quýt hồng vào mùa; giá thép xây dựng tiếp tục tăng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Tuổi Trẻ",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1Z4dHVhMnN5NE1HOThYejRMSlF1TVQ1UVpsbmREcXVYUnRyMmtFZHNDd0JabWhGaldONDZmX1gtTFF5eTFUNnZ1TFFjUklLZEwzZk12b2lBS3l0bWlCNUpRdUJsb05WY2pRN1AxLVlKcUlxRTMtN211WGI1SDhBb21xSXlYNHpmYXduODNzeko0X1R5UG1iaTFWTHpKTWpPZF81dnUxQ3NkS3lhdmZIWm1ZRFJEODg?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "Nhà thờ màu hồng 150 năm tuổi rực rỡ đón Giáng sinh",
-  "tomTat": "Nhà thờ màu hồng 150 năm tuổi rực rỡ đón Giáng sinh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Dân tộc và Phát triển.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "Dân tộc và Phát triển",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWU5NemFBQU9kVk5HTXdtdDhHTHJRMEY1Y0Y0M1Zndkc5bmpFVXNJWkotZVZ0cXlITWM5VXdaRGI0YnVOenRRbkVfMUx3MWdKSUs1VkQzdUdFeTJNRVRVYTF6bmpCVmhuOFdkVUVHQ1hqeGNSek5QN1JkeC03c29Fa3lwLWlJOWdESWNsSUtkU09VNFpteGRfQzVOaU9jNmlFdmc?oc=5"
- },
- {
-  "ngay": "2026-12-17",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Điểm tin xây dựng - bất động sản ngày 17/12: Quảng Ninh đưa 11 khu đất vào danh mục thu hút đầu tư nhà ở cho thuê",
-  "tomTat": "Điểm tin xây dựng - bất động sản ngày 17/12: Quảng Ninh đưa 11 khu đất vào danh mục thu hút đầu tư nhà ở cho thuê. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ PetroTimes.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "PetroTimes",
-  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMEJCcGQ3RHlZenl5THdpaTdkZ1RJR1hMWExVTUZXbnpfejVZLVoybnkwcnE0V3dIWUZLZmxUUm5TcG1WTUI4QWdVZ0RfVFJUUDJqZW1oTlNaUnJ3U0hxQzRtUEVQXzExTFozWGM3VXZTdTJGeXpqQ2hvUXFNeXF5dWl6d2xwYkl1REQwTzAtaDNldmhfaXBhOU9vZTZvSnJ3YUZOcVlFa0FidTA4eU1Od1FXczBUeEQ1T0gwZUpWTnpvMnd5bXIyY05YOUJhNEpQU2FDc2NMZUJSZXRaRWZXYkhnMkZGbEZFSTdWX0ZZTQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-25T23:50";
+window.TIN_CAP_NHAT = "2026-12-26T10:20";
