@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-27",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
+  "tomTat": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Nhịp sống kinh doanh.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Nhịp sống kinh doanh",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY2NtME9jQk8tMnVWS3I1LVlOTlRUSTNvOV9ZZl9SSWJOY0gxM1pac000LUxVNlVYTHB1SDNOUTNJdndlaUhsNngwNE1mRXF6clRYVUhRcWJzUjVqM1lGWm9LdDZ6YmZHRlA4MU5CUm1HVk42MHlITWk0UldBcHBEbVl1Nlp3bzJvSW9kRUtQTnRraDBjZTNTZUlXT2tmY3dGb3VNcDBUWmJFcjFyOE1Fd0FuOGZXQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-27",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Công trình cao hơn 170m ở Thủ Thiêm đang được xây dựng với thiết kế 4 tòa tháp nối với nhau bằng 9 cây cầu thép trên cao do Sun Group đầu tư",
+  "tomTat": "Công trình cao hơn 170m ở Thủ Thiêm đang được xây dựng với thiết kế 4 tòa tháp nối với nhau bằng 9 cây cầu thép trên cao do Sun Group đầu tư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Doanh nghiệp Cuộc sống.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Doanh nghiệp Cuộc sống",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDF0TEd4UUV3b21zWmZUTXYzaVFuaUx2T1ZxQ0tyVTBkSDJsdWFBLVdkejdodzdEWEcyZHNBb211YVp1NFdlbE15aVBMWWtvak9wejNmOU9nYmtHMndZelRqLXBDWTI4MlFrS1VrcG41LVpJVHVtbVZwX0xiUTg1YlVnQ0tobHI3QlkwMHZSNUFHNFlWVmdZTFZEeVZSNGxvSWlldmowV2ZaM0ZmbGYtak1vNElITE8xRFJEQnpQb0FWbmREVGxmX2x6VG11eFZIbHlvVmNPajk3SVdURExldElJMmplTnpJNXNRc05HM3Y1NEVma2VOcHlxQ1djeGhkekxQTWhfeW1qeHVJUDFKRXh3?oc=5"
+ },
+ {
+  "ngay": "2026-12-27",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Chung cư, nhà ở riêng lẻ, đất nền giảm giá",
+  "tomTat": "Chung cư, nhà ở riêng lẻ, đất nền giảm giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Việt Nam Mới.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Việt Nam Mới",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS21zRG43cndrQWhwZEpfdnZsVXlhSEZmRWVWWHNZY3VTbkVVMU1VNUdhOVdZN2JBN25BN0RhaDB6Z3JkM1BMb2xWUXB0RzA1Q2hfVGtwUlIxOEFKZXdpUXBhZWlmdEY5QW1meHQ2eFdZZFJqZDQ3OTBSVFhsLXNHNUFBem90ZFB6czVvMw?oc=5"
+ },
+ {
+  "ngay": "2026-12-27",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 27/12/2026: Tuần giằng co quanh đáy 4 năm vì áp lực dư cung",
   "tomTat": "Giá thép hôm nay 27/12/2026: Tuần giằng co quanh đáy 4 năm vì áp lực dư cung. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
   "nguon": "vtcnews.vn",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2ZRY1NCNnhYdWxja2xxOHZFaTcwRjdCenUwXzctcmhHY3lJTndmTExiVjZvMDlFUXdGWmV2SWFUdndtcDVRbnE0VDZ5Xy03Zy1HR2JUbzlNWWR5M3liY0JYOEM5N3l4ZEhEM0Q5T3FsNnBoSWFVaEZWOXByVmhWczY4blVyUkt4bkpJdTRYcWI3ejdoT3NrUQ?oc=5"
- },
- {
-  "ngay": "2026-12-18",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Bộ Xây dựng phản hồi kiến nghị về chính sách nhà ở xã hội của cử tri Quảng Ninh",
-  "tomTat": "Bộ Xây dựng phản hồi kiến nghị về chính sách nhà ở xã hội của cử tri Quảng Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzZySGlyRldZRHY3T3VzS0x5TUVEVllMVVc0WV9GUG5UTkZqdk9ZLXltNWRkeUc3WUp1ektuSW5XVVdfS1EyV2JjOUo0WlRlS01CNkpYelBwUGJkUmFHdGJjMnpaZG9jVElIcTUtRGJpN25ESGJqdHYwM2dmZHZiSVhRcmpic2M3QS01ZjBkYTdqcVhHT01Xb1lmazh4REJPRUFoUw?oc=5"
- },
- {
-  "ngay": "2026-12-18",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Nghiên cứu sử dụng tro đáy lò đốt rác thải sinh hoạt làm vật liệu xây dựng công trình",
-  "tomTat": "Nghiên cứu sử dụng tro đáy lò đốt rác thải sinh hoạt làm vật liệu xây dựng công trình. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Thuonghieucongluan.com.vn",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU0prd3BQcVFabnJuQ2VDWXF5VUhQXzhzQWFtVllCWFlFOWxjekZLaEpPMEJ3N0hUMHpLSzVWQWhwMEEwUDh6Q0lVNUhtSHU2RDNXN1pMNzF3VlZlc1RUaE92UGJfbE55RmZjQlRQZXA4V0ZnTHgyY0pMU0xKdW1sc0FMYWpQTjlJUm9QTFVyQmRLdWQtQmU2VmlwSTFIR0JfZ1FzRTZHaDRCUk81RDN0X3BnNVQwRWl2Y3M4NUF0UWVCWFlqYi1lQzZ2T2U?oc=5"
- },
- {
-  "ngay": "2026-12-18",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Lũy thép vùng Đông Bắc: Những tháng ngày quên mình để bảo vệ biên cương Hải Ninh",
-  "tomTat": "Lũy thép vùng Đông Bắc: Những tháng ngày quên mình để bảo vệ biên cương Hải Ninh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Hànộimới.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Hànộimới",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpuX215a1BjT2d1MDJ3UWhpR3pyVEotdXRlSGhhQ2o2ZkxVdWN0SjFkNGQ0MW02V1Q2a0FRUnZUT2lOQ3ZfWEk4SkxCcnc1dFd1a2prUTVEanNlUk1VVTB1YktxVVBDRjhNUjhfX2pvRkJURmNPTndPTnJYVV9DbnZFMXI3TWhyZTFPdjN1OWVCYjZJOEdaNHdXX2h2WEtJRFE4ZXdkdkNlMzZPUHNabVJn?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-27T09:49";
+window.TIN_CAP_NHAT = "2026-12-27T23:37";
