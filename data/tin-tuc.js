@@ -1,6 +1,24 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-28",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Nhiều doanh nghiệp xi măng tăng giá bán từ đầu năm 2027",
+  "tomTat": "Nhiều doanh nghiệp xi măng tăng giá bán từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzJYb1M3aE9FM2dMMXFaY0ktREMyb0VocFhvd2NXdVRyQVlKZVhVWlljV3JtbDh3MkNqaW9faUl2RTE5X3pOQjMzREpQdkRDTjZWclRjTFVqYVk0cXJUeTRtYVRrSDJnOTN4VllzS01EQ19jTWNXZ1U0cVFYcVVSQ0VlUVQ1dm44YXNlWWZNdzZHdlF5Ym1BMUlnNVlLMHRuTnc?oc=5"
+ },
+ {
+  "ngay": "2026-12-28",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Hai sắc xanh dẫn đầu xu hướng nội thất 2027, Tết này chọn gam màu nào?",
+  "tomTat": "Hai sắc xanh dẫn đầu xu hướng nội thất 2027, Tết này chọn gam màu nào?. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân trí.",
+  "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
+  "nguon": "Báo Dân trí",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0xqMkkzcXMzZEFZa3FqNDhVMUhMREROaWpteVM2SEVNalExSDh1MVRwSUV3TFc5aGZZOFdBTlFWX1RlODRudllhdUxOYi1QbTlSYURKXzFwQU9XYy1xVXpMNWVRRVhZY05vTkpVejZnVUxkWnBUS01KaDZ0Ykd3RWx1Z3VrNy1ZM2xxZk4zbFFvODVjcHhCMnhfQkNxVmM3ckpjXzc5NUQ4YndVWjFwd2QwUlpVeDJqblhEc2J4cGxYS2M?oc=5"
+ },
+ {
   "ngay": "2026-12-27",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "VietQ.vn",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmQ0NGR4S3pRa3VuVWp1VjdLT2QwaFZSSldFM002UEg5ZWVhbGEyUzFwYlVUdFJMTVdmNEgxb0dSRm4tM1ZvOUxTTER1N1RCTmFtUmZ6VzYtVi1OWHN3bkhTT3hHeWJwRVRJVzdES21yak9zUTFwR1ZDckh1R3U1Q2NESXdCY0xhTW9n?oc=5"
- },
- {
-  "ngay": "2026-12-19",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Giá thép hôm nay 19/12: Quặng sắt hướng tới tuần giảm thứ hai liên tiếp",
-  "tomTat": "Giá thép hôm nay 19/12: Quặng sắt hướng tới tuần giảm thứ hai liên tiếp. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "VietnamBiz",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXZMMldGcU5fVWo2OUxkNGF0M1hNY1czZl9yc3dRVUlmdTZhWjRMMmJpc01wRkRWWExqWWhQZlMtYlpkZnhzbW5RRjlrSGJ3T0FsVEJCVHhwVzZ2Zzdud3lHY2lpejlCQmRNX2NkV2xaX2VNLUl6UmY5T3lJOWlLWUxDbnEwNXVFaERaRE9CdlBJSXlGMDFITjU1SThtU01PM2IzQjRJSmRpVWlHYTNmT05R?oc=5"
- },
- {
-  "ngay": "2026-12-19",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "4 xu hướng cây cảnh nội thất được dự đoán lên ngôi năm 2027",
-  "tomTat": "4 xu hướng cây cảnh nội thất được dự đoán lên ngôi năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ vtcnews.vn.",
-  "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
-  "nguon": "vtcnews.vn",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2ZRY1NCNnhYdWxja2xxOHZFaTcwRjdCenUwXzctcmhHY3lJTndmTExiVjZvMDlFUXdGWmV2SWFUdndtcDVRbnE0VDZ5Xy03Zy1HR2JUbzlNWWR5M3liY0JYOEM5N3l4ZEhEM0Q5T3FsNnBoSWFVaEZWOXByVmhWczY4blVyUkt4bkpJdTRYcWI3ejdoT3NrUQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-27T23:37";
+window.TIN_CAP_NHAT = "2026-12-28T10:15";
