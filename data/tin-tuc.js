@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-29",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại",
+  "tomTat": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tin tức 24h.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tin tức 24h",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGp2YXhLc0hRMmhpVmJQMFpDazNqZjNFYUgzOHlVR2Z3dV9GWjNvUDc5MkdtMVROYkoza2ZfRWhNMGt1ZzhxaGVWSHhzUk5sbk1XSnhxQUVEMlRpN0w1OS1aMGJVaUNlOGhVLUhVSWJEazBOSG5jazBSUzhXUU9tS1RmemdxbXZmX2dvMVJyNlpFaWN6UldGYWZmOXNZZFo3RHF1UmVzcTVoWEFuR0YwTmJDbw?oc=5"
+ },
+ {
+  "ngay": "2026-12-29",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Huy động 1.405 đốt dầm bê tông, hơn 1.100 cọc ống thép để xây dựng cây cầu vượt biển dài nhất Việt Nam, vốn đầu tư gần 11.850 tỷ đồng",
+  "tomTat": "Huy động 1.405 đốt dầm bê tông, hơn 1.100 cọc ống thép để xây dựng cây cầu vượt biển dài nhất Việt Nam, vốn đầu tư gần 11.850 tỷ đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "tin.skydoor.net",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTBCaTNEakRhdHJYQkI3Rk45VXlnb0VQRS1mdnFZdndnSEQ5ZFQ5NC1jOUJTSWlUMVJ2RHN6YmZZOTRyV1ZDbWZCWmtpNFYwOVBHcmZEU2ZFeTFrSzY0WGRQOGVzTDVjbThfSVhfVUNaNUxXTkZCTEpvTDd4TGxrMUtvVl9ucV9qZXR3UGpNLVh4al91a3lSVnRaMWJtZ2M2MFlfakZvVQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-29",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Bất động sản Quảng Ninh trước cơ hội tăng trưởng từ ba trụ cột công nghiệp, thương mại và du lịch",
+  "tomTat": "Bất động sản Quảng Ninh trước cơ hội tăng trưởng từ ba trụ cột công nghiệp, thương mại và du lịch. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Người Quan Sát",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX2RZaDlITUUxY0d3MU5yNHhIT190ZjFpRk03bGJUVnpCOU80NWEyeldfNm1OWndRdlhwTmFNMHhUWU9sZTg0d0VVWXg3cTBuMnVTTmJuMkpIN3ZGTExaaEtHbjNUeFNDeDlIMHFQMUNrOXB2UTlINDN5aTdiQ25Ka3l6UEc1SlpTXy1STF96S2RSZXRJdlBWSjVnajB3cTZOdURfWGdUc2U2NXd2QXNHSzRGM1RjMjZORExmUWFsMVNMdlkyQ0p2NUs2Yzg?oc=5"
+ },
+ {
   "ngay": "2026-12-28",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Ngành vật liệu xây dựng năm 2026 ước tăng trưởng 14%",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "Tạp chí Nhịp sống thị trường",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanZNTWk1VEl5TWZWVk5qak1tM1ZtVW4tV3JHajlNeWJXOFliNnNWbGtoUjkwZ3dNNUM0LVBZMVQzWTVKTzdlS19jN05ROTJ4SlRtRUF2ZjRQQUV2UWhuNmZHc0FhNThKSllFWVNnUWIySFVXaW5QQmFTNlFXREVja09pUnU0SGliTDhCbHgyYWpESzdNaWVRS096UjNYMUFyQVpmTlB3cl9OUmkzZTl5Tlhn?oc=5"
- },
- {
-  "ngay": "2026-12-20",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "#Christmas26 Kitschmas, đơn sắc và những xu hướng trang trí cho mùa Giáng sinh năm nay",
-  "tomTat": "#Christmas26 Kitschmas, đơn sắc và những xu hướng trang trí cho mùa Giáng sinh năm nay. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ L'Officiel VIETNAM.",
-  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
-  "nguon": "L'Officiel VIETNAM",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVFlT0syOS1jaEFEYWdTMzk5cU5xV3dXTUpKWFlWY1BOLTlDeXFES1hBTUotdFhOUmNwMGV0aXdtLWV6Qkl6YUJESVkzX19ENEY5QjF1aGtaZkh4MmlJMERqa1JXTUptQ0FfcjNPU0tMaC1MdHRrblVjRExHbXFWWnVjZ1JxcTdJMzI2U29rY0ZyazRuV2txemFMSVgybG8wS2tWRThOb0lab2NqXzhyUWlrSEZ0RGhiS0ZqT3VYdV9nZw?oc=5"
- },
- {
-  "ngay": "2026-12-19",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "80 năm Ngày Toàn quốc kháng chiến: Tự hào những vùng đất thép giữa đại ngàn Việt Bắc",
-  "tomTat": "80 năm Ngày Toàn quốc kháng chiến: Tự hào những vùng đất thép giữa đại ngàn Việt Bắc. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2JWYmpoYnhBMksxS09yTnN4d2wwVGh6YXBmenpYaWNsN3d4UnNSN2UyY1F0ZllLLWdERTkzVmZOQlByZ1c5c1RrRXN1MnBjN25tVnFudmo2bjJSeWYxX2VhTC1CRkpGQWNmODd2Z1lDRFhNdTc5a2c4NkJTTlBDTDAyUklMOGVLUjlKeXB1eGtfV25vX3Y3cG9Bd0JHMTB6SUVJYVFCNjVSdw?oc=5"
- },
- {
-  "ngay": "2026-12-19",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đà Nẵng chủ động nguồn cung vật liệu xây dựng phục vụ mục tiêu tăng trưởng trên 11,5%",
-  "tomTat": "Đà Nẵng chủ động nguồn cung vật liệu xây dựng phục vụ mục tiêu tăng trưởng trên 11,5%. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Bnews.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Bnews.vn",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMTBvM200WlEwWFpIQWtkTzNSRHpPbEJOVnY0NXd4cnIwRnhOeVJkZ1VvQTFUMy1JLXFUOEtGTEQ3SnZvbVNKM1NVa2lfOU40bXB6eUJGQ2hyZHBjd0VZQkltazlES2RzNnNPekpla3lrb0xJZWd6anVfcjdKVGtpcVU4RnlKYWM5Tk00Z2FQYWFMUGg3cmNlNDg3SlZJOUJ1R2s0a29EQlQ2UlBuemZLYzZuRQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-29T03:18";
+window.TIN_CAP_NHAT = "2026-12-29T11:55";
