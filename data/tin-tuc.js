@@ -3,6 +3,24 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-29",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Australia áp thuế chống bán phá giá 45% đối với lưới thép hàn Trung Quốc",
+  "tomTat": "Australia áp thuế chống bán phá giá 45% đối với lưới thép hàn Trung Quốc. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "VietnamBiz",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0l2TzZ4YWI2YVA3NmdoQVBMMFZHdGx6RUJQZnlDemFnWGVBaDE1WVhVcGh0SmgzQUNvd25OVkM4bUlEVWl5RHphbnl4UGc5YzN5aktIemV1WjJWZlRqNFE3OGJLcTRTX2dMUWp4dVlZU1A4eUJXYVdMam83STBrdk9zaE5TdmhTdmgxSVhIR1pHNVZiRVh4em5QR21fTFhFNUxUaV9GMnNjWVpiSnJCaF92LUtOUQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-29",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh: Khởi công hai dự án nhà ở quy mô lớn cho lực lượng vũ trang",
+  "tomTat": "Quảng Ninh: Khởi công hai dự án nhà ở quy mô lớn cho lực lượng vũ trang. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam+ (VietnamPlus).",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Vietnam+ (VietnamPlus)",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHZlcUdXazQzWEtLQUNKdVRsOTJpNzRyazJmbVNYZUZHQ1d0ZEUzbzhTLUdET2lsOG96VWFXeVl6ZmdzZjRVWmVhUXRFRk1IOElaVHIzTUl6VkpOdzFuNTc2b2xucVBoRl9BbmRtczVQMG1VUGxZcjlxVWtkUGxTcHF0bkliMkxsWXNtdnRfUDJQazJySzdtcktqTEJhOHB0MDBOb2JZNkRLUEVtTUVZblJ0SQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-29",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại",
   "tomTat": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tin tức 24h.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
   "nguon": "Người Đưa Tin",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORC1qMVRVUjlDc1FzX1dwM2tPbWJnNUlPRVNWUTcycGlRa2hsUHBpN0Z3ZFFHMENXMjZIaDlCOF9UU2ZLM1lvMEJpM1B6WkswZjRxaFBYVEF5OTZ2ei1CZTZobHFZRk51Uy1xUXlVNXN6YVd1SkgxVXdudjF1VkhYMTBCQU9JQV9WOVQ2dnpXdGUwVGszOUpSQUl0RjNsRll1NU1ZU2doa2xseUpndWlrcDF1dTg?oc=5"
- },
- {
-  "ngay": "2026-12-20",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Triển khai đồng bộ giải pháp bảo đảm nguồn cung vật liệu xây dựng",
-  "tomTat": "Triển khai đồng bộ giải pháp bảo đảm nguồn cung vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMHRrcTR5QWl2a1RlSm5MbVBDbWV5QVQ3TkFSLVBuZGhwZ1VKZTJVV2g2RXJDRXZQWlpnUjZTdk50Q3dIMENGMWNkR1BVczBxYk96d3loNXA5Z01TZWY1UFo2b2ZDeUNfc1JnZWZqTWJmd2tLRzRWcHZKWk5LRWt4cjlQVzhUMUtfWFZ0Z3F5U2hDOGI0Y0JXZm9vSm92QVFXTHE4?oc=5"
- },
- {
-  "ngay": "2026-12-20",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Bất động sản tuần qua: Giá chung cư, nhà ở riêng lẻ, đất nền đã giảm khoảng 5–20%",
-  "tomTat": "Bất động sản tuần qua: Giá chung cư, nhà ở riêng lẻ, đất nền đã giảm khoảng 5–20%. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Nhịp sống thị trường.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Tạp chí Nhịp sống thị trường",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanZNTWk1VEl5TWZWVk5qak1tM1ZtVW4tV3JHajlNeWJXOFliNnNWbGtoUjkwZ3dNNUM0LVBZMVQzWTVKTzdlS19jN05ROTJ4SlRtRUF2ZjRQQUV2UWhuNmZHc0FhNThKSllFWVNnUWIySFVXaW5QQmFTNlFXREVja09pUnU0SGliTDhCbHgyYWpESzdNaWVRS096UjNYMUFyQVpmTlB3cl9OUmkzZTl5Tlhn?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-29T11:55";
+window.TIN_CAP_NHAT = "2026-12-30T00:31";
