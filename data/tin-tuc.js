@@ -3,6 +3,42 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-30",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá xi măng tiếp tục tăng thêm 60.000 - 100.000 đồng/tấn từ tháng 1/2027",
+  "tomTat": "Giá xi măng tiếp tục tăng thêm 60.000 - 100.000 đồng/tấn từ tháng 1/2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOU5ndHVyUjFRU1pXeHptZDIwREkwbUlJNFNPczN4eWdvYXo1N09xRnpuamE1NDNtVE9DSTUyUUFqbUdmdDQ1NXR2N0R1WW5BT2h2WDU5MUxIeXdBQUNMQi13N3VUeE1rYlpLenEyVE9lak9ldVlVUW1vZ3c4LUtOek0tNy1DNVVyZTc5Q3BPd3c5MlZPaDdFbGVtcTFEYnpFNTdHVVZCQktKQmRGbG5ULUlXRQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-30",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 30/12/2026: Quặng sắt rơi xuống đáy 4 năm",
+  "tomTat": "Giá thép hôm nay 30/12/2026: Quặng sắt rơi xuống đáy 4 năm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp và Hội nhập.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0plSTJld093ZDBOZlBnQTFwY2RxUVhWZVRCMDRBOUdVY1JoME1HbWgwS2RrYVpWWTduTExsRXRpSWlTdnkxMHRqQ2RXZENvaTlNUDBTd1ExTEltak5tNG0yeGpFQWlQUXBlSUhQZTQ2dm9PUkhJQWkxMmQ5OW1XSEZkQWFhTzVJMTMyTExsQjNPWWhxdl9KU3FMcTRqQQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-30",
+  "chuyenMuc": "thi-truong-son",
+  "tieuDe": "Mở quan tài sơn đỏ dưới nền nhà, thứ hiện ra khiến chuyên gia sửng sốt",
+  "tomTat": "Mở quan tài sơn đỏ dưới nền nhà, thứ hiện ra khiến chuyên gia sửng sốt. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Sơn tốt mà thi công sai quy trình vẫn nhanh hỏng — đừng bỏ qua lớp bả và sơn lót kháng kiềm.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHhPeTJxZjZua3ZaQ1U1ekZjT3JORkIyV3VreXpqdFpGbUtwbjNIcXBsb2ZqbkU4aVJnY1B4eUhZTFBoeFNUVDk4amtOcXgzSlZCVkxsMklueUFoWlg3SXp1VDBrNGVhN0dCNmV6RGdzMmx0MXQzMWZOSWVhVndpWWsyV25yaW5aa2xIWWJseHEzUDQwX21B?oc=5"
+ },
+ {
+  "ngay": "2026-12-30",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Dự án điện gió đầu tiên ở Quảng Ninh cơ bản hoàn thành giải phóng mặt bằng",
+  "tomTat": "Dự án điện gió đầu tiên ở Quảng Ninh cơ bản hoàn thành giải phóng mặt bằng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFVnRDMzTk9KemxVS2IySjZ6czJCNW1oaUF4OXFzOVBfR3cwNmdWX1c2bWtCSTlIcHhTRmFZLUQ4SjFwbTVQVmg3YnBMbkZoeEJDLTNLQ0FQbVA4anNIcHdKOWc2NGlPX0tEMmdHSE9xVXkySUtDbEhKZ0R0bU5UamNBUS0yTTc0X1gyX2VFREQtZXhjd0p1WFhyMzFPOEg5d2xUbk01NGZ6TTF6VkNKdHFqWnZXUQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-30",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá thép hôm nay 30/12: Giá quặng sắt suy giảm do triển vọng sản xuất thép kém tích cực",
   "tomTat": "Giá thép hôm nay 30/12: Giá quặng sắt suy giảm do triển vọng sản xuất thép kém tích cực. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
   "nguon": "VnEconomy",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQS0wQWw0RW5ZcXpsQkZsTS1WYzd4aDZ3bVVzUXJ3WnN6MDlDT0hRaUl1SkhGcnVIR0s3Z1RybFBBVUxIUlR6UUprQlZZUUxDRnJabXJuNU9aYjY2RHZZR19OcW5KNk1sS1FUWTNYV3duQ2pKM1RuaVNQR3Bla3ZRVHZyUWNNc3BYWUUwN0w3Y2JvUERIRWJrbUNKVnlmQQ?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Huế mở rộng nguồn khai thác vật liệu xây dựng",
-  "tomTat": "Huế mở rộng nguồn khai thác vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Nhadautu.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Nhadautu.vn",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTdBR1VIcUJzVERtTjhFNGhXZU1JdjQzRVBUN0c4MVVSb1pLVnQzcTBRM0RHX1NqdW1EWHlWS2FYSHVMTkNZRzg2aEV3QWtHTzQyWWExYlZmQUhHY0lVZ1prOFpyc21lWUJ2Skc2M2Y5dUMwcmZ3cV9RdG9tbktiWElEams?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Thép Việt Nam được EU tăng hạn ngạch thêm gần 32.000 tấn mỗi quý",
-  "tomTat": "Thép Việt Nam được EU tăng hạn ngạch thêm gần 32.000 tấn mỗi quý. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Dân Việt",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0ZNdFFmMzB4OWNzRS11ZnlVdGIzbkVsRWVLQmNMdERsQzZTRWhFRnNHeExCMHdFVkw5elBFLXVPQ1BGeU1JbTliWk9PMUNucGFSUm00RXc0a1ZfWXlmQ203cDlqVVJYa09iSzVEU1VNTV9fbERqbXJoYjNtZ29lUGp4SDl3Z2o4N3k1UFJoUDNfY3V2b3l1T243akM?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh dự kiến kêu gọi đầu tư gần 18.000 căn hộ nhà ở xã hội",
-  "tomTat": "Quảng Ninh dự kiến kêu gọi đầu tư gần 18.000 căn hộ nhà ở xã hội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Pháp Luật Plus.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Pháp Luật Plus",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFphVW1CekRTTXBtUVFOSU9SUkxhT2ZZdzhwc21tZGJVTmQyYTlNWEozZTdfZTM0VkhvTS1WWHFoTzZSNHJoZXE0MGFKWFBUb2FyNzhOamRlNE9rMDVLU3BLaEdLbXJkMWRwcVp1RFlWalY1bml0OEZQQ0k5Q0QxQTlqdTdycWRzR3BLTWlxOHhrMEl1dk5PWUJield4N0lOS2doODZjeEY?oc=5"
- },
- {
-  "ngay": "2026-12-20",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Bất cập trong quản lý xây dựng nhà có nguồn gốc tài sản công",
-  "tomTat": "Bất cập trong quản lý xây dựng nhà có nguồn gốc tài sản công. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYlNyU0ZWNGtvOVdSUUNkTXhmVWhMRi1acUZYTWhUZlU4bEt2cy10bjdMTEl2WjhvUTNyS1h3elB1Y0E4X3g3RWprX1RnTXVGdjNleW9obTg1b1ZQN2NRSkZXMm85MW5pNHZmNEZHNFFRTy1MemNVaTk5aExBdWhxdUh2d2kza3Y0NUkw?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-30T10:43";
+window.TIN_CAP_NHAT = "2026-12-31T00:17";
