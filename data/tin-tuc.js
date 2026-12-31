@@ -3,6 +3,51 @@ window.TIN_TUC = [
  {
   "ngay": "2026-12-31",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Chủ động nguồn vật liệu cho các dự án trọng điểm",
+  "tomTat": "Chủ động nguồn vật liệu cho các dự án trọng điểm. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Nhân Dân điện tử.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Nhân Dân điện tử",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0ZqbGhpNEY5ZGZWR2tjS3pSMTNKR054Tk9pejhDYjVFSWtaZW9UUkZnSnlKckRFWUNGM2NmMnhBZHJwZzRFeWVBVTZCRzROQjdyNTU0YXZuNjZfRFNDeHRwTzJ5NE5DTkZ3QnYzbEo1MVNRbmNPR25Ud3ZBeTJ0ZVV4X29nZ29PQXhCVA?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Hòa Phát nâng cao năng lực sản xuất thép chất lượng cao",
+  "tomTat": "Hòa Phát nâng cao năng lực sản xuất thép chất lượng cao. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Thuonghieucongluan.com.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWlJSWl3YWtCOThLR0NSTDZlLXgzR3g0WmxLbkxqX2tydlpXLWdVWTVORUxoM0JmNG9jSGt0TW42Qng1cWJpNTMzcUZmVHo4VzB1ZDVGWEFNX2dpU1ZDZjBPZHBzWW80OUJFVGgzMFA4X2g1SVNuc2paeXNTRGFOWW1ETHZsYkk2R0xpejNCcVpLU21CRGlxUGwzcnRybkx4NVE5Zg?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "thi-truong-son",
+  "tieuDe": "Từ những ngôi nhà Việt đến thương hiệu quốc gia: Khẳng định giá trị của sơn JYMEC",
+  "tomTat": "Từ những ngôi nhà Việt đến thương hiệu quốc gia: Khẳng định giá trị của sơn JYMEC. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeF.",
+  "gocNhin": "Mua sơn nên kiểm tra tem, mã QR và mua qua đơn vị có địa chỉ rõ ràng để tránh hàng kém chất lượng.",
+  "nguon": "CafeF",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE43RERvM0dtTFh5X0xKRkU3S2hGdGduOHhFU3BBWHdjWUwyei1tcFUwWEk0RGpZZ3F1SGlOVW5ZWmVsWFJZRVJfX2x4My1qWkRIbUVGbGdFYXEwYXNFcmloUzlCelVrZTFlaEdpTUxQaDhyNHNfZWt3d0JoM2NTMzh3bzBwSDRkZldNRjlycG1TUTI5OWthU19sM0I1NFRTN1ctcHJFV3ZqeGpNMkRrdU55LVV3cENSejdNaQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "‘Dân có đất ở không được xây dựng nhà’: Xin lỗi dân và cấp phép xây hơn 3 tầng",
+  "tomTat": "‘Dân có đất ở không được xây dựng nhà’: Xin lỗi dân và cấp phép xây hơn 3 tầng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Báo Tuổi Trẻ",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVRpMDF5cHRlYkk2SFRLR0MyRXBxemt5VXhwdld2dzh2dU10VmVnMzA5Y1MzR3BKRWF3Wjg2d0d3dkhGZFNDZHlHLTVNY3ZXRnp0RDBfQWNvZGVZWlZjQmJCVTRTNGhKMC1lUVBjSWJHRnZwbkVMUzJibnpncnhCMVhVbDFFcmRDRUNzbXNBb1YwUUN4UGtjQ3l4SjJpdkpZcGJpWXh4R2VTbnl3cWYxQW5pbUptcjQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "Giải mã bảng màu trên trang phục Ca Dong ở xứ \"ngàn cau\"",
+  "tomTat": "Giải mã bảng màu trên trang phục Ca Dong ở xứ \"ngàn cau\". Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ thethaovanhoa.vn.",
+  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
+  "nguon": "thethaovanhoa.vn",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUR0WHh5OTk1YXRLZEtTTzdXampQdUNibVhsUldnV2ZuYnExdkVOZ2pBUURKcFhLU1Zad0JwYUVOXy1mdWdlajNPaWxjZmEzYi1jZzlNeGpPMDZ2WVhTM1JmazRCLW9GcXdIYkwzdkItOHp4cWtzOGNoaS1MbUxVWlVTSU1PalR4d25PaDBSeXdKb0hGbU9jYlhsZUtYcXNNQnJn?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giảm áp lực thiếu vật liệu xây dựng tại Đồng bằng sông Cửu Long",
   "tomTat": "Giảm áp lực thiếu vật liệu xây dựng tại Đồng bằng sông Cửu Long. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công Luận.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -494,51 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Báo Xây dựng",
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNld2TXRpc1MzU2VHWmVVUS1wY0dSZnEyWlZUS3hGUXNfUWV3dVZDNzVBRDdUVTdkdHJWU1ptZlplVVFWOVJLdzBmVVhHTnpwUTQwNVRDMG15dUFwSzRXaE14bm9rYjVnbTVqMVZmel9uZW1pWEpkVkljYU15c0Rhc1lFRGZJM1FSNzR5aE5BQXNTSXliT3JvSFc4eV9iUDFPYUkwbG1NTzR4d2JWYzMzMHl6QlN4Vkg3YTlyd0lDWWdaT1VXQ0RHaQ?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đại gia thép Nhật Bản rút vốn khỏi Formosa Hà Tĩnh",
-  "tomTat": "Đại gia thép Nhật Bản rút vốn khỏi Formosa Hà Tĩnh. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VietnamBiz.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "VietnamBiz",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmJZRnJ0M2FWNXhEN05xb1c4czY4ajNGSDBkNnBSTElnam1EX2VFMEhaRml6cFg3RnR2M21OS2VNMGpib0VFb2pPSVJEOUlVVEdMUU9SUUJoTGtXOHc3TFFDak15U0JKNS0tekN3VF9TTlFJVFk2eVFnSTA4T0lXVXdhRDUwRkN3VkozaENKbFo2RkRvWVdN?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "TS Trần Thiện Phong: Có trường hợp người dân bỏ tiền tỷ xây nhà 3 tầng, được cấp phép nhưng khi thu hồi đất lại không được bồi thường",
-  "tomTat": "TS Trần Thiện Phong: Có trường hợp người dân bỏ tiền tỷ xây nhà 3 tầng, được cấp phép nhưng khi thu hồi đất lại không được bồi thường. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Người Quan Sát.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Người Quan Sát",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTm0wRTJsTllISnlFY1pNbGU0S3YySm9tNDJqUDZha2FoeFRFSkxKZEkxUHVqX1J3QVBaUHI0YUFlVlplSGZ0SzI4M2Vra0pRZll5VTJIakZjeHRteHZSRUs5WllNMS12aGs3UThWV2Vmc2QxbnEzYUNGUHV1cEFxZXp5TzZIWUZGUDloUGkyWnd5UzhfR284eklJSlZ1SXBIQkhpSkdYVW5zTDhZdjdEUU1hcHFZUUd5WnZUeGpKd2hNUGYyZGFuZzY2VHNJcnZiOEk1eHk5bUplbG9GelRmOTlUWjJ6RDVGeTFyVC1HQ0ZnZnp6R3NFSmxtVQ?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Nghịch lý ở Bắc Ninh: Người dân có sổ đỏ nhưng không thể xây nhà",
-  "tomTat": "Nghịch lý ở Bắc Ninh: Người dân có sổ đỏ nhưng không thể xây nhà. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VOV.VN.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "VOV.VN",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVVJN3lYMHR2UFlPbTUxZ3dGMTBqV2ZRUTVFMWR3bG51UWVaOUlrRGJOX3VlX3BqOVVIaTJkYWZ4MW5uaUZCNm1IXzF4dmF1SW1lSVh2VVB5SDVXclIzckNKdzhEUjJaZV9YclFhRy02QXZ1Y3hNbXVHYXdmNm1BT0p2WGQ4WjBvWVd2ZUNJSzNTQU9hS25pT3ZaMlN1X3FtZDNj0gGoAUFVX3lxTE5HNGV1dzNZek1PU040NUtoRXF5elZRSzZRYk93ZGZfelZRZk9hWjJpWll5S1R4akJabUFneWdGTHY3Q2Z5SUMyWTI4NjRhNzRMSzd6dEJzRWU3NU0tVDViNG1ReGp3S2loQlk0RDhYMXZHZjhtVGdhbEgzTEFFZjNidGM1SFVpci1USGl6aF85d3gzVkhMSGhGUlFYSzNWVmFMcXVCODFEWg?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh dự kiến kêu gọi đầu tư gần 18.000 căn nhà ở xã hội giai đoạn 2026-2030",
-  "tomTat": "Quảng Ninh dự kiến kêu gọi đầu tư gần 18.000 căn nhà ở xã hội giai đoạn 2026-2030. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnFieUlBTU5oUkV5UVhzYlFuajI4UFN4eEl0QzByZkNBaVh1elV1dTBJSXZFUGtWS0I2WTR1VDZlUFdpZjZTbThidmwwQU5scXZneWcxdjVyTXUzTnMxS3FYMDFabElIZzV1T2piT1V5U2l3UHBpTFhtLWM5d1FVM2VhdHlIbzVsN25ndVF4S1pFZHpKYVJFUnJXSF91bld0RjdOZ3RlZFZnbUpTZ3VXRks3aTN1eFFPS1VHUw?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Chủ động nguồn cát xây dựng, tạo dư địa phát triển hạ tầng Đồng bằng sông Cửu Long",
-  "tomTat": "Chủ động nguồn cát xây dựng, tạo dư địa phát triển hạ tầng Đồng bằng sông Cửu Long. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1NzRVBvVElVN3J4OTRmaDVpX095bkxpWmc3ZWxWM0RJc1NnY1d3cTdzTUlBVDVfZG4zamFqaEVaN2J2RXQtMmVmZHE4XzFFeEFwWkxWcnZ3YWpvWU5RN2t0RFhOd2NUZzJ3c3Buekk2Sk5KWTJrdEE5QlZoTTg5YnNHc3paeDJYX0RoVGN6bEVLaVhuWXMydWQzQVdXYUVmSHlEOWRGbw?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-31T10:51";
+window.TIN_CAP_NHAT = "2027-01-01T00:30";
