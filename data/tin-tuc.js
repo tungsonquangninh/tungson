@@ -1,6 +1,33 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giảm áp lực thiếu vật liệu xây dựng tại Đồng bằng sông Cửu Long",
+  "tomTat": "Giảm áp lực thiếu vật liệu xây dựng tại Đồng bằng sông Cửu Long. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công Luận.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Công Luận",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2UxdUtiU1RzOTVGd1YxWkFrOUhhVjlodURVS2RfM05hVjlGZTRwZjktQTI0N1I1UmdtRGxJUHhUdVRiQzNyUlQ1enNPaWR3b0NSUUNuNDdqUTM2bTRuYjk5cV9HT3dnakJYWE9fQVJYVDM4WVBocm9iSnYyWEM2eEtyU1B5SHlWTkE1SnpCT083ZHFHLUhhWGJ2Rm9EZ25J?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá thép hôm nay 31/12: Thị trường quặng sắt chưa thoát đà suy yếu",
+  "tomTat": "Giá thép hôm nay 31/12: Thị trường quặng sắt chưa thoát đà suy yếu. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ thuonghieucongluan.com.vn.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "thuonghieucongluan.com.vn",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONTdBd0ZDZWk1QkNXQ3hZcF9sbzl3NXNqT0R4RkVMZm9sZjRJbjI3ZzRnT1l1dzVGR0hueWhVUkRnM1I1WkJidW92Tk14QWo5b1czV0Rfd19nbUFhYmVSSV9WXzZHWHJ0V1F0d1Q2YVJsWGcxeWw1eDZTQ0VzZk1sdVRqN3o0ZFlOYjBjQjJhOG9pVW1SRkRqU2RtaHk0bkpOMTZod3pTRmg3bW5oWFowX3Bn?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh có 21 dự án nhà ở xã hội, tiếp tục tìm nhà đầu tư tại 11 khu đất",
+  "tomTat": "Quảng Ninh có 21 dự án nhà ở xã hội, tiếp tục tìm nhà đầu tư tại 11 khu đất. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Dân Việt.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Báo Dân Việt",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcllpTjJqeWVHMW9jZ1FvdUU1VHZDQmg5bzVfbWFNaXhIc01SdVV0NEMxa25Jc2VVTWNNWVNZTG15SHNBbDNta1FhdmtoMktVZUhRT05XanlQekVaNDJacDkwZUZNa296NzctLVZJa0tlUGxrMXd3ZWVfRk43elNCY2dmRDdSSjN6OFN1cTJPaHpNaHE5UTNNNEo0ZUlqV1h1NGFoODEwQUtmbUE?oc=5"
+ },
+ {
   "ngay": "2026-12-30",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá xi măng tiếp tục tăng thêm 60.000 - 100.000 đồng/tấn từ tháng 1/2027",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1NzRVBvVElVN3J4OTRmaDVpX095bkxpWmc3ZWxWM0RJc1NnY1d3cTdzTUlBVDVfZG4zamFqaEVaN2J2RXQtMmVmZHE4XzFFeEFwWkxWcnZ3YWpvWU5RN2t0RFhOd2NUZzJ3c3Buekk2Sk5KWTJrdEE5QlZoTTg5YnNHc3paeDJYX0RoVGN6bEVLaVhuWXMydWQzQVdXYUVmSHlEOWRGbw?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Sân vận động 60.000 chỗ ngồi, lớn gấp 1,5 lần sân Mỹ Đình do Vingroup xây dựng, đang lắp màng xuyên sáng ETFE trên mái vòm thép khổng lồ nặng 8.600 tấn có thể đóng mở trong 20 phút",
-  "tomTat": "Sân vận động 60.000 chỗ ngồi, lớn gấp 1,5 lần sân Mỹ Đình do Vingroup xây dựng, đang lắp màng xuyên sáng ETFE trên mái vòm thép khổng lồ nặng 8.600 tấn có thể đóng mở trong 20 phút. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlFDZEhrUElCbzgzTjRtMzlhZXd3Z3d6bE1LZjZuSzVGV2pQUVpHcnJEbFBVVm9VME01LXhwRl9NUUZmM0ozQVNOZzNEb1JHSTlneV90UlByQ1FEYlR0dHZxdnZfYjR6cHd1dzd6RFZLTGtmT3JzV0FxR1lUbVVKTmlqcExxZ2FyZmlXa056cmczSFRtMjNJaUNfU29ERXRBc3MyRnNB?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "xu-huong",
-  "tieuDe": "Nhà cũ, nội thất cũ bất ngờ thành xu hướng thuê nhà năm 2027: Hội ở thuê giờ chỉ cần một thứ!",
-  "tomTat": "Nhà cũ, nội thất cũ bất ngờ thành xu hướng thuê nhà năm 2027: Hội ở thuê giờ chỉ cần một thứ!. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Kenh14.vn.",
-  "gocNhin": "Muốn hợp xu hướng mà không lỗi mốt: dùng tông trung tính ấm làm nền và chỉ chọn 1 mảng tường làm điểm nhấn.",
-  "nguon": "Kenh14.vn",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHpqYzFjMTN4bEo5bEVVbTBzRllGdjd3UU82bDk2T3VyQ2FqZ2ctQXd2Vk5MS2RzZFAwRXFrdXVmV19la25OYzRqZ2pwSF8wVUdldHRBMjZJTldBSkJMZVpjMWJmMVpnMGl5TFQ0eThJMHl6YV9LVzR1LTVobkE3X2RTOWhEa1R3aTI2NmpWQmF0ajN0TDh2a0MycmhsSzQtek5hLWowTWI3SXVqWFhxX2xMNUZPbEFSQmQ1UkQ4TlRUNXhwbXRHZTNwTQ?oc=5"
- },
- {
-  "ngay": "2026-12-21",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh huy động nguồn lực lớn để phát triển nhà ở giai đoạn 2026–2030",
-  "tomTat": "Quảng Ninh huy động nguồn lực lớn để phát triển nhà ở giai đoạn 2026–2030. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VnEconomy.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "VnEconomy",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQS0wQWw0RW5ZcXpsQkZsTS1WYzd4aDZ3bVVzUXJ3WnN6MDlDT0hRaUl1SkhGcnVIR0s3Z1RybFBBVUxIUlR6UUprQlZZUUxDRnJabXJuNU9aYjY2RHZZR19OcW5KNk1sS1FUWTNYV3duQ2pKM1RuaVNQR3Bla3ZRVHZyUWNNc3BYWUUwN0w3Y2JvUERIRWJrbUNKVnlmQQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2026-12-31T00:17";
+window.TIN_CAP_NHAT = "2026-12-31T10:51";
