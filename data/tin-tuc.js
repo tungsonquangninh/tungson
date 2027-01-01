@@ -1,6 +1,42 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2027-01-01",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Giá kim loại hôm nay 1/1/2027: Vàng thế giới phục hồi, thép và quặng sắt giảm giá",
+  "tomTat": "Giá kim loại hôm nay 1/1/2027: Vàng thế giới phục hồi, thép và quặng sắt giảm giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Tạp chí Thương trường",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW03aXhrdkpaOXZDSTRmTzJ6OXBPazlidDhwdjNpVDhoWWhnWE1jQW93VjVxWUstUFhtV05pUDZia0dvSm9zcDdJZmpCOHNrLWx0N0xNWmFzMlRMOWFsMmJtbjdkNmFQQ0VRVkhLbFlnbXhaNzBWRDQybGdBYXZfM201bDhjT25sMUZyZV9GTTFzYUNjdEs0eC1YclJrTVBRZnI2Nkk4WjdZbWtZcXpMRGU4UlNLQm9wRkV6MzBtQQ?oc=5"
+ },
+ {
+  "ngay": "2027-01-01",
+  "chuyenMuc": "xu-huong",
+  "tieuDe": "5 xu hướng màu sắc phòng khách nổi bật nhất năm 2027",
+  "tomTat": "5 xu hướng màu sắc phòng khách nổi bật nhất năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ VTC News.",
+  "gocNhin": "Màu trên bảng màu nhỏ thường nhạt hơn khi lên tường — hãy thử 1 m² trước khi quyết định.",
+  "nguon": "VTC News",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREJUZnRxNVlQS3d5anFvV0ZlRjMyV2drN2hQbmhZUm9fdkVxS0ZmUVE0WWlPLV9nOXB6WW52ZE5ET2RXcGRLY1NKUHdVMlZ2Q2N3YTQtODRaYVdrRGU0UlFvR2pheXh1OE5PWjA5YWtvc1hTbkNHeTI0Nm5uM1AwR19WY09iYWQyVXFveHM3Yw?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Quảng Ninh tìm cách tháo gỡ điểm nghẽn nguồn vật liệu cho các dự án đầu tư công",
+  "tomTat": "Quảng Ninh tìm cách tháo gỡ điểm nghẽn nguồn vật liệu cho các dự án đầu tư công. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmVTR2g2ZVdiT1FJRDNkSFVXeFNKamdpQWwxQ0FHZlNHOURmS2tfQUxzMFd6czdqYnU0LUM0endFZnFRNGFKYmlIQ3hCLVBiZUtyYjd2bVQ2d3JtS0kzVEtGNy1wb3NqU0M2alYySkYtNjBJXzExeE5vVmFaaFI3RHFYU2ZVcUp2V3VfNmNDaW9JcjJFTXlMZExuaGVwd0FLcGI0UlNsdHJSZjR2WWxRY2xlOVF3N1dPaGhJbFBjT0ZqUQ?oc=5"
+ },
+ {
+  "ngay": "2026-12-31",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh công bố 11 khu đất kêu gọi đầu tư nhà ở xã hội và nhà cho thuê",
+  "tomTat": "Quảng Ninh công bố 11 khu đất kêu gọi đầu tư nhà ở xã hội và nhà cho thuê. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "CafeLand",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFU5MEUxYUlNTUFtU1FvWVhaUGd2T3RCQmNWUmZUNlM5SVVGQ1R3VjJEdWJ5eDUzTjF6MHp5TmlnNnk5X2RsUVkyVG9QSkkwZk1PT1RVaUxrSnJaOHBaSERCN3F0d0x3c1gtTFpjSU9fWEJDcDU1Zl90cFJaR21jSUZPX056aGtJSllVUTNneWpFX3VnZGhzMzd3b2hCRzVMSHBDUnVYR3JVRExEaTRYMGExSQ?oc=5"
+ },
+ {
   "ngay": "2026-12-31",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Chủ động nguồn vật liệu cho các dự án trọng điểm",
@@ -503,42 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVJ5Umc1UVMtbWtrc3lTbW9IWElYMV9fSDJXTnJmMkF6VnpHSEpDcW1nbzQ4TXBVYmlLMGFuTVRXV0FteTdULW5ia2pISklPVUFFZFp4UTVDd1F3blFnRld2djI3Wm9SRU4tZDlVcF9ZRlF0UGFkNUtsTEJ4Z3FKWnVXUmpoMlMyU3BRYjRrenlhbWZfTlk5VUhfOG1XMWkzT09FbnQtS09vN2h4?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đấu giá nhiều mỏ khoáng sản, hạn chế thiếu hụt vật liệu xây dựng tại Lâm Đồng",
-  "tomTat": "Đấu giá nhiều mỏ khoáng sản, hạn chế thiếu hụt vật liệu xây dựng tại Lâm Đồng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tin tức và Dân tộc - TTXVN.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Tin tức và Dân tộc - TTXVN",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2RsMWluN2otYk1YSkpoMVBWN0dsQU9IVHdONjZHQUs1T0JoeFlJQzB0b1R0M3NzRk9EWXpnd25idmZ3eFBSUjIxYUNsc0VxVG1Ob2ZFWVk0ZmpZVm5nNmZySTdXOWxmYXZKaXJ1cmFyeUp3XzU2Tlg2ai1TdGI5WFBMTnlWQW9lM1FjMlVtT21wZUs0d045MzQ3dGJOOWo4c3h2YzVFcTJySXVIUHA5XzFaLXE?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đại gia thép Nhật Bản rút vốn khỏi Formosa Hà Tĩnh sau hơn 11 năm đầu tư",
-  "tomTat": "Đại gia thép Nhật Bản rút vốn khỏi Formosa Hà Tĩnh sau hơn 11 năm đầu tư. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Tạp chí Thương trường",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRNT1g0V3dBd0s5TWRNbWFlUk5seHI2QWhheVBWYmQxZGFjWmRHcEpXWnl6TE5pX0tSb3NvUUY3TDdfYzBZcFRWRzJ6N0taandLMzB1TEVPZXNQTmwwUnJQVVRkWnlWZUNFUWdTRzBURVFOeWZrYlFFUHFNSjRSN0hrQUhwMjZSM3pOX3pVbDdiREdteGlxZ1VsLTBBVk53UG1vRE8yMlpwcnpQVVFJVHNEeHh3Wnho?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh dự kiến dành hơn 25.000 tỷ đồng phát triển nhà ở xã hội",
-  "tomTat": "Quảng Ninh dự kiến dành hơn 25.000 tỷ đồng phát triển nhà ở xã hội. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Pháp Luật Việt Nam.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Báo Pháp Luật Việt Nam",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzRIelJzTXQ3YzhLRmxVcnVzSlh5RXByWDhpTldaLUw3Q0pEMzdpMnhJb3l0NGN6N0wzUnk0ZUtLYWRYV0tvb3R3dEppOEVhZnJPZllZTWNBTkNNenhOVTBxSkNka3F2bGZQZ2RKYnFxZ0NvUmszdWlNNUJWZVplcGtLS0llZUQ5UnhHVndxLWZPc0l3dTNFR0ZIUFRXZW9KclI3b2Vjaw?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Đà Nẵng: Đẩy mạnh kinh tế tuần hoàn, số hóa toàn diện chuỗi cung ứng vật liệu xây dựng",
-  "tomTat": "Đà Nẵng: Đẩy mạnh kinh tế tuần hoàn, số hóa toàn diện chuỗi cung ứng vật liệu xây dựng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Xây dựng",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNld2TXRpc1MzU2VHWmVVUS1wY0dSZnEyWlZUS3hGUXNfUWV3dVZDNzVBRDdUVTdkdHJWU1ptZlplVVFWOVJLdzBmVVhHTnpwUTQwNVRDMG15dUFwSzRXaE14bm9rYjVnbTVqMVZmel9uZW1pWEpkVkljYU15c0Rhc1lFRGZJM1FSNzR5aE5BQXNTSXliT3JvSFc4eV9iUDFPYUkwbG1NTzR4d2JWYzMzMHl6QlN4Vkg3YTlyd0lDWWdaT1VXQ0RHaQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2027-01-01T00:30";
+window.TIN_CAP_NHAT = "2027-01-01T10:59";
