@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2027-01-01",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Bộ Xây dựng ban hành thông tư về truy xuất nguồn gốc vật liệu có mức độ rủi ro cao",
+  "tomTat": "Bộ Xây dựng ban hành thông tư về truy xuất nguồn gốc vật liệu có mức độ rủi ro cao. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Xây dựng",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTHl3TkhhQjFrSnJwWmlxSk1uN1EzbXU4RHlTZkUwOTA1c3RDNGhpcWNtMklRc0FRT0FvMTJRSkkxYXZyTzdCWmNOaERsaGptNXZEbXFfNV9oaFRvWDI1VFhvY2p2UVpnZGllVXRBcE9WcjZwcVdtMHp6cEh3aVM0bmxTbFNWd0pvRXpqaEswVzE1MzdxRHVpQkJjam1EM191czNXVWxPOUo3MWVhUGd3U2otRHBTZVBRY0d2eEVCYlpBSGpEbUE?oc=5"
+ },
+ {
+  "ngay": "2027-01-01",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Trung Quốc xây siêu cầu vượt biển dài 55 km, dùng khoảng 400.000 tấn thép đủ dựng 60 tháp Eiffel, đóng 120 trụ thép khổng lồ nặng tương đương máy bay Airbus A380 xuống đáy biển",
+  "tomTat": "Trung Quốc xây siêu cầu vượt biển dài 55 km, dùng khoảng 400.000 tấn thép đủ dựng 60 tháp Eiffel, đóng 120 trụ thép khổng lồ nặng tương đương máy bay Airbus A380 xuống đáy biển. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ SkyDoor News.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "SkyDoor News",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY0F4bGZHVDZIWEp4cmowaXEyTWc2OG9HUEgxeE5yQktDRWZxOXRRQWRsbVhLXzVrNVRlVzM0STYtRlBKSXRuOHVUcFlIQkRpcmVxSm80a3lHVEhGNWRxeGNhdzA0UzFqZW8wRGVoSVJiSlVzLVpHVEFSNi15bVJITGNNZ1Zib3FvbmJQSUtvZzVKcjlIMU9GbHREUE9KbmhkbTlPMThR?oc=5"
+ },
+ {
+  "ngay": "2027-01-01",
+  "chuyenMuc": "phap-ly",
+  "tieuDe": "Người xây nhà trên đất nông nghiệp có cơ hội làm sổ đỏ trong năm 2027",
+  "tomTat": "Người xây nhà trên đất nông nghiệp có cơ hội làm sổ đỏ trong năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
+  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
+  "nguon": "Laodong.vn",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjhOYXZHcHhqSzV0NFBCaFFubjc4TmNLRzdMY25YWF9qeUs4OHlvSkU3bk50U1kzWlM3NG0zTmZpbTZZeFlJUWtrajU3cWN1RzBSTVlTeGtCYm9jLTdKZXgzbDh6eFRQdk4zRXdkYUI0S3FmQnRiYTA0NnlfdThrLS1qUVp5SjBzR2ZZck1UZWlDQzB3TGlPMlZxanJBTzNqVGVqbTMxa0NCekpEN1BxQW1HTQ?oc=5"
+ },
+ {
+  "ngay": "2027-01-01",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Giá kim loại hôm nay 1/1/2027: Vàng thế giới phục hồi, thép và quặng sắt giảm giá",
   "tomTat": "Giá kim loại hôm nay 1/1/2027: Vàng thế giới phục hồi, thép và quặng sắt giảm giá. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Thương trường.",
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
   "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTI0TFFLMDY1N1RvQlJJS3JmdGNyMU8zeWE3NVZfUzVXYmRWVERNT05VY18xZVZER0gzOURFQVNUck8teUZNamxKaFVMM3dXZFBQTFV0aEJTa1pqMWxJakxHUjh5cHp3M2o1Z2NzRTIzM19BYjNOQVByRjItemhzOHAxYUxvUXVJZW1NdElGTWRkcXBJelhiNTc5SFV4WHVIYUtSRlJBQmRfUmNZMWxtTkV5WQ?oc=5"
- },
- {
-  "ngay": "2026-12-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Hôm nay xét xử cựu phó chủ tịch tỉnh Lào Cai và nhiều cựu lãnh đạo ngành thép",
-  "tomTat": "Hôm nay xét xử cựu phó chủ tịch tỉnh Lào Cai và nhiều cựu lãnh đạo ngành thép. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Tuổi Trẻ.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Báo Tuổi Trẻ",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVXNZbGo1c1BsNEwyQmZoWV9HTWd1QWdndTQ4cVZrTVF4eUw2dExrek5IZjRZaTRCbEtuTjc4a3F6TjBYQkVwOThBNXpDYVBVbmhzaXVVeUstSHNtei1UTG5VNV9JTnhXZlJOMDlJOXpmNnozWkFlUDY2UXVDSlR6aVNvb0hPZ2RwTlJGMWZxUkp0TURCS2FDMzlCdEh6ejZETlpwWV9zenlxTTduNmxBN05mSkdxQ0N0bFd3?oc=5"
- },
- {
-  "ngay": "2026-12-23",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh vượt 9,1% chỉ tiêu phát triển nhà ở xã hội năm 2026",
-  "tomTat": "Quảng Ninh vượt 9,1% chỉ tiêu phát triển nhà ở xã hội năm 2026. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Laodong.vn.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "Laodong.vn",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEVoU1E4NkwzaVRTRG1NTXJERHZDdjFFV1E1UFdnSVNXV2tMSXdvbWtxRTB5UlNQd0N4T1JOTkFqZEk2bkJIMnlna2RFTGNXTDRNT2VNSEdCcHNTa1FiVFBzVUxVNjNGeVNmYmNQaDJWSnBKSG5nZXh6MWNQR25ZM002STFyRW41YzdybFpTb2RxN3FDWFNrZENJdl9uLUc5ajhrNjVwVQ?oc=5"
- },
- {
-  "ngay": "2026-12-22",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Hậu kiểm phòng cháy, chữa cháy: Phải thống nhất kiểm tra vật liệu hoàn thiện công trình",
-  "tomTat": "Hậu kiểm phòng cháy, chữa cháy: Phải thống nhất kiểm tra vật liệu hoàn thiện công trình. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVJ5Umc1UVMtbWtrc3lTbW9IWElYMV9fSDJXTnJmMkF6VnpHSEpDcW1nbzQ4TXBVYmlLMGFuTVRXV0FteTdULW5ia2pISklPVUFFZFp4UTVDd1F3blFnRld2djI3Wm9SRU4tZDlVcF9ZRlF0UGFkNUtsTEJ4Z3FKWnVXUmpoMlMyU3BRYjRrenlhbWZfTlk5VUhfOG1XMWkzT09FbnQtS09vN2h4?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2027-01-01T10:59";
+window.TIN_CAP_NHAT = "2027-01-02T00:42";
