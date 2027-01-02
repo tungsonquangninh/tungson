@@ -3,6 +3,33 @@ window.TIN_TUC = [
  {
   "ngay": "2027-01-02",
   "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Hà Tĩnh công bố giá vật liệu xây dựng chủ yếu tháng 5/2026",
+  "tomTat": "Hà Tĩnh công bố giá vật liệu xây dựng chủ yếu tháng 5/2026. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Cổng thông tin điện tử tỉnh Hà Tĩnh.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWERCcElEUGgzbExnSzFGUndUX2xMb1RFYVRYUU1FdkJUNDVOUXFHdExxa0NaMEZyaVlvbXVDemtCbEEwd3FERXhIVE5aNFZDT3IwcnJfYnNNSWpaX1FVbUZ5NzctWjB3eGxzMzVsMGNOTHVOMHU4TmFVTmJXdWx2VTRzM3R5UG9GUDBDNkk2Q0ItUQ?oc=5"
+ },
+ {
+  "ngay": "2027-01-02",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Khát vọng xanh trên vùng 'đất thép'",
+  "tomTat": "Khát vọng xanh trên vùng 'đất thép'. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
+  "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
+  "nguon": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yU0FwS3ItZEdLY0hNZ1NGQm45M2w2aXNTaUJkZzFaSkgxbloyYk1pb3RJcW42bkRkLTJrazFNMG0wNVcwSEh3dnQzQmZpeVctZWptT1FWbWJhYVZjVVJpMTBkRUxKZkE?oc=5"
+ },
+ {
+  "ngay": "2027-01-02",
+  "chuyenMuc": "quang-ninh",
+  "tieuDe": "Quảng Ninh khởi công mới 2.334 căn nhà ở cho lực lượng vũ trang",
+  "tomTat": "Quảng Ninh khởi công mới 2.334 căn nhà ở cho lực lượng vũ trang. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Doanh nghiệp & Kinh tế xanh.",
+  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
+  "nguon": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhxQ2lkRC1xYVkyeWxfU3RwYVotRjIzWjJRS1hIYWxmeFlNdzZVUzdRNG5CZUIxOGRHWnFMbjdzR0sybVRYUGdWcXlOSlVBcnJNUERSNnMxWUdfa1JVOGVzUWRWdFdMa1lzS1BGUWw1ZDBjalA5YzZXZ0paeTR3ZUFYLU9ybVpwUnhSRU5IRVhYRkx3d0JfUEFpSUx1UWg0cVM0TUdfVG9ERDg?oc=5"
+ },
+ {
+  "ngay": "2027-01-02",
+  "chuyenMuc": "gia-vlxd",
   "tieuDe": "Ngăn tình trạng găm hàng, thổi giá khi thị trường vật liệu xây dựng biến động",
   "tomTat": "Ngăn tình trạng găm hàng, thổi giá khi thị trường vật liệu xây dựng biến động. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công Luận.",
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
@@ -512,33 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Giá vật liệu thay đổi theo từng đợt — nên chốt báo giá và đặt hàng sát ngày thi công, so sánh 2–3 đại lý tại Quảng Ninh.",
   "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhQOVNNeG1OX2puWEJ1TW9SUXVBY25DZnVLTnBJcndJb3hKcXFrUzlRUWlRMkp3UXB1SmY1bkl4ekQxMGtIN3JKTk85cUxmR0ZMbVRHSkFqdXk1YWtfVGt0T1E3YnBqbS1TNWdCaWVfNy01RHVLRzEwcmRmQm82SHplTm40elBaaEdfMWFUM1NPbVNPVTJneFh1U0R1cWNYazRES2ljWFZsU0JhemtZenZRa3k?oc=5"
- },
- {
-  "ngay": "2026-12-24",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Quy định quy mô, chiều cao công trình được cấp phép xây dựng có thời hạn",
-  "tomTat": "Quy định quy mô, chiều cao công trình được cấp phép xây dựng có thời hạn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Vietnam.vn.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEJjZURGa1p4MXNZajBPZEdveFJRSFBLajlVclJQZzNMeGhQX2pSb2swNHFiOU5GWEVNREswX2NpQ0ZwWU8tRGV5M19TQWlhYTVhVGZldGxQTFI3STdQTVZJWTdQS2FMOEg2dk1nVXFxY3R0elp4T3REN2lkMTVUS2kzTjhCUVd0anRYT01rSlh4Wm5zWkJ3Mk1n?oc=5"
- },
- {
-  "ngay": "2026-12-24",
-  "chuyenMuc": "quang-ninh",
-  "tieuDe": "Quảng Ninh rà soát việc chuyển gần 1.700 m2 đất tái định cư thành đất nhà ở liền kề tại dự án Đồi Ngân hàng",
-  "tomTat": "Quảng Ninh rà soát việc chuyển gần 1.700 m2 đất tái định cư thành đất nhà ở liền kề tại dự án Đồi Ngân hàng. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ CafeLand.",
-  "gocNhin": "Khí hậu biển và mùa nồm của Quảng Ninh đòi hỏi chống thấm kỹ và chọn sơn ngoại thất chịu thời tiết tốt.",
-  "nguon": "CafeLand",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZHk3emhtU05PZndhNUU4VE9taTVabHFqTmtselJyN3pvV19zTHJqUnNZQUZWZnU1UHE1dWlVd3hEU0d6eDI5cXFUcHY0V1Z1OTNTaldTQmpTUUo1MXhib3R2YnpZUHlHQ1pmRnN4dDU3YVdta01kNUl2X3U1QzdnNGVKa1pPWGo3VHFMbHZqWGpKckMyTy1wdm9pQ0NQRnhqQmNWTDBvcldCNXBzOHliS1hETXhfU3NoLXp1NnU2Yk9nY044WWwwUUQ1SFFMN2hhYVVKczVLOFBBcmhWQUhJ?oc=5"
- },
- {
-  "ngay": "2026-12-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Nhiều doanh nghiệp tăng giá bán xi măng từ đầu năm 2027",
-  "tomTat": "Nhiều doanh nghiệp tăng giá bán xi măng từ đầu năm 2027. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Xây dựng.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "Báo Xây dựng",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkttdXVGU1J2MjNJMXRrTUlGc2lQQVJYRnVVbDdacGFZTFk4WTE2SnFfU1RGVm8tWWE1Y190OUlaTnlBY3hGdVpvT0tDc09uUVc5el9pbHRPMUFUR29mT0d1LTVobGljWlVaYjZoTmxXaTh0V0lEQjBoVFVoUjNod2FFazlVSDNGRVFCd2NwcE50SWpOTjFzek9zT1hxcjdUbWc?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2027-01-02T10:40";
+window.TIN_CAP_NHAT = "2027-01-02T23:35";
