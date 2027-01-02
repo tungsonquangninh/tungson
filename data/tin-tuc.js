@@ -1,6 +1,24 @@
 /* ĐIỂM TIN — được cập nhật tự động 2 lần mỗi ngày. Nội dung bên trong [ ] là JSON. */
 window.TIN_TUC = [
  {
+  "ngay": "2027-01-02",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Ngăn tình trạng găm hàng, thổi giá khi thị trường vật liệu xây dựng biến động",
+  "tomTat": "Ngăn tình trạng găm hàng, thổi giá khi thị trường vật liệu xây dựng biến động. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Công Luận.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Công Luận",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXl4YjdfVHg5Q0V4TTFLWlpfSTk4U3d1X3k5TWM4RkFwa0stX3F0V3ZIWTRlQWxtem9FY2E2eDVES2VuQmp0OHVyZjV0OXoxbWJuaDJtaG55cW9IZUZUVnN1OVBsTmlFNi10R19NZThhTHdfc3VXYzdGcTlFNXdzSlBxYkM0dmFtWTM3LXEtRC1qdXN5aGhwVUc4THFVTEJRVVlLLWgwaHdMak1tNHNTaE1n?oc=5"
+ },
+ {
+  "ngay": "2027-01-02",
+  "chuyenMuc": "gia-vlxd",
+  "tieuDe": "Sao nhập ngũ Concert Day 4 khơi dậy chất thép trong mỗi người",
+  "tomTat": "Sao nhập ngũ Concert Day 4 khơi dậy chất thép trong mỗi người. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Báo Quân đội nhân dân.",
+  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
+  "nguon": "Báo Quân đội nhân dân",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFFpUFJDY29mZFRPNlNfU3FTaEhMcEo2RVAxWnlCdVBMeFk4anQxcXQtR256SUcyZkJuVHM3RzdQVjRWbkZraElaZElRSjFUUjloMGJvTUtQVVM3QmZmY2FScUZMQ05FMC1JU01KeVhidTFHWlFFRUJnel92a2JqbUoybFo1SEFJTHJFdmZId1BSWnBnVTcydGRGODVZemFlMWRsM1NXcGxQdw?oc=5"
+ },
+ {
   "ngay": "2027-01-01",
   "chuyenMuc": "gia-vlxd",
   "tieuDe": "Bộ Xây dựng ban hành thông tư về truy xuất nguồn gốc vật liệu có mức độ rủi ro cao",
@@ -521,24 +539,6 @@ window.TIN_TUC = [
   "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
   "nguon": "Báo Xây dựng",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkttdXVGU1J2MjNJMXRrTUlGc2lQQVJYRnVVbDdacGFZTFk4WTE2SnFfU1RGVm8tWWE1Y190OUlaTnlBY3hGdVpvT0tDc09uUVc5el9pbHRPMUFUR29mT0d1LTVobGljWlVaYjZoTmxXaTh0V0lEQjBoVFVoUjNod2FFazlVSDNGRVFCd2NwcE50SWpOTjFzek9zT1hxcjdUbWc?oc=5"
- },
- {
-  "ngay": "2026-12-23",
-  "chuyenMuc": "gia-vlxd",
-  "tieuDe": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật",
-  "tomTat": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ tin.skydoor.net.",
-  "gocNhin": "Phần vật tư thô chiếm tỉ trọng lớn; dự trù thêm 10–15% ngân sách để không bị động khi giá tăng.",
-  "nguon": "tin.skydoor.net",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU03ZkczSHNaRWdQek16OThhYXZhS1B6V0FsVk5ZOC0zV2dvRFJGMzlsTDBCRFdPd0huc1FqRzdPbldJOGVsUVVSSExNTXB4bnhLQU1PZ0hoVzdESU5QSVlpVlNVeEZLUXZrN0JnRUZZRm5xVUc1aXpPc0I5dExOelhZZ0Jtb1VSckFFQlhPeENOUzJ2RnBQLWs5bXBzRUptRmdMLURYblQ?oc=5"
- },
- {
-  "ngay": "2026-12-23",
-  "chuyenMuc": "phap-ly",
-  "tieuDe": "Đà Nẵng: Quy định quy mô, chiều cao công trình được cấp giấy phép xây dựng có thời hạn",
-  "tomTat": "Đà Nẵng: Quy định quy mô, chiều cao công trình được cấp giấy phép xây dựng có thời hạn. Bấm vào nguồn bên dưới để đọc toàn bộ bài viết từ Tạp chí Điện tử Luật sư Việt Nam.",
-  "gocNhin": "Trước khi khởi công, gia đình nên hỏi UBND xã/phường để biết chính xác thủ tục áp dụng cho nhà mình.",
-  "nguon": "Tạp chí Điện tử Luật sư Việt Nam",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTI0TFFLMDY1N1RvQlJJS3JmdGNyMU8zeWE3NVZfUzVXYmRWVERNT05VY18xZVZER0gzOURFQVNUck8teUZNamxKaFVMM3dXZFBQTFV0aEJTa1pqMWxJakxHUjh5cHp3M2o1Z2NzRTIzM19BYjNOQVByRjItemhzOHAxYUxvUXVJZW1NdElGTWRkcXBJelhiNTc5SFV4WHVIYUtSRlJBQmRfUmNZMWxtTkV5WQ?oc=5"
  }
 ];
-window.TIN_CAP_NHAT = "2027-01-02T00:42";
+window.TIN_CAP_NHAT = "2027-01-02T10:40";
